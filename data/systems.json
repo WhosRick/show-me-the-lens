@@ -2776,13 +2776,49 @@
         ],
         "note": "Myers, S. T.; Fassnacht, C. D.; Djorgovski, S. G.; Blandford, R. D.; Matthews, K.; Neugebauer, G.; Pearson, T. J.; Readhead, A. C. S.; Smith, J. D.; Thompson, D. J.; Womble, D. S.; Browne, I. W. A.; Wilkinson, P. N.; Nair, S.; Jackson, N.; Snellen, I. A. G.; Miley, G. K.; De Bruyn, A. G.; Schilizzi, R. T.; CASTLES reference list; ADS abstract",
         "url": "https://ui.adsabs.harvard.edu/abs/1995ApJ...447L...5M/abstract"
+      },
+      {
+        "title": "The Gravitational Lens B1608+656: I. V, I, and H-Band HST Imaging",
+        "roles": [
+          "observation"
+        ],
+        "note": "Surpi & Blandford; Table 1 lists the Fassnacht et al. VLA 8.4 GHz image flux densities used for the B1608+656 image-photometry entry.",
+        "url": "https://ui.adsabs.harvard.edu/abs/2003ApJ...584..100S/abstract"
       }
     ],
     "image_credit": "Server-generated WCS panel from raw_lens_panels_wcs.",
     "image_credit_zh": "服务器 raw_lens_panels_wcs 生成的 WCS 面板。",
     "castles_grade": "A",
     "separation_arcsec": 2.27,
-    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/B1608.html"
+    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/B1608.html",
+    "image_magnitudes": [
+      {
+        "image": "A",
+        "band": "8.4GHz",
+        "flux_density_mjy": 34.29,
+        "unit": "flux density (mJy)"
+      },
+      {
+        "image": "B",
+        "band": "8.4GHz",
+        "flux_density_mjy": 16.79,
+        "unit": "flux density (mJy)"
+      },
+      {
+        "image": "C",
+        "band": "8.4GHz",
+        "flux_density_mjy": 17.41,
+        "unit": "flux density (mJy)"
+      },
+      {
+        "image": "D",
+        "band": "8.4GHz",
+        "flux_density_mjy": 5.88,
+        "unit": "flux density (mJy)"
+      }
+    ],
+    "image_magnitudes_summary": "8.4GHz flux density (mJy): 34.29,16.79,17.41,5.88",
+    "image_magnitudes_source": "Fassnacht et al. 1999 VLA monitoring; values also tabulated in the Manchester Lens Database B1608+656 page"
   },
   {
     "id": "b1933-503",

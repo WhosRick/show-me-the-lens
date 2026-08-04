@@ -573,9 +573,6 @@ input[type="search"]:focus {
 .photometry-cell {
   min-width: 150px;
   max-width: 240px;
-  font-size: .82rem;
-  line-height: 1.45;
-  color: var(--muted);
 }
 
 .details-cell button {

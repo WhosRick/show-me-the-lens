@@ -121,38 +121,43 @@ function searchableText(system) {
 }
 
 function imagePhotometryText(system) {
-  if (system.image_magnitudes_summary) return system.image_magnitudes_summary;
   const mags = system.image_magnitudes || system.image_photometry;
-  if (Array.isArray(mags) && mags.length) {
-    return mags.map(item => {
-      if (typeof item === "string") return item;
-      const label = item.image || item.label || item.component || "";
-      const band = item.band || "";
-      const mag = item.mag ?? item.magnitude ?? item.value ?? "";
-      const err = item.err || item.error || "";
-      const value = [band, mag].filter(Boolean).join("=");
-      return `${label}${label && value ? ": " : ""}${value}${err ? ` ± ${err}` : ""}`;
-    }).filter(Boolean).join("; ");
+  if (!Array.isArray(mags) || !mags.length) return "to be compiled";
+  const preferred = ["F160W", "F814W", "F606W", "F555W", "F475X", "F791W", "I", "R", "V", "8.4GHz"];
+  const groups = new Map();
+  mags.forEach(item => {
+    if (typeof item === "string") return;
+    const band = item.band || "band";
+    groups.set(band, [...(groups.get(band) || []), item]);
+  });
+  const band = preferred.find(name => groups.has(name)) || Array.from(groups.keys()).sort()[0];
+  if (!band) return "to be compiled";
+  const values = orderedPhotometryValues(system, groups.get(band));
+  const unit = groups.get(band).find(item => item.unit)?.unit;
+  return `${band}${unit ? ` ${unit}` : ""}: ${values.join(",")}`;
+}
+
+function orderedPhotometryValues(system, items = []) {
+  const imageCount = Number(String(system.images || "").match(/\d+/)?.[0] || 0);
+  const byLabel = new Map(items.map(item => [String(item.image || item.label || item.component || ""), item]));
+  const labels = Array.from(byLabel.keys()).filter(Boolean);
+  const standard = ["A", "B", "C", "D", "E", "F"];
+  let order = labels;
+  const standardNeeded = standard.slice(0, imageCount || labels.length);
+  if (imageCount && standardNeeded.every(label => byLabel.has(label))) {
+    order = standardNeeded;
+  } else if (imageCount && labels.length !== imageCount) {
+    order = [...labels.slice(0, imageCount), ...Array(Math.max(0, imageCount - labels.length)).fill(null)];
   }
-  return "";
+  return order.map(label => {
+    if (!label || !byLabel.has(label)) return "to be compiled";
+    const item = byLabel.get(label);
+    const value = item.mag ?? item.magnitude ?? item.value ?? item.flux_density_mjy ?? item.flux ?? "";
+    return value === "" ? "to be compiled" : String(value);
+  });
 }
 
 function imagePhotometryDetailText(system) {
-  const mags = system.image_magnitudes || system.image_photometry;
-  if (Array.isArray(mags) && mags.length) {
-    const grouped = new Map();
-    mags.forEach(item => {
-      if (typeof item === "string") return;
-      const band = item.band || "band";
-      const label = item.image || item.label || item.component || "";
-      const mag = item.mag ?? item.magnitude ?? item.value ?? "";
-      const err = item.err || item.error || "";
-      if (!label || mag === "") return;
-      const value = `${label}=${mag}${err ? `±${err}` : ""}`;
-      grouped.set(band, [...(grouped.get(band) || []), value]);
-    });
-    return Array.from(grouped, ([band, values]) => `${band}: ${values.join(", ")}`).join("; ");
-  }
   return imagePhotometryText(system);
 }
 

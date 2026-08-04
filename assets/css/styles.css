@@ -554,8 +554,6 @@ input[type="search"]:focus {
 
 .source-alias {
   display: block;
-  color: var(--muted);
-  font-weight: 600;
 }
 
 .table-thumb {

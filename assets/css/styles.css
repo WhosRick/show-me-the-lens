@@ -515,7 +515,7 @@ input[type="search"]:focus {
 
 .catalogue-table {
   width: 100%;
-  min-width: 1120px;
+  min-width: 1260px;
   border-collapse: collapse;
   font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
@@ -568,6 +568,14 @@ input[type="search"]:focus {
   color: var(--gold-bright);
   background: rgba(214,168,78,.08);
   white-space: nowrap;
+}
+
+.photometry-cell {
+  min-width: 150px;
+  max-width: 240px;
+  font-size: .82rem;
+  line-height: 1.45;
+  color: var(--muted);
 }
 
 .details-cell button {

@@ -58,16 +58,17 @@ const i18n = {
     submit_eyebrow: "Submit", submit_title: "Submit additions and corrections",
     submit_desc: "Please send new systems, coordinates, redshifts, images, first-report papers, modelling papers, and follow-up papers. Corrections are also welcome. If any content infringes copyright, please email us and we will remove or revise it promptly.",
     disclaimer: "Disclaimer: this site is a research catalogue prototype. Redshifts, classifications, reference roles, and image rights should be checked against original papers, MAST metadata, and data-release pages.",
-    name: "Source name", thumbnail: "Thumbnail", type: "Source type", status: "Certified", images: "Images", scale: "scale", lens_redshift: "lens redshift", source_redshift: "source redshift",
+    name: "Source name", thumbnail: "Thumbnail", type: "Source type", status: "Certified", images: "Images", image_magnitudes: "Image photometry", scale: "scale", lens_redshift: "lens redshift", source_redshift: "source redshift",
     detail: "details", data: "MAST", references: "References", subtype: "Source type", discovery: "Discovery year", coordinates: "Coordinates", image_credit: "Image credit",
     first: "discovery", observation: "observation", modelling: "modelling", followup: "follow-up", review: "review", catalog: "catalogue", candidate: "candidate",
     ref_source: "Source", ref_title: "Article / record", ref_roles: "Roles",
-    qso_map_title: "Lensed QSO sky map"
+    qso_map_title: "Lensed QSOs sky map"
   }
 };
 
 Object.assign(i18n.zh, {
-  qso_map_title: "Lensed QSO sky map"
+  qso_map_title: "Lensed QSOs sky map",
+  image_magnitudes: "各像测光"
 });
 
 function t(key) { return (i18n[lang] && i18n[lang][key]) || key; }
@@ -119,6 +120,42 @@ function searchableText(system) {
   ].map(normalize).join(" ");
 }
 
+function imagePhotometryText(system) {
+  if (system.image_magnitudes_summary) return system.image_magnitudes_summary;
+  const mags = system.image_magnitudes || system.image_photometry;
+  if (Array.isArray(mags) && mags.length) {
+    return mags.map(item => {
+      if (typeof item === "string") return item;
+      const label = item.image || item.label || item.component || "";
+      const band = item.band || "";
+      const mag = item.mag ?? item.magnitude ?? item.value ?? "";
+      const err = item.err || item.error || "";
+      const value = [band, mag].filter(Boolean).join("=");
+      return `${label}${label && value ? ": " : ""}${value}${err ? ` ± ${err}` : ""}`;
+    }).filter(Boolean).join("; ");
+  }
+  return "";
+}
+
+function imagePhotometryDetailText(system) {
+  const mags = system.image_magnitudes || system.image_photometry;
+  if (Array.isArray(mags) && mags.length) {
+    const grouped = new Map();
+    mags.forEach(item => {
+      if (typeof item === "string") return;
+      const band = item.band || "band";
+      const label = item.image || item.label || item.component || "";
+      const mag = item.mag ?? item.magnitude ?? item.value ?? "";
+      const err = item.err || item.error || "";
+      if (!label || mag === "") return;
+      const value = `${label}=${mag}${err ? `±${err}` : ""}`;
+      grouped.set(band, [...(grouped.get(band) || []), value]);
+    });
+    return Array.from(grouped, ([band, values]) => `${band}: ${values.join(", ")}`).join("; ");
+  }
+  return imagePhotometryText(system);
+}
+
 function createRow(system) {
   return `
     <tr>
@@ -127,6 +164,7 @@ function createRow(system) {
       <td>${escapeHtml(displayType(system))}</td>
       <td><span class="status-pill">${escapeHtml(pick(system, "status"))}</span></td>
       <td>${escapeHtml(system.images)}</td>
+      <td class="photometry-cell">${escapeHtml(imagePhotometryText(system))}</td>
       <td>${escapeHtml(pick(system, "scale"))}</td>
       <td>${escapeHtml(system.lens_redshift)}</td>
       <td>${escapeHtml(system.source_redshift)}</td>
@@ -151,6 +189,7 @@ function render() {
             <th>${t("type")}</th>
             <th>${t("status")}</th>
             <th>${t("images")}</th>
+            <th>${t("image_magnitudes")}</th>
             <th>${t("scale")}</th>
             <th>${t("lens_redshift")}</th>
             <th>${t("source_redshift")}</th>
@@ -202,6 +241,7 @@ function openDetails(id) {
           <div><span>${t("subtype")}</span>${escapeHtml(displayType(system))}</div>
           <div><span>${t("status")}</span>${escapeHtml(pick(system, "status"))}</div>
           <div><span>${t("images")}</span>${escapeHtml(system.images)}</div>
+          <div><span>${t("image_magnitudes")}</span>${escapeHtml(imagePhotometryDetailText(system))}</div>
           <div><span>${t("scale")}</span>${escapeHtml(pick(system, "scale"))}</div>
           <div><span>${t("discovery")}</span>${escapeHtml(system.discovery_year)}</div>
           <div><span>${t("lens_redshift")}</span>${escapeHtml(system.lens_redshift)}</div>
@@ -395,13 +435,10 @@ function showQsoTooltip(id, event) {
   const system = systems.find(s => s.id === id);
   if (!system) return;
   setQsoActive(id, true);
-  const allQso = qsoPlotData();
-  const stats = qsoStats(allQso);
   qsoMapTooltip.innerHTML = `
     <strong>${escapeHtml(system.name)}</strong>
     <small>RA/Dec: ${escapeHtml(system.ra || "")}, ${escapeHtml(system.dec || "")}</small>
     <small>Image sep: ${escapeHtml(system.separation_arcsec || "n/a")} arcsec</small>
-    <small>Catalogue sep range: ${Number.isFinite(stats.sepMin) ? stats.sepMin.toFixed(2) : "n/a"}-${Number.isFinite(stats.sepMax) ? stats.sepMax.toFixed(2) : "n/a"} arcsec</small>
     <small>Screening mag: ${escapeHtml(system.faintest_image_mag || "n/a")} ${escapeHtml(system.faintest_image_mag_band || "")}</small>
   `;
   qsoMapTooltip.hidden = false;

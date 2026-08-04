@@ -543,9 +543,19 @@ input[type="search"]:focus {
 }
 
 .source-name {
+  width: 170px;
+  max-width: 170px;
   color: var(--gold-bright);
   font-weight: 700;
-  white-space: nowrap;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.35;
+}
+
+.source-alias {
+  display: block;
+  color: var(--muted);
+  font-weight: 600;
 }
 
 .table-thumb {

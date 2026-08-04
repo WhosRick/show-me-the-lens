@@ -164,7 +164,7 @@ function imagePhotometryDetailText(system) {
 function createRow(system) {
   return `
     <tr>
-      <td class="source-name">${escapeHtml(system.name)}</td>
+      <td class="source-name">${formatSourceName(system.name)}</td>
       <td><img class="table-thumb" src="${escapeAttr(system.thumbnail)}" alt="${escapeAttr(system.name)} thumbnail" loading="lazy"></td>
       <td>${escapeHtml(displayType(system))}</td>
       <td><span class="status-pill">${escapeHtml(pick(system, "status"))}</span></td>
@@ -176,6 +176,15 @@ function createRow(system) {
       <td class="details-cell"><button type="button" data-id="${escapeAttr(system.id)}">${t("detail")}</button></td>
     </tr>
   `;
+}
+
+function formatSourceName(name) {
+  const parts = String(name || "").split(/\s*\/\s*/).filter(Boolean);
+  if (parts.length <= 1) return escapeHtml(name);
+  return [
+    escapeHtml(parts[0]),
+    ...parts.slice(1).map(part => `<span class="source-alias">/ ${escapeHtml(part)}</span>`)
+  ].join("");
 }
 
 function render() {

@@ -122,7 +122,7 @@ function searchableText(system) {
 
 function imagePhotometryText(system) {
   const mags = system.image_magnitudes || system.image_photometry;
-  if (!Array.isArray(mags) || !mags.length) return "to be compiled";
+  if (!Array.isArray(mags) || !mags.length) return "To be collected";
   const preferred = ["F160W", "F814W", "F606W", "F555W", "F475X", "F791W", "I", "R", "V", "8.4GHz"];
   const groups = new Map();
   mags.forEach(item => {
@@ -131,7 +131,7 @@ function imagePhotometryText(system) {
     groups.set(band, [...(groups.get(band) || []), item]);
   });
   const band = preferred.find(name => groups.has(name)) || Array.from(groups.keys()).sort()[0];
-  if (!band) return "to be compiled";
+  if (!band) return "To be collected";
   const values = orderedPhotometryValues(system, groups.get(band));
   const unit = groups.get(band).find(item => item.unit)?.unit;
   return `${band}${unit ? ` ${unit}` : ""}: ${values.join(",")}`;
@@ -150,10 +150,10 @@ function orderedPhotometryValues(system, items = []) {
     order = [...labels.slice(0, imageCount), ...Array(Math.max(0, imageCount - labels.length)).fill(null)];
   }
   return order.map(label => {
-    if (!label || !byLabel.has(label)) return "to be compiled";
+    if (!label || !byLabel.has(label)) return "To be collected";
     const item = byLabel.get(label);
     const value = item.mag ?? item.magnitude ?? item.value ?? item.flux_density_mjy ?? item.flux ?? "";
-    return value === "" ? "to be compiled" : String(value);
+    return value === "" ? "To be collected" : String(value);
   });
 }
 

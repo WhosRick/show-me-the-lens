@@ -515,7 +515,7 @@ input[type="search"]:focus {
 
 .catalogue-table {
   width: 100%;
-  min-width: 1260px;
+  min-width: 1120px;
   border-collapse: collapse;
   font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
@@ -566,6 +566,14 @@ input[type="search"]:focus {
   display: block;
 }
 
+.source-type-cell {
+  width: 88px;
+  max-width: 88px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.35;
+}
+
 .status-pill {
   display: inline-flex;
   align-items: center;
@@ -579,8 +587,11 @@ input[type="search"]:focus {
 }
 
 .photometry-cell {
-  min-width: 150px;
-  max-width: 240px;
+  width: 128px;
+  max-width: 128px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.35;
 }
 
 .details-cell button {

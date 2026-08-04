@@ -166,7 +166,7 @@ function createRow(system) {
     <tr>
       <td class="source-name">${formatSourceName(system.name)}</td>
       <td><img class="table-thumb" src="${escapeAttr(system.thumbnail)}" alt="${escapeAttr(system.name)} thumbnail" loading="lazy"></td>
-      <td>${escapeHtml(displayType(system))}</td>
+      <td class="source-type-cell">${escapeHtml(displayType(system))}</td>
       <td><span class="status-pill">${escapeHtml(pick(system, "status"))}</span></td>
       <td>${escapeHtml(system.images)}</td>
       <td class="photometry-cell">${escapeHtml(imagePhotometryText(system))}</td>

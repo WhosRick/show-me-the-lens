@@ -1,0 +1,139 @@
+{
+  "version": "1.0",
+  "id": "sn-winny",
+  "mode": "rgb",
+  "scene": "transient_field",
+  "channels": {
+    "B": "F115W",
+    "G": "F150W",
+    "R": "F277W"
+  },
+  "center_icrs_deg": [
+    109.14395833333332,
+    38.35230555555556
+  ],
+  "center_role": "Discovery region around detected images",
+  "center_source": "https://arxiv.org/abs/2608.28413",
+  "fov_arcsec": 12.0,
+  "pixels_per_band": 384,
+  "orientation": "north up, east left",
+  "projection": "ICRS TAN",
+  "display_only": true,
+  "common_valid_fraction": 1.0,
+  "bands": [
+    {
+      "filter": "F115W",
+      "um": 1.154,
+      "products": [
+        {
+          "product": "jw05564-o001_t002_nircam_clear-f115w_i2d.fits",
+          "archive": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw05564/L3/t/o001/jw05564-o001_t002_nircam_clear-f115w_i2d.fits",
+          "program": "05564",
+          "taken_mjd": 61001.95423164352,
+          "latest_mjd": 61001.96168820602,
+          "band_header": [
+            "F115W"
+          ],
+          "masks": [
+            "WHT"
+          ],
+          "coverage_fraction": 1.0,
+          "native_scale_arcsec": [
+            0.031228937353919628,
+            0.031228937353919628
+          ],
+          "wcs_offset_arcsec": [
+            0,
+            0
+          ],
+          "offset_source": null,
+          "wcs_roundtrip_arcsec": 3.434999055980598e-11,
+          "center_ok": true,
+          "bunit": "MJy/sr"
+        }
+      ],
+      "stretch": {
+        "black": 0.15312370634363118,
+        "white": 5.506027004560263,
+        "curve": "asinh(8x)"
+      }
+    },
+    {
+      "filter": "F150W",
+      "um": 1.501,
+      "products": [
+        {
+          "product": "jw05564-o001_t002_nircam_clear-f150w_i2d.fits",
+          "archive": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw05564/L3/t/o001/jw05564-o001_t002_nircam_clear-f150w_i2d.fits",
+          "program": "05564",
+          "taken_mjd": 61001.96454644676,
+          "latest_mjd": 61001.97200226852,
+          "band_header": [
+            "F150W"
+          ],
+          "masks": [
+            "WHT"
+          ],
+          "coverage_fraction": 1.0,
+          "native_scale_arcsec": [
+            0.03122891526554698,
+            0.03122891526554698
+          ],
+          "wcs_offset_arcsec": [
+            0,
+            0
+          ],
+          "offset_source": null,
+          "wcs_roundtrip_arcsec": 5.7249984266343304e-11,
+          "center_ok": true,
+          "bunit": "MJy/sr"
+        }
+      ],
+      "stretch": {
+        "black": 0.24835074594478565,
+        "white": 7.58725113043312,
+        "curve": "asinh(8x)"
+      }
+    },
+    {
+      "filter": "F277W",
+      "um": 2.762,
+      "products": [
+        {
+          "product": "jw05564-o001_t002_nircam_clear-f277w_i2d.fits",
+          "archive": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw05564/L3/t/o001/jw05564-o001_t002_nircam_clear-f277w_i2d.fits",
+          "program": "05564",
+          "taken_mjd": 61001.95423164352,
+          "latest_mjd": 61001.97200300926,
+          "band_header": [
+            "F277W"
+          ],
+          "masks": [
+            "WHT"
+          ],
+          "coverage_fraction": 1.0,
+          "native_scale_arcsec": [
+            0.06291057897957168,
+            0.06291057897957168
+          ],
+          "wcs_offset_arcsec": [
+            0,
+            0
+          ],
+          "offset_source": null,
+          "wcs_roundtrip_arcsec": 6.869998111961196e-11,
+          "center_ok": true,
+          "bunit": "MJy/sr"
+        }
+      ],
+      "stretch": {
+        "black": 0.1616123668489714,
+        "white": 9.643367689831534,
+        "curve": "asinh(8x)"
+      }
+    }
+  ],
+  "registration_scope": "Independent WCS checks. Relative offsets applied only where listed. Not a PSF-matched or photometric product.",
+  "credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+  "epoch_source": "JWST GO 5564 observation 001; contemporaneous NIRCam field, not a difference image."
+}

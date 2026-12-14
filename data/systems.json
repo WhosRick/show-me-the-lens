@@ -3886,9 +3886,9 @@
     "lens_redshift": "z_l ≈ 0.60",
     "source_redshift": "z_s ≈ 2.38",
     "discovery_year": "2017",
-    "ra": "04:08:21.8",
-    "dec": "-53:54:35",
-    "mast_query": "04:08:21.8 -53:54:35",
+    "ra": "04:08:21.9175",
+    "dec": "-53:54:01.040",
+    "mast_query": "04:08:21.9175 -53:54:01.040",
     "summary": "STRIDES/DES quadruply imaged quasar with time-delay measurements and cosmographic lens modelling.",
     "summary_zh": "STRIDES/DES 四重成像类星体，已有时间延迟测量和宇宙学透镜建模。",
     "tags": [
@@ -3905,7 +3905,7 @@
       "STRIDES",
       "H0 测量"
     ],
-    "thumbnail": "assets/img/panels/des-j0408-5354_panel.png",
+    "thumbnail": "assets/img/generated/des-j0408-5354-15949254f3df.png",
     "references": [
       {
         "title": "STRIDES: a 3.9 per cent measurement of the Hubble constant from the strong lens system DES J0408-5354",
@@ -3940,12 +3940,55 @@
         ],
         "note": "Joint H0LiCOW time-delay cosmography result; arXiv abstract",
         "url": "https://arxiv.org/abs/1907.04869"
+      },
+      {
+        "title": "Agnello et al. (2017): DES J0408-5354 astrometry",
+        "roles": [
+          "observation",
+          "modelling"
+        ],
+        "note": "Table 1: image A used as the archive search center.",
+        "url": "https://academic.oup.com/mnras/article/472/4/4038/4107762"
       }
     ],
-    "image_credit": "Server-generated WCS panel from raw_lens_panels_wcs.",
-    "image_credit_zh": "服务器 raw_lens_panels_wcs 生成的 WCS 面板。",
+    "image_credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+    "image_credit_zh": "NASA/ESA/CSA/STScI, public MAST imaging",
     "separation_arcsec": 4.19,
-    "separation_source": "Image-coordinate priors in STRIDES lens modelling; maximum pairwise image separation computed from the published A-D coordinate ranges."
+    "separation_source": "Image-coordinate priors in STRIDES lens modelling; maximum pairwise image separation computed from the published A-D coordinate ranges.",
+    "coordinate_source": "https://academic.oup.com/mnras/article/472/4/4038/4107762",
+    "coordinate_role": "Image A, Table 1",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "lens",
+      "fov_arcsec": 13.0,
+      "bands": [
+        "F475X",
+        "F814W",
+        "F160W"
+      ],
+      "channels": {
+        "B": "F475X",
+        "G": "F814W",
+        "R": "F160W"
+      },
+      "credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+      "provenance_file": "assets/img/generated/des-j0408-5354-15949254f3df.json",
+      "epoch_source": null,
+      "products": [
+        {
+          "label": "F475X · hst_15320_03_wfc3_uvis_f475x_idgc03_drc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_15320_03_wfc3_uvis_f475x_idgc03_drc.fits"
+        },
+        {
+          "label": "F814W · hst_15320_03_wfc3_uvis_f814w_idgc03_drc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_15320_03_wfc3_uvis_f814w_idgc03_drc.fits"
+        },
+        {
+          "label": "F160W · hst_15320_03_wfc3_ir_f160w_idgc03_drz.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_15320_03_wfc3_ir_f160w_idgc03_drz.fits"
+        }
+      ]
+    }
   },
   {
     "id": "fbq0951-2635",
@@ -4581,7 +4624,7 @@
       "四重像",
       "GraL"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/gral-j0248-1913-39bb44d87488.png",
     "references": [
       {
         "title": "Gaia GraL: Gaia DR2 Gravitational Lens Systems. VI. Spectroscopic Confirmation and Modeling of Quadruply-Imaged Lensed Quasars",
@@ -4593,8 +4636,8 @@
         "url": "https://arxiv.org/abs/2012.10051"
       }
     ],
-    "image_credit": "Thumbnail placeholder; replace with the server-generated raw_lens_panels_wcs panel when available.",
-    "image_credit_zh": "当前为占位缩略图；拿到服务器 raw_lens_panels_wcs 面板后可直接替换。",
+    "image_credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+    "image_credit_zh": "NASA/ESA/CSA/STScI, public MAST imaging",
     "separation_arcsec": 1.7,
     "faintest_image_mag": 20.41,
     "faintest_image_mag_band": "Gaia G",
@@ -4602,7 +4645,39 @@
     "separation_source": "Gaia GraL VI Table 1 lists a 1.7 arcsec maximum separation; the previous -18:45 coordinate was a sign/name mismatch and has been corrected to the published +19:13 system.",
     "most_qso_candidate": true,
     "most_qso_priority": true,
-    "most_qso_plan": "Priority MOST monitoring target: non-cluster-scale quad preferred for additional monitoring; planning block 300 s per epoch in simultaneous channels, with S/N >= 10 required for the faintest monitored image and transit altitude >= 40 deg."
+    "most_qso_plan": "Priority MOST monitoring target: non-cluster-scale quad preferred for additional monitoring; planning block 300 s per epoch in simultaneous channels, with S/N >= 10 required for the faintest monitored image and transit altitude >= 40 deg.",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "lens",
+      "fov_arcsec": 10.0,
+      "bands": [
+        "F475X",
+        "F814W",
+        "F160W"
+      ],
+      "channels": {
+        "B": "F475X",
+        "G": "F814W",
+        "R": "F160W"
+      },
+      "credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+      "provenance_file": "assets/img/generated/gral-j0248-1913-39bb44d87488.json",
+      "epoch_source": null,
+      "products": [
+        {
+          "label": "F475X · hst_15320_01_wfc3_uvis_f475x_idgc01_drc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_15320_01_wfc3_uvis_f475x_idgc01_drc.fits"
+        },
+        {
+          "label": "F814W · hst_15320_01_wfc3_uvis_f814w_idgc01_drc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_15320_01_wfc3_uvis_f814w_idgc01_drc.fits"
+        },
+        {
+          "label": "F160W · hst_15320_01_wfc3_ir_f160w_idgc01_drz.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_15320_01_wfc3_ir_f160w_idgc01_drz.fits"
+        }
+      ]
+    }
   },
   {
     "id": "graL-j0607-2152",
@@ -4684,7 +4759,7 @@
       "四重像",
       "GraL"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/graL-j0818-2613-16c8c7a7ddc4.png",
     "references": [
       {
         "title": "Gaia GraL: Gaia DR2 Gravitational Lens Systems. VI. Spectroscopic Confirmation and Modeling of Quadruply-Imaged Lensed Quasars",
@@ -4696,13 +4771,45 @@
         "url": "https://arxiv.org/abs/2012.10051"
       }
     ],
-    "image_credit": "Thumbnail placeholder; replace with the server-generated raw_lens_panels_wcs panel when available.",
-    "image_credit_zh": "当前为占位缩略图；拿到服务器 raw_lens_panels_wcs 面板后可直接替换。",
+    "image_credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+    "image_credit_zh": "NASA/ESA/CSA/STScI, public MAST imaging",
     "separation_arcsec": 6.2,
     "faintest_image_mag": 19.74,
     "faintest_image_mag_band": "Gaia G",
     "faintest_image_mag_source": "Gaia GraL VI catalogue component photometry",
-    "separation_source": "Gaia GraL VI Table 1 lists a 6.2 arcsec maximum separation."
+    "separation_source": "Gaia GraL VI Table 1 lists a 6.2 arcsec maximum separation.",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "lens",
+      "fov_arcsec": 10.0,
+      "bands": [
+        "F475X",
+        "F814W",
+        "F160W"
+      ],
+      "channels": {
+        "B": "F475X",
+        "G": "F814W",
+        "R": "F160W"
+      },
+      "credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+      "provenance_file": "assets/img/generated/graL-j0818-2613-16c8c7a7ddc4.json",
+      "epoch_source": null,
+      "products": [
+        {
+          "label": "F475X · hst_15652_14_wfc3_uvis_f475x_idxo14_drc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_15652_14_wfc3_uvis_f475x_idxo14_drc.fits"
+        },
+        {
+          "label": "F814W · hst_15652_14_wfc3_uvis_f814w_idxo14_drc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_15652_14_wfc3_uvis_f814w_idxo14_drc.fits"
+        },
+        {
+          "label": "F160W · hst_15652_14_wfc3_ir_f160w_idxo14_drz.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_15652_14_wfc3_ir_f160w_idxo14_drz.fits"
+        }
+      ]
+    }
   },
   {
     "id": "graL-j1651-0417",
@@ -4734,7 +4841,7 @@
       "四重像",
       "GraL"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/graL-j1651-0417-b04cf522e8a3.png",
     "references": [
       {
         "title": "Gaia GraL: Gaia DR2 Gravitational Lens Systems. VI. Spectroscopic Confirmation and Modeling of Quadruply-Imaged Lensed Quasars",
@@ -4746,8 +4853,8 @@
         "url": "https://arxiv.org/abs/2012.10051"
       }
     ],
-    "image_credit": "Thumbnail placeholder; replace with the server-generated raw_lens_panels_wcs panel when available.",
-    "image_credit_zh": "当前为占位缩略图；拿到服务器 raw_lens_panels_wcs 面板后可直接替换。",
+    "image_credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+    "image_credit_zh": "NASA/ESA/CSA/STScI, public MAST imaging",
     "separation_arcsec": 10.1,
     "faintest_image_mag": 19.6,
     "faintest_image_mag_band": "Gaia G",
@@ -4755,7 +4862,27 @@
     "separation_source": "Gaia GraL VI Table 1 lists a 10.1 arcsec maximum separation.",
     "most_qso_candidate": true,
     "most_qso_priority": true,
-    "most_qso_plan": "Priority MOST monitoring target: non-cluster-scale quad preferred for additional monitoring; planning block 300 s per epoch in simultaneous channels, with S/N >= 10 required for the faintest monitored image and transit altitude >= 40 deg."
+    "most_qso_plan": "Priority MOST monitoring target: non-cluster-scale quad preferred for additional monitoring; planning block 300 s per epoch in simultaneous channels, with S/N >= 10 required for the faintest monitored image and transit altitude >= 40 deg.",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "lens",
+      "fov_arcsec": 14.0,
+      "bands": [
+        "F160W"
+      ],
+      "channels": {
+        "gray": "F160W"
+      },
+      "credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+      "provenance_file": "assets/img/generated/graL-j1651-0417-b04cf522e8a3.json",
+      "epoch_source": null,
+      "products": [
+        {
+          "label": "F160W · hst_17916_14_wfc3_ir_f160w_ifjj14_drz.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_17916_14_wfc3_ir_f160w_ifjj14_drz.fits"
+        }
+      ]
+    }
   },
   {
     "id": "h1413p117",
@@ -5058,7 +5185,8 @@
       }
     ],
     "image_magnitudes_summary": "F160W: A=15.83, B=15.92, C=16.18, D=16.43",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/H1413.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/H1413.html",
+    "catalogue_duplicate_of": "h1413-117"
   },
   {
     "id": "h1413-117",
@@ -10517,12 +10645,12 @@
     "status": "Confirmed",
     "status_zh": "已认证",
     "images": "4",
-    "lens_redshift": "z_l ≈ 0.57",
+    "lens_redshift": "z_l = 0.678",
     "source_redshift": "z_s ≈ 2.38",
     "discovery_year": "2017",
-    "ra": "01:47:20.0",
-    "dec": "+46:30:00",
-    "mast_query": "01:47:20.0 +46:30:00",
+    "ra": "01:47:10.200",
+    "dec": "+46:30:40.50",
+    "mast_query": "01:47:10.200 +46:30:40.50",
     "summary": "",
     "summary_zh": "",
     "tags": [
@@ -10535,7 +10663,7 @@
       "四重像",
       "GraL"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/ps-j0147-4630-ac8a01db0884.png",
     "references": [
       {
         "title": "Gaia GraL: Gaia DR2 Gravitational Lens Systems. VI. Spectroscopic Confirmation and Modeling of Quadruply-Imaged Lensed Quasars",
@@ -10549,10 +10677,26 @@
       {
         "title": "LiOSCo: Lightcurves and lens models for the quadruply lensed quasar PS J0147+4630",
         "url": "https://arxiv.org/abs/2206.09266"
+      },
+      {
+        "title": "STScI: HST GO 15320",
+        "url": "https://www.stsci.edu/hst-program-info/visits/?program=15320",
+        "roles": [
+          "observation"
+        ],
+        "note": "Source of the catalogue search position."
+      },
+      {
+        "title": "Gravitational Lens System PS J0147+4630 (Andromeda’s Parachute): Main Lensing Galaxy and Optical Variability of the Quasar Images",
+        "url": "https://doi.org/10.3847/1538-4357/ab5063",
+        "roles": [
+          "observation"
+        ],
+        "note": "Spectroscopic redshift of the main deflector."
       }
     ],
-    "image_credit": "Thumbnail placeholder; replace with the server-generated raw_lens_panels_wcs panel when available.",
-    "image_credit_zh": "当前为占位缩略图；拿到服务器 raw_lens_panels_wcs 面板后可直接替换。",
+    "image_credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+    "image_credit_zh": "NASA/ESA/CSA/STScI, public MAST imaging",
     "separation_arcsec": 3.26,
     "faintest_image_mag": 18.26,
     "faintest_image_mag_band": "Pan-STARRS r",
@@ -10560,7 +10704,41 @@
     "separation_source": "Maximum pairwise separation computed from the published A-D relative astrometry.",
     "most_qso_candidate": true,
     "most_qso_priority": true,
-    "most_qso_plan": "Priority MOST monitoring target: non-cluster-scale quad preferred for additional monitoring; planning block 300 s per epoch in simultaneous channels, with S/N >= 10 required for the faintest monitored image and transit altitude >= 40 deg."
+    "most_qso_plan": "Priority MOST monitoring target: non-cluster-scale quad preferred for additional monitoring; planning block 300 s per epoch in simultaneous channels, with S/N >= 10 required for the faintest monitored image and transit altitude >= 40 deg.",
+    "coordinate_role": "Published system position (Millon et al. 2023)",
+    "coordinate_source": "https://simbad.idia.ac.za/simbad/sim-id?Ident=PS+J0147%2B4630",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "lens",
+      "fov_arcsec": 12.0,
+      "bands": [
+        "F475X",
+        "F814W",
+        "F160W"
+      ],
+      "channels": {
+        "B": "F475X",
+        "G": "F814W",
+        "R": "F160W"
+      },
+      "credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+      "provenance_file": "assets/img/generated/ps-j0147-4630-ac8a01db0884.json",
+      "epoch_source": null,
+      "products": [
+        {
+          "label": "F475X · hst_15320_09_wfc3_uvis_f475x_idgc09_drc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_15320_09_wfc3_uvis_f475x_idgc09_drc.fits"
+        },
+        {
+          "label": "F814W · hst_15320_09_wfc3_uvis_f814w_idgc09_drc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_15320_09_wfc3_uvis_f814w_idgc09_drc.fits"
+        },
+        {
+          "label": "F160W · hst_15320_09_wfc3_ir_f160w_idgc09_drz.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_15320_09_wfc3_ir_f160w_idgc09_drz.fits"
+        }
+      ]
+    }
   },
   {
     "id": "pss2322-1944",
@@ -13289,7 +13467,8 @@
       }
     ],
     "image_magnitudes_summary": "F160W: A=17.96, B=18.87, C=19.22, D=20.64",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS0924.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS0924.html",
+    "catalogue_duplicate_of": "sdss0924-0219"
   },
   {
     "id": "sdss-j1004-4112",
@@ -13802,7 +13981,7 @@
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/sdss0806-2006-ab0439f7cb54.png",
     "references": [
       {
         "title": "The Sloan Digital Sky Survey Quasar Lens Search. V. Final Catalog from the Seventh Data Release",
@@ -13841,8 +14020,8 @@
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+    "image_credit_zh": "NASA/ESA/CSA/STScI, public MAST imaging",
     "castles_grade": "A",
     "separation_arcsec": 1.4,
     "faintest_image_mag": 17.93,
@@ -13900,7 +14079,39 @@
       }
     ],
     "image_magnitudes_summary": "I: A=18.54, B=18.84",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS0806.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS0806.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "lens",
+      "fov_arcsec": 10.0,
+      "bands": [
+        "F475X",
+        "F814W",
+        "F160W"
+      ],
+      "channels": {
+        "B": "F475X",
+        "G": "F814W",
+        "R": "F160W"
+      },
+      "credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+      "provenance_file": "assets/img/generated/sdss0806-2006-ab0439f7cb54.json",
+      "epoch_source": null,
+      "products": [
+        {
+          "label": "F475X · hst_17199_04_wfc3_uvis_f475x_iexj04_drc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_17199_04_wfc3_uvis_f475x_iexj04_drc.fits"
+        },
+        {
+          "label": "F814W · hst_17199_04_wfc3_uvis_f814w_iexj04_drc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_17199_04_wfc3_uvis_f814w_iexj04_drc.fits"
+        },
+        {
+          "label": "F160W · hst_17199_04_wfc3_ir_f160w_iexj04_drz.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_17199_04_wfc3_ir_f160w_iexj04_drz.fits"
+        }
+      ]
+    }
   },
   {
     "id": "sdss0903-5028",
@@ -14326,7 +14537,7 @@
     "status": "Confirmed",
     "status_zh": "已认证",
     "images": "2",
-    "lens_redshift": "",
+    "lens_redshift": "z_l ≈ 0.415",
     "source_redshift": "z_s ≈ 1.84",
     "discovery_year": "",
     "ra": "10:01:28.61",
@@ -14347,7 +14558,7 @@
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/sdss1001-5027-900bb280747c.png",
     "references": [
       {
         "title": "The Sloan Digital Sky Survey Quasar Lens Search. V. Final Catalog from the Seventh Data Release",
@@ -14384,10 +14595,28 @@
         ],
         "note": "CASTLES summary table and individual lens pages; used here for coordinates, image number, size, and available image photometry.",
         "url": "https://lweb.cfa.harvard.edu/castles/"
+      },
+      {
+        "title": "Rathna Kumar et al.: time delay in SDSS J1001+5027",
+        "url": "https://doi.org/10.1051/0004-6361/201322116",
+        "roles": [
+          "observation",
+          "followup"
+        ],
+        "note": "Published ground-based time delay."
+      },
+      {
+        "title": "Goicoechea & Shalyapin: chromatic microlensing in SDSS J1001+5027",
+        "url": "https://arxiv.org/abs/2509.02169",
+        "roles": [
+          "observation",
+          "followup"
+        ],
+        "note": "Spectroscopic comparison across image arrival time."
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+    "image_credit_zh": "NASA/ESA/CSA/STScI, public MAST imaging",
     "castles_grade": "A",
     "separation_arcsec": 2.86,
     "faintest_image_mag": 16.64,
@@ -14434,7 +14663,39 @@
       }
     ],
     "image_magnitudes_summary": "I: A=17.32, B=17.48",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS1001.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS1001.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "lens",
+      "fov_arcsec": 11.0,
+      "bands": [
+        "F475X",
+        "F814W",
+        "F160W"
+      ],
+      "channels": {
+        "B": "F475X",
+        "G": "F814W",
+        "R": "F160W"
+      },
+      "credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+      "provenance_file": "assets/img/generated/sdss1001-5027-900bb280747c.json",
+      "epoch_source": "HST GO 17199 visits 05 and 13; non-simultaneous filters for display only.",
+      "products": [
+        {
+          "label": "F475X · hst_17199_13_wfc3_uvis_f475x_iexj13_drc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_17199_13_wfc3_uvis_f475x_iexj13_drc.fits"
+        },
+        {
+          "label": "F814W · hst_17199_05_wfc3_uvis_f814w_iexj05_drc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_17199_05_wfc3_uvis_f814w_iexj05_drc.fits"
+        },
+        {
+          "label": "F160W · hst_17199_13_wfc3_ir_f160w_iexj13_drz.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_17199_13_wfc3_ir_f160w_iexj13_drz.fits"
+        }
+      ]
+    }
   },
   {
     "id": "sdss1011-0143",
@@ -15909,9 +16170,9 @@
     "lens_redshift": "z_l ≈ 0.23",
     "source_redshift": "z_s ≈ 0.78",
     "discovery_year": "2018",
-    "ra": "20:38:24.9",
-    "dec": "-40:08:13",
-    "mast_query": "20:38:24.9 -40:08:13",
+    "ra": "20:38:02.65",
+    "dec": "-40:08:14.64",
+    "mast_query": "20:38:02.65 -40:08:14.64",
     "summary": "Quadruply imaged quasar with time-delay cosmography and lens-environment analyses.",
     "summary_zh": "四重成像类星体，已有时间延迟宇宙学和透镜环境分析。",
     "tags": [
@@ -15928,7 +16189,7 @@
       "STRIDES",
       "H0 测量"
     ],
-    "thumbnail": "assets/img/panels/wgd2038-4008_panel.png",
+    "thumbnail": "assets/img/generated/wgd2038-4008-81ba43948c53.png",
     "references": [
       {
         "title": "STRIDES: Spectroscopic and photometric characterization of the environment and effects of mass along the line of sight to the gravitational lenses DES J0408-5354 and WGD 2038-4008",
@@ -15958,12 +16219,71 @@
       {
         "title": "Gaia GraL: Gaia DR2 Gravitational Lens Systems. VI. Spectroscopic Confirmation and Modeling of Quadruply Imaged Lensed Quasars",
         "url": "https://arxiv.org/abs/2012.10051"
+      },
+      {
+        "title": "DES meets Gaia: discovery of strongly lensed quasars from a multiplet search",
+        "roles": [
+          "discovery"
+        ],
+        "note": "Discovery position used as the archive search center.",
+        "url": "https://academic.oup.com/mnras/article/479/4/4345/5032807"
+      },
+      {
+        "title": "Rui, Hu & Du: broken-power-law and power-law time-delay cosmography",
+        "url": "https://arxiv.org/abs/2601.09369",
+        "roles": [
+          "modelling"
+        ],
+        "note": "Comparison of mass-model families."
+      },
+      {
+        "title": "Wong et al.: measured time delays in WGD 2038−4008",
+        "url": "https://arxiv.org/abs/2406.02683",
+        "roles": [
+          "observation",
+          "followup"
+        ],
+        "note": "Time-delay measurement; not a second independent set of delays in the modelling reference."
       }
     ],
-    "image_credit": "Server-generated WCS panel from raw_lens_panels_wcs.",
-    "image_credit_zh": "服务器 raw_lens_panels_wcs 生成的 WCS 面板。",
+    "image_credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+    "image_credit_zh": "NASA/ESA/CSA/STScI, public MAST imaging",
     "separation_arcsec": 2.5,
-    "separation_source": "Gaia GraL VI/STRIDES text describes WGD 2038-4008 as a quad with maximum separation 2.5 arcsec."
+    "separation_source": "Gaia GraL VI/STRIDES text describes WGD 2038-4008 as a quad with maximum separation 2.5 arcsec.",
+    "coordinate_source": "https://academic.oup.com/mnras/article/479/4/4345/5032807",
+    "coordinate_role": "Discovery position",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "lens",
+      "fov_arcsec": 13.0,
+      "bands": [
+        "F475X",
+        "F814W",
+        "F160W"
+      ],
+      "channels": {
+        "B": "F475X",
+        "G": "F814W",
+        "R": "F160W"
+      },
+      "credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+      "provenance_file": "assets/img/generated/wgd2038-4008-81ba43948c53.json",
+      "epoch_source": null,
+      "products": [
+        {
+          "label": "F475X · hst_15320_08_wfc3_uvis_f475x_idgc08_drc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_15320_08_wfc3_uvis_f475x_idgc08_drc.fits"
+        },
+        {
+          "label": "F814W · hst_15320_08_wfc3_uvis_f814w_idgc08_drc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_15320_08_wfc3_uvis_f814w_idgc08_drc.fits"
+        },
+        {
+          "label": "F160W · hst_15320_08_wfc3_ir_f160w_idgc08_drz.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_15320_08_wfc3_ir_f160w_idgc08_drz.fits"
+        }
+      ]
+    }
   },
   {
     "id": "at2016jka",
@@ -15977,14 +16297,14 @@
     "status": "Confirmed",
     "status_zh": "已认证",
     "images": "3",
-    "lens_redshift": "z_l ≈ 0.54",
+    "lens_redshift": "z_l ≈ 0.338",
     "source_redshift": "z_s ≈ 1.95",
     "discovery_year": "2016",
-    "ra": "03:32:38.6",
-    "dec": "-27:46:59",
-    "mast_query": "03:32:38.6 -27:46:59",
-    "summary": "Multiply imaged transient in the MACS J0138.0-2155 field, commonly discussed as SN Requiem; its delayed image makes it a benchmark for cluster-lens time-delay predictions.",
-    "summary_zh": "MACS J0138.0-2155 场中的多重成像暂现源，常称为 SN Requiem；其延迟像使其成为检验星系团透镜时延预测的基准系统。",
+    "ra": "01:38:03.630",
+    "dec": "-21:55:50.38",
+    "mast_query": "01:38:03.630 -21:55:50.38",
+    "summary": "SN Requiem in MACS J0138.0-2155. Three images were detected in 2016; the predicted late image is not included in this count.",
+    "summary_zh": "MACS J0138.0-2155 星系团中的 SN Requiem，2016 年检出三个像；预测的晚到像不计入此像数。",
     "tags": [
       "SN",
       "cluster",
@@ -15997,7 +16317,7 @@
       "HST",
       "时间延迟"
     ],
-    "thumbnail": "assets/img/thumbs/sn-refsdal.svg",
+    "thumbnail": "assets/img/generated/at2016jka-8b52ad3d4e25.png",
     "references": [
       {
         "title": "A Gravitationally Lensed Supernova with an Observable Two-Decade Time Delay",
@@ -16010,42 +16330,72 @@
         "url": "https://arxiv.org/abs/2106.08935"
       }
     ],
-    "image_credit": "Use MAST/HST/JWST release credit lines for any real stacked image.",
-    "image_credit_zh": "真实叠加图请按 MAST/HST/JWST 数据发布页标注版权和致谢。"
+    "image_credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+    "image_credit_zh": "NASA/ESA/CSA/STScI, public MAST imaging",
+    "coordinate_source": "https://arxiv.org/abs/2106.08935",
+    "coordinate_role": "Observed SN1",
+    "thumbnail_meta": {
+      "mode": "two_band",
+      "scene": "transient_field",
+      "fov_arcsec": 26.0,
+      "bands": [
+        "F105W",
+        "F160W"
+      ],
+      "channels": {
+        "left": "F105W",
+        "right": "F160W"
+      },
+      "credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+      "provenance_file": "assets/img/generated/at2016jka-8b52ad3d4e25.json",
+      "epoch_source": "HST GO 14496 visit 1 (2016 discovery imaging), not the 2019 template.",
+      "products": [
+        {
+          "label": "F105W · hst_14496_01_wfc3_ir_f105w_id3w01_drz.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_14496_01_wfc3_ir_f105w_id3w01_drz.fits"
+        },
+        {
+          "label": "F160W · hst_14496_01_wfc3_ir_f160w_id3w01_drz.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_14496_01_wfc3_ir_f160w_id3w01_drz.fits"
+        }
+      ]
+    }
   },
   {
     "id": "at2022riv",
-    "name": "AT 2022riv",
+    "name": "SN 2022riv",
     "category": "Lensed SN",
     "category_zh": "透镜超新星",
     "subtype": "Lensed SN Ia",
     "subtype_zh": "透镜 Ia 型超新星",
     "scale": "Cluster-scale",
     "scale_zh": "星系团尺度",
-    "status": "Candidate",
-    "status_zh": "候选",
-    "images": "",
-    "lens_redshift": "z_l ≈ 0.49",
-    "source_redshift": "z_s ≈ 1.78",
+    "status": "Confirmed",
+    "status_zh": "已认证",
+    "images": "1",
+    "lens_redshift": "z_l = 0.234",
+    "source_redshift": "z_s = 1.522",
     "discovery_year": "2022",
-    "ra": "00:14:21.2",
-    "dec": "-30:23:50",
-    "mast_query": "00:14:21.2 -30:23:50",
-    "summary": "A strongly lensed Type Ia SN in the RX J2129 cluster field, useful for combining spectroscopic classification, microlensing, and cluster-lens time-delay constraints.",
-    "summary_zh": "RX J2129 星系团场中的强透镜 Ia 型超新星，可用于联合光谱分类、微透镜效应和星系团透镜时延约束。",
+    "ra": "21:29:40.212",
+    "dec": "+00:05:24.18",
+    "mast_query": "21:29:40.212 +00:05:24.18",
+    "summary": "Spectroscopically classified Type Ia supernova behind RX J2129. One supernova image (S3) and three host-galaxy images were detected; inter-image supernova delays are model predictions.",
+    "summary_zh": "RX J2129 星系团后的透镜 Ia 型超新星，已有光谱分类。只检出一个超新星像（S3），宿主星系有三个像；超新星像间时延是模型预测值。",
     "tags": [
       "SN",
       "cluster",
       "JWST",
-      "candidate"
+      "HST",
+      "microlensing"
     ],
     "tags_zh": [
       "超新星",
       "星系团环境",
       "JWST",
-      "候选"
+      "HST",
+      "微引力透镜"
     ],
-    "thumbnail": "assets/img/thumbs/sn-h0pe.svg",
+    "thumbnail": "assets/img/generated/at2022riv-0e0fc6c0189e.png",
     "references": [
       {
         "title": "SN 2022riv in RX J2129: Discovery, Spectroscopic Classification, and Microlensing of a Strongly Lensed Type Ia Supernova from JWST and HST Observations",
@@ -16056,10 +16406,52 @@
         ],
         "note": "AT 2022riv / SN 2022riv discovery, classification, and microlensing analysis",
         "url": "https://arxiv.org/abs/2604.11882"
+      },
+      {
+        "title": "TNS AstroNote 2022-169: SN 2022riv discovery",
+        "roles": [
+          "discovery"
+        ],
+        "note": "Detected SN image S3 used as the archive search center.",
+        "url": "https://www.wis-tns.org/astronotes/astronote/2022-169"
       }
     ],
-    "image_credit": "Use MAST/HST/JWST release credit lines for any real stacked image.",
-    "image_credit_zh": "真实叠加图请按 MAST/HST/JWST 数据发布页标注版权和致谢。"
+    "image_credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+    "image_credit_zh": "NASA/ESA/CSA/STScI, public MAST imaging",
+    "coordinate_source": "https://www.wis-tns.org/astronotes/astronote/2022-169",
+    "coordinate_role": "Detected SN image S3",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "host_field",
+      "fov_arcsec": 14.0,
+      "bands": [
+        "F115W",
+        "F200W",
+        "F356W"
+      ],
+      "channels": {
+        "B": "F115W",
+        "G": "F200W",
+        "R": "F356W"
+      },
+      "credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+      "provenance_file": "assets/img/generated/at2022riv-0e0fc6c0189e.json",
+      "epoch_source": "JWST GO 2767 observation 002, RX J2129 field; no claim of other SN detections.",
+      "products": [
+        {
+          "label": "F115W · jw02767-o002_t001_nircam_clear-f115w_i2d.fits",
+          "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw02767/L3/t/o002/jw02767-o002_t001_nircam_clear-f115w_i2d.fits"
+        },
+        {
+          "label": "F200W · jw02767-o002_t001_nircam_clear-f200w_i2d.fits",
+          "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw02767/L3/t/o002/jw02767-o002_t001_nircam_clear-f200w_i2d.fits"
+        },
+        {
+          "label": "F356W · jw02767-o002_t001_nircam_clear-f356w_i2d.fits",
+          "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw02767/L3/t/o002/jw02767-o002_t001_nircam_clear-f356w_i2d.fits"
+        }
+      ]
+    }
   },
   {
     "id": "ps1-10afx",
@@ -16070,17 +16462,17 @@
     "subtype_zh": "透镜 Ia 型超新星",
     "scale": "Galaxy-scale",
     "scale_zh": "星系尺度",
-    "status": "Candidate",
-    "status_zh": "候选",
-    "images": "",
-    "lens_redshift": "z_l ≈ 1.12",
-    "source_redshift": "z_s ≈ 1.39",
+    "status": "Confirmed",
+    "status_zh": "已认证",
+    "images": "Unresolved",
+    "lens_redshift": "z_l = 1.1168",
+    "source_redshift": "z_s = 1.3883",
     "discovery_year": "2010",
-    "ra": "22:11:24.6",
-    "dec": "+00:09:44",
-    "mast_query": "22:11:24.6 +00:09:44",
-    "summary": "Type Ia supernova interpreted as a strongly magnified, unresolved galaxy-scale lensing event.",
-    "summary_zh": "Ia 型超新星，被解释为星系尺度透镜造成的强放大非分辨事件。",
+    "ra": "22:11:24.162",
+    "dec": "+00:09:43.49",
+    "mast_query": "22:11:24.162 +00:09:43.49",
+    "summary": "Spectroscopically classified Type Ia supernova magnified by a foreground galaxy. The individual supernova images were unresolved.",
+    "summary_zh": "前景星系强透镜放大的 Ia 型超新星。原始观测没有分辨出各个超新星像。",
     "tags": [
       "SN",
       "galaxy"
@@ -16089,7 +16481,7 @@
       "超新星",
       "星系透镜"
     ],
-    "thumbnail": "assets/img/thumbs/sn-zwicky.svg",
+    "thumbnail": "assets/img/generated/ps1-10afx-354371c53dc8.png",
     "references": [
       {
         "title": "Extraordinary Magnification of the Ordinary Type Ia Supernova PS1-10afx",
@@ -16116,45 +16508,81 @@
         ],
         "note": "Spectroscopic follow-up; arXiv abstract",
         "url": "https://arxiv.org/abs/1706.03770"
+      },
+      {
+        "title": "CDS/SIMBAD: PS1-10afx",
+        "url": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=PS1-10afx",
+        "roles": [
+          "observation"
+        ],
+        "note": "Source of the catalogue search position."
+      },
+      {
+        "title": "Quimby et al. 2014: PS1-10afx confirmed as a strongly lensed Type Ia supernova",
+        "url": "https://doi.org/10.1126/science.1250903",
+        "roles": [
+          "observation"
+        ],
+        "note": "Spectroscopic foreground redshift; the supernova images are unresolved."
       }
     ],
-    "image_credit": "Use MAST/HST/JWST release credit lines for any real stacked image.",
-    "image_credit_zh": "真实叠加图请按 MAST/HST/JWST 数据发布页标注版权和致谢。"
+    "image_credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+    "image_credit_zh": "NASA/ESA/CSA/STScI, public MAST imaging",
+    "coordinate_role": "Reported transient position",
+    "coordinate_source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=PS1-10afx",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "host_field",
+      "fov_arcsec": 10.0,
+      "bands": [
+        "F814W"
+      ],
+      "channels": {
+        "gray": "F814W"
+      },
+      "credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+      "provenance_file": "assets/img/generated/ps1-10afx-354371c53dc8.json",
+      "epoch_source": "HST GO 13326 visit 01 post-transient host.",
+      "products": [
+        {
+          "label": "F814W · hst_13326_01_acs_wfc_f814w_jc9y01_drc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_13326_01_acs_wfc_f814w_jc9y01_drc.fits"
+        }
+      ]
+    }
   },
   {
     "category": "Lensed SN",
     "category_zh": "透镜超新星",
-    "thumbnail": "assets/img/thumbs/sn-2025mkn.svg",
-    "image_credit": "Placeholder thumbnail; verify HST/JWST image credit before publication.",
-    "image_credit_zh": "占位缩略图；正式使用真实 HST/JWST 图像前请核对版权和致谢。",
+    "thumbnail": "assets/img/generated/sn-2025mkn-0acd7a392ed0.png",
+    "image_credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+    "image_credit_zh": "NASA/ESA/CSA/STScI, public MAST imaging",
     "id": "sn-2025mkn",
     "name": "SN 2025mkn",
     "subtype": "Lensed SN II",
     "subtype_zh": "透镜 II 型超新星",
     "scale": "Galaxy-scale",
     "scale_zh": "星系尺度",
-    "status": "Candidate",
-    "status_zh": "候选",
-    "images": "4",
-    "lens_redshift": "z_l TBD",
-    "source_redshift": "z_s ≈ 1.37",
+    "status": "Confirmed",
+    "status_zh": "已认证",
+    "images": "3",
+    "lens_redshift": "z_l = 0.4203 ± 0.0001",
+    "source_redshift": "z_s = 1.371 ± 0.001",
     "discovery_year": "2025",
-    "ra": "field to be curated",
-    "dec": "field to be curated",
-    "mast_query": "SN 2025mkn",
-    "summary": "A recently reported galaxy-scale lensed SN II candidate, currently most useful as a watch-list object for follow-up, classification, and lens-model refinement.",
-    "summary_zh": "新近报告的星系尺度透镜 II 型超新星候选体，目前更适合作为后续观测、分类和透镜模型改进的关注目标。",
+    "ra": "16:42:11.47",
+    "dec": "+55:31:02.45",
+    "mast_query": "16:42:11.47 +55:31:02.45",
+    "summary": "Spectroscopically confirmed Type II supernova. JWST resolved A1 and A2 and confirmed the fainter image B via broad Hα. A possible fourth image remains tentative. No numerical time delay is reported in the discovery paper.",
+    "summary_zh": "经光谱确认的 II 型超新星。JWST 分辨出 A1 和 A2，并通过宽 Hα 谱线确认了较暗的 B 像。第四个候选像仍待确认，发现论文未给出数值时延。",
     "tags": [
       "SN II",
       "galaxy lens",
-      "candidate",
-      "follow-up"
+      "three detected images"
     ],
     "tags_zh": [
       "II 型超新星",
       "星系透镜",
-      "候选",
-      "后续观测"
+      "三像已检出"
     ],
     "references": [
       {
@@ -16165,43 +16593,97 @@
         ],
         "note": "SN 2025mkn discovery and lensing interpretation",
         "url": "https://arxiv.org/abs/2604.07983"
+      },
+      {
+        "title": "SN 2025mkn JWST discovery data in MAST",
+        "roles": [
+          "observation",
+          "followup"
+        ],
+        "url": "https://doi.org/10.17909/xvy2-wa13"
+      },
+      {
+        "title": "SN 2025mkn published discovery and JWST confirmation",
+        "roles": [
+          "discovery",
+          "observation"
+        ],
+        "url": "https://doi.org/10.3847/2041-8213/ae6780"
+      },
+      {
+        "title": "SN 2025mkn JWST NIRSpec G140M/F100LP IFU cube (GO 3468 Obs 002)",
+        "roles": [
+          "observation",
+          "followup"
+        ],
+        "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw03468/L3/t/o002/jw03468-o002_t001_nirspec_g140m-f100lp_s3d.fits"
       }
-    ]
+    ],
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "host_field",
+      "fov_arcsec": 6.0,
+      "bands": [
+        "F150W",
+        "F200W",
+        "F277W"
+      ],
+      "channels": {
+        "B": "F150W",
+        "G": "F200W",
+        "R": "F277W"
+      },
+      "credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+      "provenance_file": "assets/img/generated/sn-2025mkn-0acd7a392ed0.json",
+      "epoch_source": "JWST GO 3468 observation 051; field rendering, not a difference image.",
+      "products": [
+        {
+          "label": "F150W · jw03468-o051_t001_nircam_clear-f150w_i2d.fits",
+          "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw03468/L3/t/o051/jw03468-o051_t001_nircam_clear-f150w_i2d.fits"
+        },
+        {
+          "label": "F200W · jw03468-o051_t001_nircam_clear-f200w_i2d.fits",
+          "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw03468/L3/t/o051/jw03468-o051_t001_nircam_clear-f200w_i2d.fits"
+        },
+        {
+          "label": "F277W · jw03468-o051_t001_nircam_clear-f277w_i2d.fits",
+          "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw03468/L3/t/o051/jw03468-o051_t001_nircam_clear-f277w_i2d.fits"
+        }
+      ]
+    }
   },
   {
     "category": "Lensed SN",
     "category_zh": "透镜超新星",
-    "thumbnail": "assets/img/thumbs/sn-winny.svg",
-    "image_credit": "Placeholder thumbnail; verify HST/JWST image credit before publication.",
-    "image_credit_zh": "占位缩略图；正式使用真实 HST/JWST 图像前请核对版权和致谢。",
+    "thumbnail": "assets/img/generated/sn-winny-6dc3a9bbbd61.png",
+    "image_credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+    "image_credit_zh": "NASA/ESA/CSA/STScI, public MAST imaging",
     "id": "sn-winny",
     "name": "SN 2025wny / SN Winny",
     "subtype": "Lensed superluminous SN I",
     "subtype_zh": "透镜 I 型超亮超新星",
     "scale": "Galaxy-scale",
     "scale_zh": "星系尺度",
-    "status": "Candidate",
-    "status_zh": "候选",
+    "status": "Confirmed",
+    "status_zh": "已认证",
     "images": "5",
-    "lens_redshift": "z_l TBD",
-    "source_redshift": "z_s ≈ 2.01",
+    "lens_redshift": "z_l = 0.3755 (G1), 0.3766 (G2)",
+    "source_redshift": "z_s = 2.0151 ± 0.0001",
     "discovery_year": "2025",
-    "ra": "field to be curated",
-    "dec": "field to be curated",
-    "mast_query": "SN 2025wny",
-    "summary": "A quadruply imaged superluminous SN candidate, useful for linking transient classification, lens-model constraints, and cadence requirements in galaxy-scale systems.",
-    "summary_zh": "四重成像的超亮超新星候选体，可用于连接暂现源分类、星系尺度透镜模型约束和巡天 cadence 需求。",
+    "ra": "07:16:34.506",
+    "dec": "+38:21:08.12",
+    "mast_query": "07:16:34.506 +38:21:08.12",
+    "summary": "Spectroscopically confirmed Type I superluminous supernova. HST and JWST follow-up resolved five supernova images (A–E); the discovery data resolved four. Photometric and spectroscopic delays are reported in the follow-up series.",
+    "summary_zh": "经光谱确认的 I 型超亮超新星。发现观测分辨出四个像，HST 和 JWST 后随观测分辨出五个像（A–E）。后续论文分别报告了测光和光谱时延。",
     "tags": [
       "superluminous SN",
-      "quad",
-      "galaxy lens",
-      "candidate"
+      "five images",
+      "galaxy lens"
     ],
     "tags_zh": [
       "超亮超新星",
-      "四重像",
-      "星系透镜",
-      "候选"
+      "五重像",
+      "星系透镜"
     ],
     "references": [
       {
@@ -16221,15 +16703,71 @@
         ],
         "note": "Keck/NIRC2 high-angular-resolution follow-up and preliminary lens modelling",
         "url": "https://arxiv.org/abs/2604.02418"
+      },
+      {
+        "title": "SN 2025wny space-based follow-up and five-image astrometry",
+        "roles": [
+          "followup",
+          "observation"
+        ],
+        "url": "https://arxiv.org/abs/2608.28413"
+      },
+      {
+        "title": "SN 2025wny spectroscopic time-delay measurements",
+        "roles": [
+          "observation",
+          "followup"
+        ],
+        "url": "https://arxiv.org/abs/2608.28416"
+      },
+      {
+        "title": "SN 2025wny photometric time-delay measurements",
+        "roles": [
+          "observation",
+          "followup"
+        ],
+        "url": "https://arxiv.org/abs/2608.28427"
       }
-    ]
+    ],
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "transient_field",
+      "fov_arcsec": 12.0,
+      "bands": [
+        "F115W",
+        "F150W",
+        "F277W"
+      ],
+      "channels": {
+        "B": "F115W",
+        "G": "F150W",
+        "R": "F277W"
+      },
+      "credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+      "provenance_file": "assets/img/generated/sn-winny-6dc3a9bbbd61.json",
+      "epoch_source": "JWST GO 5564 observation 001; contemporaneous NIRCam field, not a difference image.",
+      "products": [
+        {
+          "label": "F115W · jw05564-o001_t002_nircam_clear-f115w_i2d.fits",
+          "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw05564/L3/t/o001/jw05564-o001_t002_nircam_clear-f115w_i2d.fits"
+        },
+        {
+          "label": "F150W · jw05564-o001_t002_nircam_clear-f150w_i2d.fits",
+          "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw05564/L3/t/o001/jw05564-o001_t002_nircam_clear-f150w_i2d.fits"
+        },
+        {
+          "label": "F277W · jw05564-o001_t002_nircam_clear-f277w_i2d.fits",
+          "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw05564/L3/t/o001/jw05564-o001_t002_nircam_clear-f277w_i2d.fits"
+        }
+      ]
+    }
   },
   {
     "category": "Lensed SN",
     "category_zh": "透镜超新星",
-    "thumbnail": "assets/img/thumbs/sn-encore.svg",
-    "image_credit": "Placeholder thumbnail; verify HST/JWST image credit before publication.",
-    "image_credit_zh": "占位缩略图；正式使用真实 HST/JWST 图像前请核对版权和致谢。",
+    "thumbnail": "assets/img/generated/sn-encore-e6fdf774f9c2.png",
+    "image_credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+    "image_credit_zh": "NASA/ESA/CSA/STScI, public MAST imaging",
     "id": "sn-encore",
     "name": "SN Encore",
     "subtype": "Lensed SN Ia",
@@ -16238,15 +16776,15 @@
     "scale_zh": "星系团尺度",
     "status": "Confirmed",
     "status_zh": "已确认",
-    "images": "5",
+    "images": "3",
     "lens_redshift": "z_l ≈ 0.34",
     "source_redshift": "z_s ≈ 1.95",
     "discovery_year": "2023",
-    "ra": "01:38:00.0",
-    "dec": "-21:55:00",
-    "mast_query": "MACS J0138.0-2155",
-    "summary": "A second multiply imaged SN in the same lensed host field as SN Requiem, making it a valuable consistency test for cluster mass models and time-delay predictions.",
-    "summary_zh": "与 SN Requiem 位于同一透镜宿主场中的第二个多重成像超新星，是检验星系团质量模型和时延预测一致性的关键系统。",
+    "ra": "01:38:03.1654",
+    "dec": "-21:55:47.7897",
+    "mast_query": "01:38:03.1654 -21:55:47.7897",
+    "summary": "JWST follow-up detected Encore images 1a, 1b and faint 1c. Model-predicted images are not included in the observed count.",
+    "summary_zh": "JWST 后随观测检出 Encore 的 1a、1b 和较暗的 1c；模型预测的像不计入已检出像数。",
     "tags": [
       "SN Ia",
       "cluster",
@@ -16286,32 +16824,82 @@
         ],
         "note": "SN Encore lens-model comparison and cosmographic inference",
         "url": "https://arxiv.org/abs/2509.12319"
+      },
+      {
+        "title": "Grillo et al.: SN Encore measured image positions (Table 4)",
+        "url": "https://arxiv.org/html/2503.09718#S4.T4",
+        "roles": [
+          "observation"
+        ],
+        "note": "Catalogue center is observed 1a."
+      },
+      {
+        "title": "Pierel et al.: SN Encore observations",
+        "url": "https://arxiv.org/html/2509.12301",
+        "roles": [
+          "observation"
+        ],
+        "note": "Figure 1 distinguishes three detected positions from model predictions."
       }
-    ]
+    ],
+    "coordinate_role": "Observed SN 1a, reconstructed from Table 4 tangent offsets",
+    "coordinate_source": "https://arxiv.org/html/2503.09718#S4.T4",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "transient_field",
+      "fov_arcsec": 17.0,
+      "bands": [
+        "F115W",
+        "F200W",
+        "F356W"
+      ],
+      "channels": {
+        "B": "F115W",
+        "G": "F200W",
+        "R": "F356W"
+      },
+      "credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+      "provenance_file": "assets/img/generated/sn-encore-e6fdf774f9c2.json",
+      "epoch_source": "JWST GO 6549 observation 001; this is an on-source field centered on 1a/1b, not a census of all images.",
+      "products": [
+        {
+          "label": "F115W · jw06549-o001_t001_nircam_clear-f115w_i2d.fits",
+          "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw06549/L3/t/o001/jw06549-o001_t001_nircam_clear-f115w_i2d.fits"
+        },
+        {
+          "label": "F200W · jw06549-o001_t001_nircam_clear-f200w_i2d.fits",
+          "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw06549/L3/t/o001/jw06549-o001_t001_nircam_clear-f200w_i2d.fits"
+        },
+        {
+          "label": "F356W · jw06549-o001_t001_nircam_clear-f356w_i2d.fits",
+          "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw06549/L3/t/o001/jw06549-o001_t001_nircam_clear-f356w_i2d.fits"
+        }
+      ]
+    }
   },
   {
     "category": "Lensed SN",
     "category_zh": "透镜超新星",
-    "thumbnail": "assets/img/thumbs/sn-eos.svg",
-    "image_credit": "Placeholder thumbnail; verify HST/JWST image credit before publication.",
-    "image_credit_zh": "占位缩略图；正式使用真实 HST/JWST 图像前请核对版权和致谢。",
+    "thumbnail": "assets/img/generated/sn-eos-3776283f8dfc.png",
+    "image_credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+    "image_credit_zh": "NASA/ESA/CSA/STScI, public MAST imaging",
     "id": "sn-eos",
     "name": "SN Eos",
     "subtype": "Lensed SN II",
     "subtype_zh": "透镜 II 型超新星",
     "scale": "Cluster-scale",
     "scale_zh": "星系团尺度",
-    "status": "Candidate",
-    "status_zh": "候选",
-    "images": "5",
-    "lens_redshift": "z_l TBD",
-    "source_redshift": "z_s ≈ 5.13",
+    "status": "Confirmed",
+    "status_zh": "已认证",
+    "images": "2",
+    "lens_redshift": "z_l ≈ 0.35",
+    "source_redshift": "z_s = 5.133 ± 0.001",
     "discovery_year": "2025",
-    "ra": "field to be curated",
-    "dec": "field to be curated",
-    "mast_query": "SN Eos",
-    "summary": "A very high-redshift lensed SN II candidate, important for assessing how cluster magnification and time-delay predictions extend transient discovery to the early Universe.",
-    "summary_zh": "极高红移的透镜 II 型超新星候选体，有助于评估星系团放大和时延预测如何把暂现源发现推进到早期宇宙。",
+    "ra": "19:31:49.2200",
+    "dec": "-26:34:29.4236",
+    "mast_query": "19:31:49.2200 -26:34:29.4236",
+    "summary": "Spectroscopically confirmed Type II supernova in MACS J1931.8−2635. Images 101.1 and 101.2 were detected. The discovery paper’s cluster model predicts three additional images and places 101.2 0.99 ± 0.33 days after 101.1 in the observer frame.",
+    "summary_zh": "MACS J1931.8−2635 星系团中的 II 型超新星，已获光谱确认。已探测到 101.1 和 101.2 两个像。发现论文的团透镜模型还预测了另外三个像，并给出观测者系中 101.2 比 101.1 晚到 0.99 ± 0.33 天。",
     "tags": [
       "SN II",
       "cluster",
@@ -16333,8 +16921,70 @@
         ],
         "note": "SN Eos spectroscopic confirmation and high-redshift Type II classification",
         "url": "https://arxiv.org/abs/2601.04156"
+      },
+      {
+        "title": "MACS J1931.8−2635 strong-lens model and SN Eos image predictions",
+        "roles": [
+          "modelling"
+        ],
+        "url": "https://doi.org/10.3847/1538-4357/ae7a59"
+      },
+      {
+        "title": "SN Eos JWST follow-up program and visit status",
+        "roles": [
+          "followup"
+        ],
+        "url": "https://www.stsci.edu/jwst-program-info/visits/?program=12299"
+      },
+      {
+        "title": "SN Eos JWST NIRCam F277W follow-up mosaic",
+        "roles": [
+          "observation",
+          "followup"
+        ],
+        "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw12299/L3/t/o001/jw12299-o001_t001_nircam_clear-f277w_i2d.fits"
+      },
+      {
+        "title": "SN Eos JWST MIRI F770W follow-up mosaic",
+        "roles": [
+          "observation",
+          "followup"
+        ],
+        "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw12299/L3/t/o003/jw12299-o003_t001_miri_f770w_i2d.fits"
       }
-    ]
+    ],
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "transient_field",
+      "fov_arcsec": 8.0,
+      "bands": [
+        "F277W",
+        "F356W",
+        "F444W"
+      ],
+      "channels": {
+        "B": "F277W",
+        "G": "F356W",
+        "R": "F444W"
+      },
+      "credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+      "provenance_file": "assets/img/generated/sn-eos-3776283f8dfc.json",
+      "epoch_source": "JWST GO 12299 observation 001; colors from a single NIRCam visit.",
+      "products": [
+        {
+          "label": "F277W · jw12299-o001_t001_nircam_clear-f277w_i2d.fits",
+          "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw12299/L3/t/o001/jw12299-o001_t001_nircam_clear-f277w_i2d.fits"
+        },
+        {
+          "label": "F356W · jw12299-o001_t001_nircam_clear-f356w_i2d.fits",
+          "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw12299/L3/t/o001/jw12299-o001_t001_nircam_clear-f356w_i2d.fits"
+        },
+        {
+          "label": "F444W · jw12299-o001_t001_nircam_clear-f444w_i2d.fits",
+          "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw12299/L3/t/o001/jw12299-o001_t001_nircam_clear-f444w_i2d.fits"
+        }
+      ]
+    }
   },
   {
     "id": "sn-h0pe",
@@ -16351,9 +17001,9 @@
     "lens_redshift": "z_l ≈ 0.35",
     "source_redshift": "z_s ≈ 1.78",
     "discovery_year": "2024",
-    "ra": "11:27:13.3",
-    "dec": "+42:28:24",
-    "mast_query": "11:27:13.3 +42:28:24",
+    "ra": "11:27:15.60",
+    "dec": "+42:28:33.8",
+    "mast_query": "11:27:15.60 +42:28:33.8",
     "summary": "Type Ia supernova triply imaged in a JWST cluster field, used for time-delay and H0 inference.",
     "summary_zh": "Ia 型超新星，在 JWST 星系团场中呈三重像，用于时间延迟和 H0 推断。",
     "tags": [
@@ -16372,7 +17022,7 @@
       "时间延迟",
       "H0 测量"
     ],
-    "thumbnail": "assets/img/thumbs/sn-h0pe.svg",
+    "thumbnail": "assets/img/generated/sn-h0pe-b2f33ee834d9.png",
     "references": [
       {
         "title": "SN H0pe: The First Measurement of H0 from a Multiply-Imaged Type Ia Supernova, Discovered by JWST",
@@ -16392,10 +17042,52 @@
         ],
         "note": "arXiv abstract",
         "url": "https://arxiv.org/abs/2403.18954"
+      },
+      {
+        "title": "TNS: SN H0pe discovery",
+        "url": "https://www.wis-tns.org/node/153184",
+        "roles": [
+          "observation"
+        ],
+        "note": "Source of the catalogue search position."
       }
     ],
-    "image_credit": "Use MAST/HST/JWST release credit lines for any real stacked image.",
-    "image_credit_zh": "真实叠加图请按 MAST/HST/JWST 数据发布页标注版权和致谢。"
+    "image_credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+    "image_credit_zh": "NASA/ESA/CSA/STScI, public MAST imaging",
+    "coordinate_role": "Discovery image b",
+    "coordinate_source": "https://www.wis-tns.org/node/153184",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "transient_field",
+      "fov_arcsec": 24.0,
+      "bands": [
+        "F150W",
+        "F277W",
+        "F444W"
+      ],
+      "channels": {
+        "B": "F150W",
+        "G": "F277W",
+        "R": "F444W"
+      },
+      "credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+      "provenance_file": "assets/img/generated/sn-h0pe-b2f33ee834d9.json",
+      "epoch_source": "JWST GO 4446 observation 002 targeting SN image b; field at a single observing epoch.",
+      "products": [
+        {
+          "label": "F150W · jw04446-o002_t009_nircam_clear-f150w_i2d.fits",
+          "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw04446/L3/t/o002/jw04446-o002_t009_nircam_clear-f150w_i2d.fits"
+        },
+        {
+          "label": "F277W · jw04446-o002_t009_nircam_clear-f277w_i2d.fits",
+          "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw04446/L3/t/o002/jw04446-o002_t009_nircam_clear-f277w_i2d.fits"
+        },
+        {
+          "label": "F444W · jw04446-o002_t009_nircam_clear-f444w_i2d.fits",
+          "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw04446/L3/t/o002/jw04446-o002_t009_nircam_clear-f444w_i2d.fits"
+        }
+      ]
+    }
   },
   {
     "id": "sn-refsdal",
@@ -16412,9 +17104,9 @@
     "lens_redshift": "z_l ≈ 0.54",
     "source_redshift": "z_s ≈ 1.49",
     "discovery_year": "2014",
-    "ra": "11:49:35.7",
-    "dec": "+22:23:55",
-    "mast_query": "11:49:35.7 +22:23:55",
+    "ra": "11:49:35.574",
+    "dec": "+22:23:44.26",
+    "mast_query": "11:49:35.574 +22:23:44.26",
     "summary": "Core-collapse supernova multiply imaged by the cluster MACS J1149.5+2223; time delays are used for cluster-lens and H0 studies.",
     "summary_zh": "核心坍缩型超新星，由星系团 MACS J1149.5+2223 多重成像；时间延迟用于星系团透镜和 H0 研究。",
     "tags": [
@@ -16431,7 +17123,7 @@
       "时间延迟",
       "H0 测量"
     ],
-    "thumbnail": "assets/img/thumbs/sn-refsdal.svg",
+    "thumbnail": "assets/img/generated/sn-refsdal-b87c768d69b1.png",
     "references": [
       {
         "title": "Multiple Images of a Highly Magnified Supernova Formed by an Early-Type Cluster Galaxy Lens",
@@ -16450,10 +17142,52 @@
         ],
         "note": "arXiv abstract",
         "url": "https://arxiv.org/abs/1411.6443"
+      },
+      {
+        "title": "Kelly et al. 2015: SN Refsdal discovery (Table 1)",
+        "url": "https://arxiv.org/pdf/1411.6009",
+        "roles": [
+          "observation"
+        ],
+        "note": "Coordinate source."
       }
     ],
-    "image_credit": "Use MAST/HST/JWST release credit lines for any real stacked image.",
-    "image_credit_zh": "真实叠加图请按 MAST/HST/JWST 数据发布页标注版权和致谢。"
+    "image_credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+    "image_credit_zh": "NASA/ESA/CSA/STScI, public MAST imaging",
+    "coordinate_source": "https://arxiv.org/pdf/1411.6009",
+    "coordinate_role": "Published S1 position",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "transient_field",
+      "fov_arcsec": 10.0,
+      "bands": [
+        "F105W",
+        "F125W",
+        "F140W"
+      ],
+      "channels": {
+        "B": "F105W",
+        "G": "F125W",
+        "R": "F140W"
+      },
+      "credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+      "provenance_file": "assets/img/generated/sn-refsdal-b87c768d69b1.json",
+      "epoch_source": "Discovery-era HST GO 13504, 2014-11-21. This crop targets S1–S4, not the later SX image.",
+      "products": [
+        {
+          "label": "F105W · hst_13504_a1_wfc3_ir_f105w_icdua1_drz.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_13504_a1_wfc3_ir_f105w_icdua1_drz.fits"
+        },
+        {
+          "label": "F125W · hst_13504_32_wfc3_ir_f125w_icdu32_drz.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_13504_32_wfc3_ir_f125w_icdu32_drz.fits"
+        },
+        {
+          "label": "F140W · hst_13504_a1_wfc3_ir_f140w_icdua1_drz.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_13504_a1_wfc3_ir_f140w_icdua1_drz.fits"
+        }
+      ]
+    }
   },
   {
     "id": "sn-zwicky",
@@ -16470,9 +17204,9 @@
     "lens_redshift": "z_l ≈ 0.23",
     "source_redshift": "z_s ≈ 0.35",
     "discovery_year": "2022",
-    "ra": "17:14:48.5",
-    "dec": "+34:49:23",
-    "mast_query": "17:14:48.5 +34:49:23",
+    "ra": "17:35:44.328",
+    "dec": "+04:49:56.86",
+    "mast_query": "17:35:44.328 +04:49:56.86",
     "summary": "Type Ia supernova discovered in unresolved ZTF data and later resolved as a compact four-image lens.",
     "summary_zh": "Ia 型超新星，最初由 ZTF 非分辨数据发现，后续被解析为紧凑四重像透镜。",
     "tags": [
@@ -16487,7 +17221,7 @@
       "四重像",
       "HST"
     ],
-    "thumbnail": "assets/img/thumbs/sn-zwicky.svg",
+    "thumbnail": "assets/img/generated/sn-zwicky-798871008101.png",
     "references": [
       {
         "title": "LensWatch: I. Resolved HST Observations and Constraints on the Strongly-Lensed Type Ia Supernova 2022qmx (\"SN Zwicky\")",
@@ -16497,10 +17231,52 @@
         ],
         "note": "arXiv abstract",
         "url": "https://arxiv.org/abs/2211.03772"
+      },
+      {
+        "title": "TNS: SN 2022qmx",
+        "url": "https://www.wis-tns.org/object/2022qmx",
+        "roles": [
+          "observation"
+        ],
+        "note": "Source of the catalogue search position."
       }
     ],
-    "image_credit": "Use MAST/HST/JWST release credit lines for any real stacked image.",
-    "image_credit_zh": "真实叠加图请按 MAST/HST/JWST 数据发布页标注版权和致谢。"
+    "image_credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+    "image_credit_zh": "NASA/ESA/CSA/STScI, public MAST imaging",
+    "coordinate_role": "TNS discovery position",
+    "coordinate_source": "https://www.wis-tns.org/object/2022qmx",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "transient_field",
+      "fov_arcsec": 7.0,
+      "bands": [
+        "F475W",
+        "F625W",
+        "F814W"
+      ],
+      "channels": {
+        "B": "F475W",
+        "G": "F625W",
+        "R": "F814W"
+      },
+      "credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+      "provenance_file": "assets/img/generated/sn-zwicky-798871008101.json",
+      "epoch_source": "HST GO 16264 visit 16; published four-image follow-up field.",
+      "products": [
+        {
+          "label": "F475W · hst_16264_16_wfc3_uvis_f475w_iebc16_drc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_16264_16_wfc3_uvis_f475w_iebc16_drc.fits"
+        },
+        {
+          "label": "F625W · hst_16264_16_wfc3_uvis_f625w_iebc16_drc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_16264_16_wfc3_uvis_f625w_iebc16_drc.fits"
+        },
+        {
+          "label": "F814W · hst_16264_16_wfc3_uvis_f814w_iebc16_drc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_16264_16_wfc3_uvis_f814w_iebc16_drc.fits"
+        }
+      ]
+    }
   },
   {
     "id": "iptf16geu",
@@ -16517,9 +17293,9 @@
     "lens_redshift": "z_l ≈ 0.216",
     "source_redshift": "z_s ≈ 0.409",
     "discovery_year": "2016",
-    "ra": "21:16:27.4",
-    "dec": "+40:55:03",
-    "mast_query": "21:16:27.4 +40:55:03",
+    "ra": "21:04:15.863",
+    "dec": "-06:20:24.50",
+    "mast_query": "21:04:15.863 -06:20:24.50",
     "summary": "Type Ia supernova resolved into four images by a galaxy-scale lens.",
     "summary_zh": "Ia 型超新星，由星系尺度透镜分解为四个像。",
     "tags": [
@@ -16542,9 +17318,19 @@
         ],
         "note": "arXiv abstract",
         "url": "https://arxiv.org/abs/1611.00014"
+      },
+      {
+        "title": "TNS: SN 2016geu",
+        "url": "https://www.wis-tns.org/object/2016geu",
+        "roles": [
+          "observation"
+        ],
+        "note": "Source of the catalogue search position."
       }
     ],
     "image_credit": "Use MAST/HST/JWST release credit lines for any real stacked image.",
-    "image_credit_zh": "真实叠加图请按 MAST/HST/JWST 数据发布页标注版权和致谢。"
+    "image_credit_zh": "真实叠加图请按 MAST/HST/JWST 数据发布页标注版权和致谢。",
+    "coordinate_role": "TNS discovery position",
+    "coordinate_source": "https://www.wis-tns.org/object/2016geu"
   }
 ]

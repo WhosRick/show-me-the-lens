@@ -1,0 +1,140 @@
+{
+  "version": "1.0",
+  "id": "sn-2025mkn",
+  "mode": "rgb",
+  "scene": "host_field",
+  "channels": {
+    "B": "F150W",
+    "G": "F200W",
+    "R": "F277W"
+  },
+  "center_icrs_deg": [
+    250.54779166666665,
+    55.51734722222222
+  ],
+  "center_role": "Detected SN A1 reference position",
+  "center_source": "https://arxiv.org/abs/2604.07983",
+  "fov_arcsec": 6.0,
+  "pixels_per_band": 384,
+  "orientation": "north up, east left",
+  "projection": "ICRS TAN",
+  "display_only": true,
+  "common_valid_fraction": 1.0,
+  "bands": [
+    {
+      "filter": "F150W",
+      "um": 1.501,
+      "products": [
+        {
+          "product": "jw03468-o051_t001_nircam_clear-f150w_i2d.fits",
+          "archive": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw03468/L3/t/o051/jw03468-o051_t001_nircam_clear-f150w_i2d.fits",
+          "program": "03468",
+          "taken_mjd": 60901.912622372685,
+          "latest_mjd": 60901.91597758102,
+          "band_header": [
+            "F150W"
+          ],
+          "masks": [
+            "WHT"
+          ],
+          "coverage_fraction": 1.0,
+          "native_scale_arcsec": [
+            0.0312260586877291,
+            0.0312260586877291
+          ],
+          "wcs_offset_arcsec": [
+            0,
+            0
+          ],
+          "offset_source": null,
+          "wcs_roundtrip_arcsec": 8.986375698621177e-11,
+          "center_ok": true,
+          "bunit": "MJy/sr"
+        }
+      ],
+      "stretch": {
+        "black": -0.004977696617472828,
+        "white": 13.39183665720769,
+        "curve": "asinh(8x)"
+      }
+    },
+    {
+      "filter": "F200W",
+      "um": 1.989,
+      "products": [
+        {
+          "product": "jw03468-o051_t001_nircam_clear-f200w_i2d.fits",
+          "archive": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw03468/L3/t/o051/jw03468-o051_t001_nircam_clear-f200w_i2d.fits",
+          "program": "03468",
+          "taken_mjd": 60901.90640829861,
+          "latest_mjd": 60901.90976350694,
+          "band_header": [
+            "F200W"
+          ],
+          "masks": [
+            "WHT"
+          ],
+          "coverage_fraction": 1.0,
+          "native_scale_arcsec": [
+            0.031227492740983815,
+            0.031227492740983815
+          ],
+          "wcs_offset_arcsec": [
+            0,
+            0
+          ],
+          "offset_source": null,
+          "wcs_roundtrip_arcsec": 8.144549166367923e-11,
+          "center_ok": true,
+          "bunit": "MJy/sr"
+        }
+      ],
+      "stretch": {
+        "black": -0.24861985617633536,
+        "white": 15.648754220567412,
+        "curve": "asinh(8x)"
+      }
+    },
+    {
+      "filter": "F277W",
+      "um": 2.762,
+      "products": [
+        {
+          "product": "jw03468-o051_t001_nircam_clear-f277w_i2d.fits",
+          "archive": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw03468/L3/t/o051/jw03468-o051_t001_nircam_clear-f277w_i2d.fits",
+          "program": "03468",
+          "taken_mjd": 60901.90640829861,
+          "latest_mjd": 60901.91597758102,
+          "band_header": [
+            "F277W"
+          ],
+          "masks": [
+            "WHT"
+          ],
+          "coverage_fraction": 1.0,
+          "native_scale_arcsec": [
+            0.06290482478551884,
+            0.06290482478551884
+          ],
+          "wcs_offset_arcsec": [
+            0,
+            0
+          ],
+          "offset_source": null,
+          "wcs_roundtrip_arcsec": 5.7928104539383195e-11,
+          "center_ok": true,
+          "bunit": "MJy/sr"
+        }
+      ],
+      "stretch": {
+        "black": 0.12697908054928156,
+        "white": 16.81459692800077,
+        "curve": "asinh(8x)"
+      }
+    }
+  ],
+  "compact_anchor_checks": [],
+  "registration_scope": "Independent WCS checks. Relative offsets applied only where listed. Not a PSF-matched or photometric product.",
+  "credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+  "epoch_source": "JWST GO 3468 observation 051; field rendering, not a difference image."
+}

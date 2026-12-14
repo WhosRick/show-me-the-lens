@@ -1,0 +1,102 @@
+{
+  "version": "1.0",
+  "id": "at2016jka",
+  "mode": "two_band",
+  "scene": "transient_field",
+  "channels": {
+    "left": "F105W",
+    "right": "F160W"
+  },
+  "center_icrs_deg": [
+    24.512604166666666,
+    -21.929008333333336
+  ],
+  "center_role": "Center of the three 2016 Requiem detection positions",
+  "center_source": "https://arxiv.org/abs/2106.08935",
+  "fov_arcsec": 26.0,
+  "pixels_per_band": 384,
+  "orientation": "north up, east left",
+  "projection": "ICRS TAN",
+  "display_only": true,
+  "common_valid_fraction": 1.0,
+  "bands": [
+    {
+      "filter": "F105W",
+      "um": 1.056,
+      "products": [
+        {
+          "product": "hst_14496_01_wfc3_ir_f105w_id3w01_drz.fits",
+          "archive": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_14496_01_wfc3_ir_f105w_id3w01_drz.fits",
+          "program": "14496",
+          "taken_mjd": 57588.03041115,
+          "latest_mjd": 57588.12222782,
+          "band_header": [
+            "F105W"
+          ],
+          "masks": [
+            "WHT"
+          ],
+          "coverage_fraction": 1.0,
+          "native_scale_arcsec": [
+            0.12825000286102078,
+            0.1282500028610226
+          ],
+          "wcs_offset_arcsec": [
+            0,
+            0
+          ],
+          "offset_source": null,
+          "wcs_roundtrip_arcsec": 7.737246321688141e-11,
+          "center_ok": true,
+          "bunit": "ELECTRONS/S"
+        }
+      ],
+      "stretch": {
+        "black": 0.701877359652457,
+        "white": 8.747068299660063,
+        "curve": "asinh(8x)"
+      }
+    },
+    {
+      "filter": "F160W",
+      "um": 1.537,
+      "products": [
+        {
+          "product": "hst_14496_01_wfc3_ir_f160w_id3w01_drz.fits",
+          "archive": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_14496_01_wfc3_ir_f160w_id3w01_drz.fits",
+          "program": "14496",
+          "taken_mjd": 57587.96864041,
+          "latest_mjd": 57587.98965819,
+          "band_header": [
+            "F160W"
+          ],
+          "masks": [
+            "WHT"
+          ],
+          "coverage_fraction": 1.0,
+          "native_scale_arcsec": [
+            0.12825000286102078,
+            0.1282500028610226
+          ],
+          "wcs_offset_arcsec": [
+            0,
+            0
+          ],
+          "offset_source": null,
+          "wcs_roundtrip_arcsec": 7.737246321688141e-11,
+          "center_ok": true,
+          "bunit": "ELECTRONS/S"
+        }
+      ],
+      "stretch": {
+        "black": 0.6181309799755816,
+        "white": 13.790500525344505,
+        "curve": "asinh(8x)"
+      }
+    }
+  ],
+  "compact_anchor_checks": [],
+  "registration_scope": "Independent WCS checks. Relative offsets applied only where listed. Not a PSF-matched or photometric product.",
+  "credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+  "epoch_source": "HST GO 14496 visit 1 (2016 discovery imaging), not the 2019 template."
+}

@@ -944,3 +944,18 @@ input[type="search"]:focus {
 .hero .eyebrow {
   font-size: 0.86rem;
 }
+
+/* Observatory images retain every edge of the WCS field; never crop via CSS. */
+.table-thumb { object-fit: contain; }
+.image-preview { min-width: 0; margin: 0; align-self: start; background: #101319; border-right: 1px solid var(--line); }
+.dialog-layout .detail-thumb { display: block; height: auto; min-height: 0; max-height: 420px; object-fit: contain; border: 0; background: #080a0c; }
+.image-preview figcaption { padding: .9rem 1rem 1rem; display: grid; gap: .55rem; color: #ece7d9; font-size: .88rem; overflow-wrap: anywhere; }
+.image-preview figcaption small { display: block; line-height: 1.4; }
+.thumb-source-links { margin: 0; padding: 0 0 0 1.05rem; font-size: .76rem; }
+.thumb-source-links a,.thumb-provenance { color: var(--gold-bright); }
+.thumb-unavailable { display: grid; gap: .5rem; align-content: center; padding: 1.25rem; color: #d9d8d4; background: #15171d; text-align: center; }
+.thumb-unavailable.compact { width: 112px; min-height: 52px; padding: .45rem; border: 1px solid var(--line); border-radius: 6px; font-size: .72rem; white-space: normal; }
+@media (max-width: 820px) {
+  .image-preview { border-right: 0; border-bottom: 1px solid var(--line); }
+  .dialog-layout .detail-thumb { max-height: 320px; min-height: 0; }
+}

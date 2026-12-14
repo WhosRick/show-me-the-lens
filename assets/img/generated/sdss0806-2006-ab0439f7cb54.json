@@ -1,0 +1,140 @@
+{
+  "version": "1.0",
+  "id": "sdss0806-2006",
+  "mode": "rgb",
+  "scene": "lens",
+  "channels": {
+    "B": "F475X",
+    "G": "F814W",
+    "R": "F160W"
+  },
+  "center_icrs_deg": [
+    121.59874999999998,
+    20.108861111111114
+  ],
+  "center_role": "Catalogue system coordinates",
+  "center_source": "https://www.stsci.edu/hst-program-info/visits/?program=17199",
+  "fov_arcsec": 10.0,
+  "pixels_per_band": 384,
+  "orientation": "north up, east left",
+  "projection": "ICRS TAN",
+  "display_only": true,
+  "common_valid_fraction": 1.0,
+  "bands": [
+    {
+      "filter": "F475X",
+      "um": 0.494,
+      "products": [
+        {
+          "product": "hst_17199_04_wfc3_uvis_f475x_iexj04_drc.fits",
+          "archive": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_17199_04_wfc3_uvis_f475x_iexj04_drc.fits",
+          "program": "17199",
+          "taken_mjd": 60038.17351922,
+          "latest_mjd": 60038.25143568,
+          "band_header": [
+            "F475X"
+          ],
+          "masks": [
+            "WHT"
+          ],
+          "coverage_fraction": 1.0,
+          "native_scale_arcsec": [
+            0.039619999999998004,
+            0.0396199999999998
+          ],
+          "wcs_offset_arcsec": [
+            0,
+            0
+          ],
+          "offset_source": null,
+          "wcs_roundtrip_arcsec": 7.473558139036178e-11,
+          "center_ok": true,
+          "bunit": "ELECTRONS/S"
+        }
+      ],
+      "stretch": {
+        "black": 0.04072456027265306,
+        "white": 0.08575387245538765,
+        "curve": "asinh(8x)"
+      }
+    },
+    {
+      "filter": "F814W",
+      "um": 0.805,
+      "products": [
+        {
+          "product": "hst_17199_04_wfc3_uvis_f814w_iexj04_drc.fits",
+          "archive": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_17199_04_wfc3_uvis_f814w_iexj04_drc.fits",
+          "program": "17199",
+          "taken_mjd": 60038.18187552,
+          "latest_mjd": 60038.20318346,
+          "band_header": [
+            "F814W"
+          ],
+          "masks": [
+            "WHT"
+          ],
+          "coverage_fraction": 1.0,
+          "native_scale_arcsec": [
+            0.039619999999998004,
+            0.0396199999999998
+          ],
+          "wcs_offset_arcsec": [
+            0,
+            0
+          ],
+          "offset_source": null,
+          "wcs_roundtrip_arcsec": 7.473558139036178e-11,
+          "center_ok": true,
+          "bunit": "ELECTRONS/S"
+        }
+      ],
+      "stretch": {
+        "black": 0.02340939852274345,
+        "white": 0.049577381680639424,
+        "curve": "asinh(8x)"
+      }
+    },
+    {
+      "filter": "F160W",
+      "um": 1.537,
+      "products": [
+        {
+          "product": "hst_17199_04_wfc3_ir_f160w_iexj04_drz.fits",
+          "archive": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_17199_04_wfc3_ir_f160w_iexj04_drz.fits",
+          "program": "17199",
+          "taken_mjd": 60038.25355975,
+          "latest_mjd": 60038.32072679,
+          "band_header": [
+            "F160W"
+          ],
+          "masks": [
+            "WHT"
+          ],
+          "coverage_fraction": 1.0,
+          "native_scale_arcsec": [
+            0.12824999999999642,
+            0.12825
+          ],
+          "wcs_offset_arcsec": [
+            0,
+            0
+          ],
+          "offset_source": null,
+          "wcs_roundtrip_arcsec": 4.804090074771903e-11,
+          "center_ok": true,
+          "bunit": "ELECTRONS/S"
+        }
+      ],
+      "stretch": {
+        "black": 0.8544546628461626,
+        "white": 23.396202598952115,
+        "curve": "asinh(8x)"
+      }
+    }
+  ],
+  "compact_anchor_checks": [],
+  "registration_scope": "Independent WCS checks. Relative offsets applied only where listed. Not a PSF-matched or photometric product.",
+  "credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+  "epoch_source": null
+}

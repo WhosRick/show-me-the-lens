@@ -1,0 +1,140 @@
+{
+  "version": "1.0",
+  "id": "sn-refsdal",
+  "mode": "rgb",
+  "scene": "transient_field",
+  "channels": {
+    "B": "F105W",
+    "G": "F125W",
+    "R": "F140W"
+  },
+  "center_icrs_deg": [
+    177.39779166666665,
+    22.3955
+  ],
+  "center_role": "Center of the four discovery images S1–S4",
+  "center_source": "https://arxiv.org/pdf/1411.6009",
+  "fov_arcsec": 10.0,
+  "pixels_per_band": 384,
+  "orientation": "north up, east left",
+  "projection": "ICRS TAN",
+  "display_only": true,
+  "common_valid_fraction": 1.0,
+  "bands": [
+    {
+      "filter": "F105W",
+      "um": 1.056,
+      "products": [
+        {
+          "product": "hst_13504_a1_wfc3_ir_f105w_icdua1_drz.fits",
+          "archive": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_13504_a1_wfc3_ir_f105w_icdua1_drz.fits",
+          "program": "13504",
+          "taken_mjd": 56982.19951622,
+          "latest_mjd": 56982.413474,
+          "band_header": [
+            "F105W"
+          ],
+          "masks": [
+            "WHT"
+          ],
+          "coverage_fraction": 1.0,
+          "native_scale_arcsec": [
+            0.12825000286102078,
+            0.1282500028610226
+          ],
+          "wcs_offset_arcsec": [
+            0,
+            0
+          ],
+          "offset_source": null,
+          "wcs_roundtrip_arcsec": 5.7249984266343304e-11,
+          "center_ok": true,
+          "bunit": "ELECTRONS/S"
+        }
+      ],
+      "stretch": {
+        "black": 1.823558091125369,
+        "white": 5.351453081581963,
+        "curve": "asinh(8x)"
+      }
+    },
+    {
+      "filter": "F125W",
+      "um": 1.249,
+      "products": [
+        {
+          "product": "hst_13504_32_wfc3_ir_f125w_icdu32_drz.fits",
+          "archive": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_13504_32_wfc3_ir_f125w_icdu32_drz.fits",
+          "program": "13504",
+          "taken_mjd": 56982.06789585,
+          "latest_mjd": 56982.16393696,
+          "band_header": [
+            "F125W"
+          ],
+          "masks": [
+            "WHT"
+          ],
+          "coverage_fraction": 1.0,
+          "native_scale_arcsec": [
+            0.12825000286102078,
+            0.1282500028610226
+          ],
+          "wcs_offset_arcsec": [
+            0,
+            0
+          ],
+          "offset_source": null,
+          "wcs_roundtrip_arcsec": 9.733222840999222e-11,
+          "center_ok": true,
+          "bunit": "ELECTRONS/S"
+        }
+      ],
+      "stretch": {
+        "black": 1.2268004860816752,
+        "white": 5.801418499017672,
+        "curve": "asinh(8x)"
+      }
+    },
+    {
+      "filter": "F140W",
+      "um": 1.392,
+      "products": [
+        {
+          "product": "hst_13504_a1_wfc3_ir_f140w_icdua1_drz.fits",
+          "archive": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_13504_a1_wfc3_ir_f140w_icdua1_drz.fits",
+          "program": "13504",
+          "taken_mjd": 56982.21647215,
+          "latest_mjd": 56982.43042992,
+          "band_header": [
+            "F140W"
+          ],
+          "masks": [
+            "WHT"
+          ],
+          "coverage_fraction": 1.0,
+          "native_scale_arcsec": [
+            0.12825000286102078,
+            0.1282500028610226
+          ],
+          "wcs_offset_arcsec": [
+            0,
+            0
+          ],
+          "offset_source": null,
+          "wcs_roundtrip_arcsec": 5.7249984266343304e-11,
+          "center_ok": true,
+          "bunit": "ELECTRONS/S"
+        }
+      ],
+      "stretch": {
+        "black": 1.5913440146757571,
+        "white": 8.212317014585782,
+        "curve": "asinh(8x)"
+      }
+    }
+  ],
+  "compact_anchor_checks": [],
+  "registration_scope": "Independent WCS checks. Relative offsets applied only where listed. Not a PSF-matched or photometric product.",
+  "credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+  "epoch_source": "Discovery-era HST GO 13504, 2014-11-21. This crop targets S1–S4, not the later SX image."
+}

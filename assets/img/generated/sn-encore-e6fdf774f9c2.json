@@ -1,0 +1,140 @@
+{
+  "version": "1.0",
+  "id": "sn-encore",
+  "mode": "rgb",
+  "scene": "transient_field",
+  "channels": {
+    "B": "F115W",
+    "G": "F200W",
+    "R": "F356W"
+  },
+  "center_icrs_deg": [
+    24.514416666666666,
+    -21.93019166666667
+  ],
+  "center_role": "Midpoint of the observed 1a and 1b images",
+  "center_source": "https://arxiv.org/html/2503.09718#S4.T4",
+  "fov_arcsec": 17.0,
+  "pixels_per_band": 384,
+  "orientation": "north up, east left",
+  "projection": "ICRS TAN",
+  "display_only": true,
+  "common_valid_fraction": 1.0,
+  "bands": [
+    {
+      "filter": "F115W",
+      "um": 1.154,
+      "products": [
+        {
+          "product": "jw06549-o001_t001_nircam_clear-f115w_i2d.fits",
+          "archive": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw06549/L3/t/o001/jw06549-o001_t001_nircam_clear-f115w_i2d.fits",
+          "program": "06549",
+          "taken_mjd": 60283.9052419213,
+          "latest_mjd": 60283.924627939814,
+          "band_header": [
+            "F115W"
+          ],
+          "masks": [
+            "WHT"
+          ],
+          "coverage_fraction": 1.0,
+          "native_scale_arcsec": [
+            0.030742822995720374,
+            0.030742822995720374
+          ],
+          "wcs_offset_arcsec": [
+            0,
+            0
+          ],
+          "offset_source": null,
+          "wcs_roundtrip_arcsec": 1.1345255062284431e-10,
+          "center_ok": true,
+          "bunit": "MJy/sr"
+        }
+      ],
+      "stretch": {
+        "black": 0.2198611001210803,
+        "white": 2.6728922871956984,
+        "curve": "asinh(8x)"
+      }
+    },
+    {
+      "filter": "F200W",
+      "um": 1.989,
+      "products": [
+        {
+          "product": "jw06549-o001_t001_nircam_clear-f200w_i2d.fits",
+          "archive": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw06549/L3/t/o001/jw06549-o001_t001_nircam_clear-f200w_i2d.fits",
+          "program": "06549",
+          "taken_mjd": 60283.94277144676,
+          "latest_mjd": 60283.9556953125,
+          "band_header": [
+            "F200W"
+          ],
+          "masks": [
+            "WHT"
+          ],
+          "coverage_fraction": 1.0,
+          "native_scale_arcsec": [
+            0.03074401003313689,
+            0.03074401003313689
+          ],
+          "wcs_offset_arcsec": [
+            0,
+            0
+          ],
+          "offset_source": null,
+          "wcs_roundtrip_arcsec": 8.358866618135679e-11,
+          "center_ok": true,
+          "bunit": "MJy/sr"
+        }
+      ],
+      "stretch": {
+        "black": 0.19912213670206366,
+        "white": 10.472933529632941,
+        "curve": "asinh(8x)"
+      }
+    },
+    {
+      "filter": "F356W",
+      "um": 3.568,
+      "products": [
+        {
+          "product": "jw06549-o001_t001_nircam_clear-f356w_i2d.fits",
+          "archive": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw06549/L3/t/o001/jw06549-o001_t001_nircam_clear-f356w_i2d.fits",
+          "program": "06549",
+          "taken_mjd": 60283.92723738426,
+          "latest_mjd": 60283.940161990744,
+          "band_header": [
+            "F356W"
+          ],
+          "masks": [
+            "WHT"
+          ],
+          "coverage_fraction": 1.0,
+          "native_scale_arcsec": [
+            0.06299701921950768,
+            0.06299701921950768
+          ],
+          "wcs_offset_arcsec": [
+            0,
+            0
+          ],
+          "offset_source": null,
+          "wcs_roundtrip_arcsec": 3.2976877381087645e-11,
+          "center_ok": true,
+          "bunit": "MJy/sr"
+        }
+      ],
+      "stretch": {
+        "black": 0.12626590514043295,
+        "white": 19.54367483016071,
+        "curve": "asinh(8x)"
+      }
+    }
+  ],
+  "compact_anchor_checks": [],
+  "registration_scope": "Independent WCS checks. Relative offsets applied only where listed. Not a PSF-matched or photometric product.",
+  "credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+  "epoch_source": "JWST GO 6549 observation 001; this is an on-source field centered on 1a/1b, not a census of all images."
+}

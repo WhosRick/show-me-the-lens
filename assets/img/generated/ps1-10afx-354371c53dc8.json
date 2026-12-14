@@ -1,0 +1,64 @@
+{
+  "version": "1.0",
+  "id": "ps1-10afx",
+  "mode": "gray",
+  "scene": "host_field",
+  "channels": {
+    "gray": "F814W"
+  },
+  "center_icrs_deg": [
+    332.85067499999997,
+    0.16208055555555556
+  ],
+  "center_role": "Reported transient position",
+  "center_source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=PS1-10afx",
+  "fov_arcsec": 10.0,
+  "pixels_per_band": 384,
+  "orientation": "north up, east left",
+  "projection": "ICRS TAN",
+  "display_only": true,
+  "common_valid_fraction": 1.0,
+  "bands": [
+    {
+      "filter": "F814W",
+      "um": 0.805,
+      "products": [
+        {
+          "product": "hst_13326_01_acs_wfc_f814w_jc9y01_drc.fits",
+          "archive": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_13326_01_acs_wfc_f814w_jc9y01_drc.fits",
+          "program": "13326",
+          "taken_mjd": 56573.40285328,
+          "latest_mjd": 56573.43381467,
+          "band_header": [
+            "F814W"
+          ],
+          "masks": [
+            "WHT"
+          ],
+          "coverage_fraction": 1.0,
+          "native_scale_arcsec": [
+            0.049999999999996804,
+            0.04999999999999968
+          ],
+          "wcs_offset_arcsec": [
+            0,
+            0
+          ],
+          "offset_source": null,
+          "wcs_roundtrip_arcsec": 4.347420680225444e-11,
+          "center_ok": true,
+          "bunit": "ELECTRONS/S"
+        }
+      ],
+      "stretch": {
+        "black": 0.07581798120540383,
+        "white": 0.11220076938584288,
+        "curve": "asinh(8x)"
+      }
+    }
+  ],
+  "compact_anchor_checks": [],
+  "registration_scope": "Independent WCS checks. Relative offsets applied only where listed. Not a PSF-matched or photometric product.",
+  "credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+  "epoch_source": "HST GO 13326 visit 01 post-transient host."
+}

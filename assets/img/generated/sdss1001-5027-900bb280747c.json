@@ -1,0 +1,177 @@
+{
+  "version": "1.0",
+  "id": "sdss1001-5027",
+  "mode": "rgb",
+  "scene": "lens",
+  "channels": {
+    "B": "F475X",
+    "G": "F814W",
+    "R": "F160W"
+  },
+  "center_icrs_deg": [
+    150.36845833333334,
+    50.46602777777778
+  ],
+  "center_role": "Midpoint of A and B",
+  "center_source": "https://doi.org/10.1051/0004-6361/201322116",
+  "fov_arcsec": 11.0,
+  "pixels_per_band": 384,
+  "orientation": "north up, east left",
+  "projection": "ICRS TAN",
+  "display_only": true,
+  "common_valid_fraction": 1.0,
+  "bands": [
+    {
+      "filter": "F475X",
+      "um": 0.494,
+      "products": [
+        {
+          "product": "hst_17199_13_wfc3_uvis_f475x_iexj13_drc.fits",
+          "archive": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_17199_13_wfc3_uvis_f475x_iexj13_drc.fits",
+          "program": "17199",
+          "taken_mjd": 60664.95097181,
+          "latest_mjd": 60664.95204827,
+          "band_header": [
+            "F475X"
+          ],
+          "masks": [
+            "WHT"
+          ],
+          "coverage_fraction": 1.0,
+          "native_scale_arcsec": [
+            0.039619999999998004,
+            0.0396199999999998
+          ],
+          "wcs_offset_arcsec": [
+            0,
+            0
+          ],
+          "offset_source": null,
+          "wcs_roundtrip_arcsec": 9.159997482614928e-11,
+          "center_ok": true,
+          "bunit": "ELECTRONS/S"
+        }
+      ],
+      "stretch": {
+        "black": 0.012187849608292597,
+        "white": 7.549933458837328,
+        "curve": "asinh(8x)"
+      }
+    },
+    {
+      "filter": "F814W",
+      "um": 0.805,
+      "products": [
+        {
+          "product": "hst_17199_05_wfc3_uvis_f814w_iexj05_drc.fits",
+          "archive": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_17199_05_wfc3_uvis_f814w_iexj05_drc.fits",
+          "program": "17199",
+          "taken_mjd": null,
+          "latest_mjd": null,
+          "band_header": [
+            "F814W"
+          ],
+          "masks": [
+            "WHT"
+          ],
+          "coverage_fraction": 1.0,
+          "native_scale_arcsec": [
+            0.039619999999998004,
+            0.0396200000000016
+          ],
+          "wcs_offset_arcsec": [
+            0,
+            0
+          ],
+          "offset_source": null,
+          "wcs_roundtrip_arcsec": 1.219061202355599e-10,
+          "center_ok": true,
+          "bunit": "ELECTRONS/S"
+        }
+      ],
+      "stretch": {
+        "black": 0.02035514560463447,
+        "white": 0.5729660666643958,
+        "curve": "asinh(8x)"
+      }
+    },
+    {
+      "filter": "F160W",
+      "um": 1.537,
+      "products": [
+        {
+          "product": "hst_17199_13_wfc3_ir_f160w_iexj13_drz.fits",
+          "archive": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_17199_13_wfc3_ir_f160w_iexj13_drz.fits",
+          "program": "17199",
+          "taken_mjd": null,
+          "latest_mjd": null,
+          "band_header": [
+            "F160W"
+          ],
+          "masks": [
+            "WHT"
+          ],
+          "coverage_fraction": 1.0,
+          "native_scale_arcsec": [
+            0.12825,
+            0.12825
+          ],
+          "wcs_offset_arcsec": [
+            0,
+            0
+          ],
+          "offset_source": null,
+          "wcs_roundtrip_arcsec": 6.51312488496577e-11,
+          "center_ok": true,
+          "bunit": "ELECTRONS/S"
+        }
+      ],
+      "stretch": {
+        "black": 0.5179629393976781,
+        "white": 32.906809433173,
+        "curve": "asinh(8x)"
+      }
+    }
+  ],
+  "compact_anchor_checks": [
+    {
+      "anchor": "A",
+      "offset_en_arcsec_by_band": [
+        [
+          0.0033296631428704577,
+          -0.016908434603548555
+        ],
+        [
+          -0.007377057363703311,
+          -0.013608906218780527
+        ],
+        [
+          0.04341868470587944,
+          0.013250648700788997
+        ]
+      ],
+      "max_relative_arcsec": 0.05745992606048976
+    },
+    {
+      "anchor": "B",
+      "offset_en_arcsec_by_band": [
+        [
+          0.0023681731846814102,
+          -0.018362929290010044
+        ],
+        [
+          -0.007074162114764971,
+          -0.01606521900281203
+        ],
+        [
+          0.07029288045043873,
+          0.005527598014867833
+        ]
+      ],
+      "max_relative_arcsec": 0.08032377619388326
+    }
+  ],
+  "registration_scope": "Independent WCS checks. Relative offsets applied only where listed. Not a PSF-matched or photometric product.",
+  "credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+  "epoch_source": "HST GO 17199 visits 05 and 13; non-simultaneous filters for display only."
+}

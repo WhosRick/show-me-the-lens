@@ -1,0 +1,139 @@
+{
+  "version": "1.0",
+  "id": "at2022riv",
+  "mode": "rgb",
+  "scene": "host_field",
+  "channels": {
+    "B": "F115W",
+    "G": "F200W",
+    "R": "F356W"
+  },
+  "center_icrs_deg": [
+    322.41754999999995,
+    0.09004999999999999
+  ],
+  "center_role": "Detected S3 reference position",
+  "center_source": "https://www.wis-tns.org/astronotes/astronote/2022-169",
+  "fov_arcsec": 14.0,
+  "pixels_per_band": 384,
+  "orientation": "north up, east left",
+  "projection": "ICRS TAN",
+  "display_only": true,
+  "common_valid_fraction": 1.0,
+  "bands": [
+    {
+      "filter": "F115W",
+      "um": 1.154,
+      "products": [
+        {
+          "product": "jw02767-o002_t001_nircam_clear-f115w_i2d.fits",
+          "archive": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw02767/L3/t/o002/jw02767-o002_t001_nircam_clear-f115w_i2d.fits",
+          "program": "02767",
+          "taken_mjd": 59858.3980540625,
+          "latest_mjd": 59858.42688461806,
+          "band_header": [
+            "F115W"
+          ],
+          "masks": [
+            "WHT"
+          ],
+          "coverage_fraction": 1.0,
+          "native_scale_arcsec": [
+            0.030742880769205054,
+            0.030742880769205054
+          ],
+          "wcs_offset_arcsec": [
+            0,
+            0
+          ],
+          "offset_source": null,
+          "wcs_roundtrip_arcsec": 2.227382200362419e-11,
+          "center_ok": true,
+          "bunit": "MJy/sr"
+        }
+      ],
+      "stretch": {
+        "black": 0.38262451280428866,
+        "white": 6.331517306628172,
+        "curve": "asinh(8x)"
+      }
+    },
+    {
+      "filter": "F200W",
+      "um": 1.989,
+      "products": [
+        {
+          "product": "jw02767-o002_t001_nircam_clear-f200w_i2d.fits",
+          "archive": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw02767/L3/t/o002/jw02767-o002_t001_nircam_clear-f200w_i2d.fits",
+          "program": "02767",
+          "taken_mjd": 59858.495729525464,
+          "latest_mjd": 59858.525554155094,
+          "band_header": [
+            "F200W"
+          ],
+          "masks": [
+            "WHT"
+          ],
+          "coverage_fraction": 1.0,
+          "native_scale_arcsec": [
+            0.030744065326643782,
+            0.030744065326643782
+          ],
+          "wcs_offset_arcsec": [
+            0,
+            0
+          ],
+          "offset_source": null,
+          "wcs_roundtrip_arcsec": 3.9627723484359505e-11,
+          "center_ok": true,
+          "bunit": "MJy/sr"
+        }
+      ],
+      "stretch": {
+        "black": 0.4049647281309442,
+        "white": 10.77552998180848,
+        "curve": "asinh(8x)"
+      }
+    },
+    {
+      "filter": "F356W",
+      "um": 3.568,
+      "products": [
+        {
+          "product": "jw02767-o002_t001_nircam_clear-f356w_i2d.fits",
+          "archive": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw02767/L3/t/o002/jw02767-o002_t001_nircam_clear-f356w_i2d.fits",
+          "program": "02767",
+          "taken_mjd": 59858.42949427084,
+          "latest_mjd": 59858.49312010417,
+          "band_header": [
+            "F356W"
+          ],
+          "masks": [
+            "WHT"
+          ],
+          "coverage_fraction": 1.0,
+          "native_scale_arcsec": [
+            0.0629971350791832,
+            0.0629971350791832
+          ],
+          "wcs_offset_arcsec": [
+            0,
+            0
+          ],
+          "offset_source": null,
+          "wcs_roundtrip_arcsec": 3.600487291750497e-11,
+          "center_ok": true,
+          "bunit": "MJy/sr"
+        }
+      ],
+      "stretch": {
+        "black": 0.22070996187035746,
+        "white": 6.112137750784102,
+        "curve": "asinh(8x)"
+      }
+    }
+  ],
+  "registration_scope": "Independent WCS checks. Relative offsets applied only where listed. Not a PSF-matched or photometric product.",
+  "credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+  "epoch_source": "JWST GO 2767 observation 002, RX J2129 field; no claim of other SN detections."
+}

@@ -1,0 +1,5 @@
+# Python 3.10+; install in a user-owned virtual/Conda environment, not system Python.
+numpy>=1.26
+scipy>=1.11
+astropy>=6.0
+Pillow>=10

@@ -1,0 +1,64 @@
+{
+  "version": "1.0",
+  "id": "graL-j1651-0417",
+  "mode": "gray",
+  "scene": "lens",
+  "channels": {
+    "gray": "F160W"
+  },
+  "center_icrs_deg": [
+    252.7745833333333,
+    -4.29
+  ],
+  "center_role": "Approximate lens system center",
+  "center_source": "https://arxiv.org/abs/2608.07470",
+  "fov_arcsec": 14.0,
+  "pixels_per_band": 384,
+  "orientation": "north up, east left",
+  "projection": "ICRS TAN",
+  "display_only": true,
+  "common_valid_fraction": 1.0,
+  "bands": [
+    {
+      "filter": "F160W",
+      "um": 1.537,
+      "products": [
+        {
+          "product": "hst_17916_14_wfc3_ir_f160w_ifjj14_drz.fits",
+          "archive": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_17916_14_wfc3_ir_f160w_ifjj14_drz.fits",
+          "program": "17916",
+          "taken_mjd": 60780.62458144,
+          "latest_mjd": 60780.65355404,
+          "band_header": [
+            "F160W"
+          ],
+          "masks": [
+            "WHT"
+          ],
+          "coverage_fraction": 1.0,
+          "native_scale_arcsec": [
+            0.12825,
+            0.12825
+          ],
+          "wcs_offset_arcsec": [
+            0,
+            0
+          ],
+          "offset_source": null,
+          "wcs_roundtrip_arcsec": 1.0346666311259628e-10,
+          "center_ok": true,
+          "bunit": "ELECTRONS/S"
+        }
+      ],
+      "stretch": {
+        "black": 0.6248458448095847,
+        "white": 8.156584363916997,
+        "curve": "asinh(8x)"
+      }
+    }
+  ],
+  "compact_anchor_checks": [],
+  "registration_scope": "Independent WCS checks. Relative offsets applied only where listed. Not a PSF-matched or photometric product.",
+  "credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+  "epoch_source": null
+}

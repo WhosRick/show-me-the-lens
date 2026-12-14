@@ -14,7 +14,7 @@ const qsoSepMagPlot = document.querySelector("#qsoSepMagPlot");
 const qsoMapTooltip = document.querySelector("#qsoMapTooltip");
 const qsoRangeSummary = document.querySelector("#qsoRangeSummary");
 
-let activeFilter = "has-thumbnail";
+let activeFilter = "All";
 let lang = localStorage.getItem("smtl-lang-v2") || "en";
 let page = 1;
 let pageSize = Number(localStorage.getItem("smtl-page-size") || 24);
@@ -30,7 +30,7 @@ const i18n = {
     catalogue_eyebrow: "Catalogue", catalogue_title: "透镜源目录",
     catalogue_desc: "",
     search_label: "搜索", search_placeholder: "输入源名、类型、标签或红移",
-    filter_thumbnail: "有缩略图", filter_all: "全部", filter_qso: "透镜类星体", filter_sn: "透镜超新星", filter_quad: "四重像", filter_cluster: "星系团尺度", filter_timedelay: "时间延迟", filter_h0: "H0 测量样本",
+    filter_thumbnail: "有观测图", filter_all: "全部", filter_qso: "透镜类星体", filter_sn: "透镜超新星", filter_quad: "四重像", filter_cluster: "星系团尺度", filter_timedelay: "时间延迟", filter_h0: "H0 测量样本",
     per_page: "每页", prev: "上一页", next: "下一页", page_of: "第 {page} / {pages} 页", no_results: "没有匹配结果。",
     sources_eyebrow: "Data Source", sources_title: "数据源先限定为 MAST",
     sources_desc: "每个源的 Data 按钮指向 MAST Portal，并在链接参数中写入该源的 RA/Dec。",
@@ -51,14 +51,20 @@ const i18n = {
     catalogue_eyebrow: "Catalogue", catalogue_title: "Lens-source catalogue",
     catalogue_desc: "",
     search_label: "Search", search_placeholder: "Search by name, type, tag, or redshift",
-    filter_thumbnail: "With thumbnails", filter_all: "All", filter_qso: "Lensed QSOs", filter_sn: "Lensed SNe", filter_quad: "Quad", filter_cluster: "Cluster-scale", filter_timedelay: "Time-delay", filter_h0: "H0 samples",
+    filter_thumbnail: "With observation images", filter_all: "All", filter_qso: "Lensed QSOs", filter_sn: "Lensed SNe", filter_quad: "Quad", filter_cluster: "Cluster-scale", filter_timedelay: "Time-delay", filter_h0: "H0 samples",
     per_page: "Per page", prev: "Previous", next: "Next", page_of: "Page {page} / {pages}", no_results: "No matching systems.",
     sources_eyebrow: "Data Source", sources_title: "MAST-first data links",
     sources_desc: "Each Data button opens MAST Portal with the source RA/Dec in the query.",
     submit_eyebrow: "Submit", submit_title: "Submit additions and corrections",
     submit_desc: "Please send new systems, coordinates, redshifts, images, first-report papers, modelling papers, and follow-up papers. Corrections are also welcome. If any content infringes copyright, please email us and we will remove or revise it promptly.",
     disclaimer: "Disclaimer: this site is a research catalogue prototype. Redshifts, classifications, reference roles, and image rights should be checked against original papers, MAST metadata, and data-release pages.",
-    name: "Source name", thumbnail: "Thumbnail", type: "Source type", status: "Certified", images: "Images", image_magnitudes: "Image photometry", scale: "scale", lens_redshift: "lens redshift", source_redshift: "source redshift",
+    name: "Source name", thumbnail: "Thumbnail", type: "Source type", status: "Certified", images: "Images", image_magnitudes: "Image photometry",
+    archive_query_unset: "No verified archive position.", coordinate_source_link: "Position source", duplicate_notice: "Possible duplicate record",
+    thumbnail_missing: "No verified observation image", thumbnail_missing_note: "No illustration substituted. Search the public archive below.",
+    thumbnail_legacy: "Existing observation panel · crop and filters not yet rechecked",
+    thumbnail_rgb: "Three-band false color", thumbnail_two_band: "Two bands side by side", thumbnail_gray: "Single-band grayscale",
+    thumbnail_display: "Display only, not for photometry. North up, east left.", thumbnail_provenance: "Crop and archive provenance",
+    thumbnail_host: "Host or sky field, not a detection of a supernova image.", thumbnail_epoch: "Field at the listed observation epoch, not a difference image.", scale: "scale", lens_redshift: "lens redshift", source_redshift: "source redshift",
     detail: "details", data: "MAST", references: "References", subtype: "Source type", discovery: "Discovery year", coordinates: "Coordinates", image_credit: "Image credit",
     first: "discovery", observation: "observation", modelling: "modelling", followup: "follow-up", review: "review", catalog: "catalogue", candidate: "candidate",
     ref_source: "Source", ref_title: "Article / record", ref_roles: "Roles",
@@ -68,7 +74,13 @@ const i18n = {
 
 Object.assign(i18n.zh, {
   qso_map_title: "Lensed QSOs sky map",
-  image_magnitudes: "各像测光"
+  image_magnitudes: "各像测光",
+  archive_query_unset: "暂无已核验的档案检索坐标。", coordinate_source_link: "坐标出处", duplicate_notice: "疑似重复条目",
+  thumbnail_missing: "暂无核验观测图", thumbnail_missing_note: "未用示意图替代。可在下方搜索公开档案。",
+  thumbnail_legacy: "既有观测图 · 波段与裁剪暂未复核",
+  thumbnail_rgb: "三波段伪彩色", thumbnail_two_band: "双波段并排", thumbnail_gray: "单波段灰度",
+  thumbnail_display: "仅供展示，不用于测光；北上东左。", thumbnail_provenance: "裁剪与档案来源",
+  thumbnail_host: "宿主／星场图，不代表检出超新星像。", thumbnail_epoch: "所列观测历元的星场，非差分图。",
 });
 
 function t(key) { return (i18n[lang] && i18n[lang][key]) || key; }
@@ -81,7 +93,9 @@ function refRoleHtml(ref) {
 }
 
 function mastUrl(system) {
-  const query = encodeURIComponent(system.mast_query || `${system.ra} ${system.dec}`);
+  const value = String(system.mast_query || `${system.ra || ""} ${system.dec || ""}`).trim();
+  if (!/^(?:\d{1,2}:\d{1,2}:\d{1,2}(?:\.\d+)?\s+[+\-]?\d{1,2}:\d{1,2}:\d{1,2}(?:\.\d+)?|\d+(?:\.\d+)?\s+[+\-]?\d+(?:\.\d+)?)$/.test(value)) return "";
+  const query = encodeURIComponent(value);
   return `https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=${query}`;
 }
 
@@ -102,8 +116,33 @@ function matchesFilter(system) {
 }
 
 function hasRealThumbnail(system) {
-  const thumbnail = system.thumbnail || "";
-  return Boolean(thumbnail) && !thumbnail.endsWith("/q0957-561.svg");
+  const path = String(system.thumbnail || "");
+  return /^assets\/img\/(?:panels|generated)\/[a-z0-9_.+\-]+\.(?:png|webp|jpe?g)$/i.test(path);
+}
+function thumbLabel(meta) {
+  if (!meta) return t("thumbnail_legacy");
+  const bandOrder = (meta.mode === "rgb")
+    ? ["R","G","B"].map(k => k + ": " + meta.channels[k])
+    : (meta.bands || []);
+  return [t("thumbnail_" + meta.mode), bandOrder.join(" / "), meta.fov_arcsec + "″ × " + meta.fov_arcsec + "″"].filter(Boolean).join(" · ");
+}
+function thumbnailMarkup(system,detail = false) {
+  if (!hasRealThumbnail(system)) return detail
+    ? `<div class="thumb-unavailable"><strong>${t("thumbnail_missing")}</strong><small>${t("thumbnail_missing_note")}</small></div>`
+    : `<span class="thumb-unavailable compact">${t("thumbnail_missing")}</span>`;
+  const meta = system.thumbnail_meta;
+  const im = `<img class="${detail ? "detail-thumb" : "table-thumb"}" src="${escapeAttr(system.thumbnail)}" alt="${escapeAttr(system.name + " · " + thumbLabel(meta))}" loading="${detail ? "eager" : "lazy"}">`;
+  if (!detail) return im;
+  const q = meta?.provenance_file || "";
+  const provenance = /^assets\/img\/generated\/[a-z0-9_.+\-]+\.json$/i.test(q)
+    ? `<a class="thumb-provenance" href="${escapeAttr(q)}" target="_blank" rel="noreferrer">${t("thumbnail_provenance")}</a>` : "";
+  const urls = (meta?.products || []).filter(p => {
+    try { const url = new URL(p.url); return url.protocol === "https:" && ["mast.stsci.edu","archive.stsci.edu","stpubdata.s3.us-east-1.amazonaws.com","ps1images.stsci.edu"].includes(url.hostname); }
+    catch { return false; }
+  });
+  const sourceLinks = urls.length ? `<ul class="thumb-source-links">${urls.map(p => `<li><a href="${escapeAttr(p.url)}" target="_blank" rel="noreferrer">${escapeHtml(p.label)}</a></li>`).join("")}</ul>` : "";
+  const scene = meta?.scene === "host_field" ? t("thumbnail_host") : meta?.scene === "transient_field" ? t("thumbnail_epoch") : "";
+  return `<figure class="image-preview">${im}<figcaption><strong>${escapeHtml(thumbLabel(meta))}</strong>${meta ? `<small>${t("thumbnail_display")} ${scene}</small>` : ""}${meta?.epoch_source ? `<small>${escapeHtml(meta.epoch_source)}</small>` : ""}${provenance}${sourceLinks}</figcaption></figure>`;
 }
 
 function matchesSearch(system) {
@@ -165,7 +204,7 @@ function createRow(system) {
   return `
     <tr>
       <td class="source-name">${formatSourceName(system.name)}</td>
-      <td><img class="table-thumb" src="${escapeAttr(system.thumbnail)}" alt="${escapeAttr(system.name)} thumbnail" loading="lazy"></td>
+      <td>${thumbnailMarkup(system)}</td>
       <td class="source-type-cell">${escapeHtml(displayType(system))}</td>
       <td><span class="status-pill">${escapeHtml(pick(system, "status"))}</span></td>
       <td>${escapeHtml(system.images)}</td>
@@ -244,12 +283,15 @@ function openDetails(id) {
   if (!system) return;
   const tagsHtml = tags(system).map(tag => `<span class="tag">${escapeHtml(tag)}</span>`).join("");
   const referenceLinks = createReferences(system.references);
+  const mast = mastUrl(system);
+  const coordRef = /^https:\/\//i.test(system.coordinate_source || "") ? system.coordinate_source : "";
   dialogBody.innerHTML = `
     <div class="dialog-layout">
-      <img src="${escapeAttr(system.thumbnail)}" alt="${escapeAttr(system.name)} thumbnail">
+      ${thumbnailMarkup(system,true)}
       <div class="dialog-content">
         <p class="eyebrow">${escapeHtml(displayType(system))}</p>
         <h3>${escapeHtml(system.name)}</h3>
+        ${system.catalogue_duplicate_of ? `<p>${t("duplicate_notice")}: ${escapeHtml(system.catalogue_duplicate_of)}</p>` : ""}
         ${pick(system, "summary") ? `<p>${escapeHtml(pick(system, "summary"))}</p>` : ""}
         <div class="meta">
           <div><span>${t("subtype")}</span>${escapeHtml(displayType(system))}</div>
@@ -266,7 +308,8 @@ function openDetails(id) {
         <div class="tags dialog-tags">${tagsHtml}</div>
         <div class="link-group">
           <h4>${t("data")}</h4>
-          <a href="${escapeAttr(mastUrl(system))}" target="_blank" rel="noreferrer">MAST Portal <small>${escapeHtml(system.mast_query || `${system.ra} ${system.dec}`)}</small></a>
+          ${mast ? `<a href="${escapeAttr(mast)}" target="_blank" rel="noreferrer">MAST Portal <small>${escapeHtml(system.mast_query || `${system.ra} ${system.dec}`)}</small></a>` : `<p>${t("archive_query_unset")}</p>`}
+          ${coordRef ? `<a href="${escapeAttr(coordRef)}" target="_blank" rel="noreferrer">${t("coordinate_source_link")} <small>${escapeHtml(system.coordinate_role || "")}</small></a>` : ""}
         </div>
         ${referenceLinks ? `<div class="link-group references-list">
           <h4>${t("references")}</h4>

@@ -1,0 +1,781 @@
+{
+  "targets": [
+    {
+      "id": "sdss1001-5027",
+      "center": "10:01:28.43 +50:27:57.7",
+      "center_role": "Midpoint of A and B",
+      "center_source": "https://doi.org/10.1051/0004-6361/201322116",
+      "fov_arcsec": 11,
+      "scene": "lens",
+      "bands": [
+        {
+          "filter": "F475X",
+          "um": 0.494,
+          "sources": [
+            {
+              "uri": "mast:HST/product/hst_17199_13_wfc3_uvis_f475x_iexj13_drc.fits",
+              "program": 17199
+            }
+          ]
+        },
+        {
+          "filter": "F814W",
+          "um": 0.805,
+          "sources": [
+            {
+              "uri": "mast:HST/product/hst_17199_05_wfc3_uvis_f814w_iexj05_drc.fits",
+              "program": 17199,
+              "local": "j1001-audit/hst_17199_05_wfc3_uvis_f814w_iexj05_drc-native16as.cut"
+            }
+          ]
+        },
+        {
+          "filter": "F160W",
+          "um": 1.537,
+          "sources": [
+            {
+              "uri": "mast:HST/product/hst_17199_13_wfc3_ir_f160w_iexj13_drz.fits",
+              "program": 17199,
+              "local": "j1001-audit/hst_17199_13_wfc3_ir_f160w_iexj13_drz-native16as.cut"
+            }
+          ]
+        }
+      ],
+      "anchors": [
+        {
+          "name": "A",
+          "position": [
+            150.36920833333332,
+            50.465805555555555
+          ]
+        },
+        {
+          "name": "B",
+          "position": [
+            150.3681221538979,
+            50.46623416161234
+          ]
+        }
+      ],
+      "max_relative_arcsec": 0.2,
+      "required_positions": [
+        [
+          150.36920833333332,
+          50.465805555555555
+        ],
+        [
+          150.3681221538979,
+          50.46623416161234
+        ]
+      ],
+      "epoch_source": "HST GO 17199 visits 05 and 13; non-simultaneous filters for display only."
+    },
+    {
+      "id": "graL-j1651-0417",
+      "center": "16:51:05.9 -04:17:24",
+      "center_role": "Approximate lens system center",
+      "center_source": "https://arxiv.org/abs/2608.07470",
+      "fov_arcsec": 14,
+      "scene": "lens",
+      "bands": [
+        {
+          "filter": "F160W",
+          "um": 1.537,
+          "sources": [
+            {
+              "uri": "mast:HST/product/hst_17916_14_wfc3_ir_f160w_ifjj14_drz.fits",
+              "program": 17916,
+              "local": "dragon-kite/hst_17916_14_wfc3_ir_f160w_ifjj14_drz.fits"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wgd2038-4008",
+      "center": "20:38:02.65 -40:08:14.64",
+      "center_role": "Lens-system display center",
+      "center_source": "https://academic.oup.com/mnras/article/479/4/4345/5032807",
+      "fov_arcsec": 13,
+      "scene": "lens",
+      "bands": [
+        {
+          "filter": "F475X",
+          "um": 0.494,
+          "sources": [
+            {
+              "uri": "mast:HST/product/hst_15320_08_wfc3_uvis_f475x_idgc08_drc.fits",
+              "program": 15320
+            }
+          ]
+        },
+        {
+          "filter": "F814W",
+          "um": 0.805,
+          "sources": [
+            {
+              "uri": "mast:HST/product/hst_15320_08_wfc3_uvis_f814w_idgc08_drc.fits",
+              "program": 15320
+            }
+          ]
+        },
+        {
+          "filter": "F160W",
+          "um": 1.537,
+          "sources": [
+            {
+              "uri": "mast:HST/product/hst_15320_08_wfc3_ir_f160w_idgc08_drz.fits",
+              "program": 15320
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "des-j0408-5354",
+      "center": "04:08:21.70 -53:53:59.5",
+      "center_role": "Lens-system display center",
+      "center_source": "https://arxiv.org/abs/1910.06306",
+      "fov_arcsec": 13,
+      "scene": "lens",
+      "bands": [
+        {
+          "filter": "F475X",
+          "um": 0.494,
+          "sources": [
+            {
+              "uri": "mast:HST/product/hst_15320_03_wfc3_uvis_f475x_idgc03_drc.fits",
+              "program": 15320
+            }
+          ]
+        },
+        {
+          "filter": "F814W",
+          "um": 0.805,
+          "sources": [
+            {
+              "uri": "mast:HST/product/hst_15320_03_wfc3_uvis_f814w_idgc03_drc.fits",
+              "program": 15320
+            }
+          ]
+        },
+        {
+          "filter": "F160W",
+          "um": 1.537,
+          "sources": [
+            {
+              "uri": "mast:HST/product/hst_15320_03_wfc3_ir_f160w_idgc03_drz.fits",
+              "program": 15320
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sn-eos",
+      "center": "19:31:49.21 -26:34:29.1",
+      "center_role": "Between the two detected SN positions",
+      "center_source": "https://arxiv.org/abs/2601.04156",
+      "fov_arcsec": 8,
+      "scene": "transient_field",
+      "bands": [
+        {
+          "filter": "F277W",
+          "um": 2.762,
+          "sources": [
+            {
+              "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw12299/L3/t/o001/jw12299-o001_t001_nircam_clear-f277w_i2d.fits",
+              "program": 12299
+            }
+          ]
+        },
+        {
+          "filter": "F356W",
+          "um": 3.568,
+          "sources": [
+            {
+              "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw12299/L3/t/o001/jw12299-o001_t001_nircam_clear-f356w_i2d.fits",
+              "program": 12299
+            }
+          ]
+        },
+        {
+          "filter": "F444W",
+          "um": 4.408,
+          "sources": [
+            {
+              "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw12299/L3/t/o001/jw12299-o001_t001_nircam_clear-f444w_i2d.fits",
+              "program": 12299
+            }
+          ]
+        }
+      ],
+      "epoch_source": "JWST GO 12299 observation 001; colors from a single NIRCam visit.",
+      "required_positions": [
+        "19:31:49.2200 -26:34:29.4236"
+      ]
+    },
+    {
+      "id": "sn-winny",
+      "center": "07:16:34.55 +38:21:08.3",
+      "center_role": "Discovery region around detected images",
+      "center_source": "https://arxiv.org/abs/2608.28413",
+      "fov_arcsec": 12,
+      "scene": "transient_field",
+      "bands": [
+        {
+          "filter": "F115W",
+          "um": 1.154,
+          "sources": [
+            {
+              "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw05564/L3/t/o001/jw05564-o001_t002_nircam_clear-f115w_i2d.fits",
+              "program": 5564
+            }
+          ]
+        },
+        {
+          "filter": "F150W",
+          "um": 1.501,
+          "sources": [
+            {
+              "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw05564/L3/t/o001/jw05564-o001_t002_nircam_clear-f150w_i2d.fits",
+              "program": 5564
+            }
+          ]
+        },
+        {
+          "filter": "F277W",
+          "um": 2.762,
+          "sources": [
+            {
+              "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw05564/L3/t/o001/jw05564-o001_t002_nircam_clear-f277w_i2d.fits",
+              "program": 5564
+            }
+          ]
+        }
+      ],
+      "epoch_source": "JWST GO 5564 observation 001; contemporaneous NIRCam field, not a difference image.",
+      "required_positions": [
+        "07:16:34.506 +38:21:08.12"
+      ]
+    },
+    {
+      "id": "sn-2025mkn",
+      "center": "16:42:11.47 +55:31:02.45",
+      "center_role": "Detected SN A1 reference position",
+      "center_source": "https://arxiv.org/abs/2604.07983",
+      "fov_arcsec": 6,
+      "scene": "host_field",
+      "bands": [
+        {
+          "filter": "F150W",
+          "um": 1.501,
+          "sources": [
+            {
+              "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw03468/L3/t/o051/jw03468-o051_t001_nircam_clear-f150w_i2d.fits",
+              "program": 3468
+            }
+          ]
+        },
+        {
+          "filter": "F200W",
+          "um": 1.989,
+          "sources": [
+            {
+              "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw03468/L3/t/o051/jw03468-o051_t001_nircam_clear-f200w_i2d.fits",
+              "program": 3468
+            }
+          ]
+        },
+        {
+          "filter": "F277W",
+          "um": 2.762,
+          "sources": [
+            {
+              "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw03468/L3/t/o051/jw03468-o051_t001_nircam_clear-f277w_i2d.fits",
+              "program": 3468
+            }
+          ]
+        }
+      ],
+      "epoch_source": "JWST GO 3468 observation 051; field rendering, not a difference image.",
+      "required_positions": [
+        "16:42:11.47 +55:31:02.45"
+      ]
+    },
+    {
+      "id": "at2022riv",
+      "center": "21:29:40.212 +00:05:24.18",
+      "center_role": "Detected S3 reference position",
+      "center_source": "https://www.wis-tns.org/astronotes/astronote/2022-169",
+      "fov_arcsec": 14,
+      "scene": "host_field",
+      "bands": [
+        {
+          "filter": "F115W",
+          "um": 1.154,
+          "sources": [
+            {
+              "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw02767/L3/t/o002/jw02767-o002_t001_nircam_clear-f115w_i2d.fits",
+              "program": 2767
+            }
+          ]
+        },
+        {
+          "filter": "F200W",
+          "um": 1.989,
+          "sources": [
+            {
+              "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw02767/L3/t/o002/jw02767-o002_t001_nircam_clear-f200w_i2d.fits",
+              "program": 2767
+            }
+          ]
+        },
+        {
+          "filter": "F356W",
+          "um": 3.568,
+          "sources": [
+            {
+              "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw02767/L3/t/o002/jw02767-o002_t001_nircam_clear-f356w_i2d.fits",
+              "program": 2767
+            }
+          ]
+        }
+      ],
+      "epoch_source": "JWST GO 2767 observation 002, RX J2129 field; no claim of other SN detections."
+    },
+    {
+      "id": "at2016jka",
+      "center": "01:38:03.025 -21:55:44.43",
+      "center_role": "Center of the three 2016 Requiem detection positions",
+      "center_source": "https://arxiv.org/abs/2106.08935",
+      "fov_arcsec": 26,
+      "scene": "transient_field",
+      "bands": [
+        {
+          "filter": "F105W",
+          "um": 1.056,
+          "sources": [
+            {
+              "uri": "mast:HST/product/hst_14496_01_wfc3_ir_f105w_id3w01_drz.fits",
+              "program": 14496
+            }
+          ]
+        },
+        {
+          "filter": "F160W",
+          "um": 1.537,
+          "sources": [
+            {
+              "uri": "mast:HST/product/hst_14496_01_wfc3_ir_f160w_id3w01_drz.fits",
+              "program": 14496
+            }
+          ]
+        }
+      ],
+      "epoch_source": "HST GO 14496 visit 1 (2016 discovery imaging), not the 2019 template.",
+      "required_positions": [
+        "01:38:03.63 -21:55:50.38",
+        "01:38:02.96 -21:55:47.26",
+        "01:38:02.42 -21:55:38.47"
+      ]
+    },
+    {
+      "id": "sn-zwicky",
+      "center": "17:35:44.328 +04:49:56.86",
+      "center_role": "TNS discovery position",
+      "center_source": "https://www.wis-tns.org/object/2022qmx",
+      "fov_arcsec": 7,
+      "scene": "transient_field",
+      "bands": [
+        {
+          "filter": "F475W",
+          "um": 0.477,
+          "sources": [
+            {
+              "uri": "mast:HST/product/hst_16264_16_wfc3_uvis_f475w_iebc16_drc.fits",
+              "program": 16264
+            }
+          ]
+        },
+        {
+          "filter": "F625W",
+          "um": 0.625,
+          "sources": [
+            {
+              "uri": "mast:HST/product/hst_16264_16_wfc3_uvis_f625w_iebc16_drc.fits",
+              "program": 16264
+            }
+          ]
+        },
+        {
+          "filter": "F814W",
+          "um": 0.805,
+          "sources": [
+            {
+              "uri": "mast:HST/product/hst_16264_16_wfc3_uvis_f814w_iebc16_drc.fits",
+              "program": 16264
+            }
+          ]
+        }
+      ],
+      "epoch_source": "HST GO 16264 visit 16; published four-image follow-up field."
+    },
+    {
+      "id": "iptf16geu",
+      "center": "21:04:15.863 -06:20:24.50",
+      "center_role": "TNS discovery position",
+      "center_source": "https://www.wis-tns.org/object/2016geu",
+      "fov_arcsec": 5,
+      "scene": "transient_field",
+      "bands": [
+        {
+          "filter": "F475W",
+          "um": 0.477,
+          "sources": [
+            {
+              "uri": "mast:HST/product/hst_14862_01_wfc3_uvis_f475w_idd401_drc.fits",
+              "program": 14862
+            }
+          ]
+        },
+        {
+          "filter": "F625W",
+          "um": 0.625,
+          "sources": [
+            {
+              "uri": "mast:HST/product/hst_14862_01_wfc3_uvis_f625w_idd401_drc.fits",
+              "program": 14862
+            }
+          ]
+        },
+        {
+          "filter": "F814W",
+          "um": 0.805,
+          "sources": [
+            {
+              "uri": "mast:HST/product/hst_14862_01_wfc3_uvis_f814w_idd401_drc.fits",
+              "program": 14862
+            }
+          ]
+        }
+      ],
+      "epoch_source": "HST GO 14862 visit 01; discovery follow-up imaging.",
+      "review_hold": "Valid WCS and coverage, but candidate HST crop is noise-dominated and the expected compact system was not visually identified. Verify astrometry/image epoch and use another calibrated visit before export."
+    },
+    {
+      "id": "ps-j0147-4630",
+      "center": "01:47:10.15 +46:30:40.58",
+      "center_role": "HST GO 15320 visit 09 pointing retained for framing",
+      "center_source": "https://www.stsci.edu/hst-program-info/visits/?program=15320",
+      "fov_arcsec": 12,
+      "scene": "lens",
+      "bands": [
+        {
+          "filter": "F475X",
+          "um": 0.494,
+          "sources": [
+            {
+              "uri": "mast:HST/product/hst_15320_09_wfc3_uvis_f475x_idgc09_drc.fits",
+              "program": 15320
+            }
+          ]
+        },
+        {
+          "filter": "F814W",
+          "um": 0.805,
+          "sources": [
+            {
+              "uri": "mast:HST/product/hst_15320_09_wfc3_uvis_f814w_idgc09_drc.fits",
+              "program": 15320
+            }
+          ]
+        },
+        {
+          "filter": "F160W",
+          "um": 1.537,
+          "sources": [
+            {
+              "uri": "mast:HST/product/hst_15320_09_wfc3_ir_f160w_idgc09_drz.fits",
+              "program": 15320
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ps1-10afx",
+      "center": "22:11:24.162 +00:09:43.49",
+      "center_role": "Reported transient position",
+      "center_source": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=PS1-10afx",
+      "fov_arcsec": 10,
+      "scene": "host_field",
+      "bands": [
+        {
+          "filter": "F814W",
+          "um": 0.805,
+          "sources": [
+            {
+              "uri": "mast:HST/product/hst_13326_01_acs_wfc_f814w_jc9y01_drc.fits",
+              "program": 13326
+            }
+          ]
+        }
+      ],
+      "epoch_source": "HST GO 13326 visit 01 post-transient host."
+    },
+    {
+      "id": "gral-j0248-1913",
+      "center": "02:48:48.7 +19:13:31",
+      "center_role": "Catalogue system coordinates",
+      "center_source": "https://www.stsci.edu/hst-program-info/visits/?program=15320",
+      "fov_arcsec": 10,
+      "scene": "lens",
+      "bands": [
+        {
+          "filter": "F475X",
+          "um": 0.494,
+          "sources": [
+            {
+              "uri": "mast:HST/product/hst_15320_01_wfc3_uvis_f475x_idgc01_drc.fits",
+              "program": 15320
+            }
+          ]
+        },
+        {
+          "filter": "F814W",
+          "um": 0.805,
+          "sources": [
+            {
+              "uri": "mast:HST/product/hst_15320_01_wfc3_uvis_f814w_idgc01_drc.fits",
+              "program": 15320
+            }
+          ]
+        },
+        {
+          "filter": "F160W",
+          "um": 1.537,
+          "sources": [
+            {
+              "uri": "mast:HST/product/hst_15320_01_wfc3_ir_f160w_idgc01_drz.fits",
+              "program": 15320
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "graL-j0818-2613",
+      "center": "08:18:28.3 -26:13:25",
+      "center_role": "Catalogue system coordinates",
+      "center_source": "https://www.stsci.edu/hst-program-info/visits/?program=15652",
+      "fov_arcsec": 10,
+      "scene": "lens",
+      "bands": [
+        {
+          "filter": "F475X",
+          "um": 0.494,
+          "sources": [
+            {
+              "uri": "mast:HST/product/hst_15652_14_wfc3_uvis_f475x_idxo14_drc.fits",
+              "program": 15652
+            }
+          ]
+        },
+        {
+          "filter": "F814W",
+          "um": 0.805,
+          "sources": [
+            {
+              "uri": "mast:HST/product/hst_15652_14_wfc3_uvis_f814w_idxo14_drc.fits",
+              "program": 15652
+            }
+          ]
+        },
+        {
+          "filter": "F160W",
+          "um": 1.537,
+          "sources": [
+            {
+              "uri": "mast:HST/product/hst_15652_14_wfc3_ir_f160w_idxo14_drz.fits",
+              "program": 15652
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sdss0806-2006",
+      "center": "08:06:23.70 +20:06:31.9",
+      "center_role": "Catalogue system coordinates",
+      "center_source": "https://www.stsci.edu/hst-program-info/visits/?program=17199",
+      "fov_arcsec": 10,
+      "scene": "lens",
+      "bands": [
+        {
+          "filter": "F475X",
+          "um": 0.494,
+          "sources": [
+            {
+              "uri": "mast:HST/product/hst_17199_04_wfc3_uvis_f475x_iexj04_drc.fits",
+              "program": 17199
+            }
+          ]
+        },
+        {
+          "filter": "F814W",
+          "um": 0.805,
+          "sources": [
+            {
+              "uri": "mast:HST/product/hst_17199_04_wfc3_uvis_f814w_iexj04_drc.fits",
+              "program": 17199
+            }
+          ]
+        },
+        {
+          "filter": "F160W",
+          "um": 1.537,
+          "sources": [
+            {
+              "uri": "mast:HST/product/hst_17199_04_wfc3_ir_f160w_iexj04_drz.fits",
+              "program": 17199
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sn-h0pe",
+      "center": "11:27:15.60 +42:28:33.8",
+      "center_role": "Observed image b",
+      "center_source": "https://www.wis-tns.org/node/153184",
+      "fov_arcsec": 24,
+      "scene": "transient_field",
+      "epoch_source": "JWST GO 4446 observation 002 targeting SN image b; field at a single observing epoch.",
+      "bands": [
+        {
+          "filter": "F150W",
+          "um": 1.501,
+          "sources": [
+            {
+              "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw04446/L3/t/o002/jw04446-o002_t009_nircam_clear-f150w_i2d.fits",
+              "program": 4446
+            }
+          ]
+        },
+        {
+          "filter": "F277W",
+          "um": 2.762,
+          "sources": [
+            {
+              "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw04446/L3/t/o002/jw04446-o002_t009_nircam_clear-f277w_i2d.fits",
+              "program": 4446
+            }
+          ]
+        },
+        {
+          "filter": "F444W",
+          "um": 4.408,
+          "sources": [
+            {
+              "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw04446/L3/t/o002/jw04446-o002_t009_nircam_clear-f444w_i2d.fits",
+              "program": 4446
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sn-encore",
+      "center": "01:38:03.46 -21:55:48.69",
+      "center_role": "Midpoint of the observed 1a and 1b images",
+      "center_source": "https://arxiv.org/html/2503.09718#S4.T4",
+      "fov_arcsec": 17,
+      "scene": "transient_field",
+      "epoch_source": "JWST GO 6549 observation 001; this is an on-source field centered on 1a/1b, not a census of all images.",
+      "bands": [
+        {
+          "filter": "F115W",
+          "um": 1.154,
+          "sources": [
+            {
+              "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw06549/L3/t/o001/jw06549-o001_t001_nircam_clear-f115w_i2d.fits",
+              "program": 6549
+            }
+          ]
+        },
+        {
+          "filter": "F200W",
+          "um": 1.989,
+          "sources": [
+            {
+              "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw06549/L3/t/o001/jw06549-o001_t001_nircam_clear-f200w_i2d.fits",
+              "program": 6549
+            }
+          ]
+        },
+        {
+          "filter": "F356W",
+          "um": 3.568,
+          "sources": [
+            {
+              "url": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw06549/L3/t/o001/jw06549-o001_t001_nircam_clear-f356w_i2d.fits",
+              "program": 6549
+            }
+          ]
+        }
+      ],
+      "required_positions": [
+        "01:38:03.1654 -21:55:47.7897",
+        "01:38:03.7520 -21:55:49.5888"
+      ]
+    },
+    {
+      "id": "sn-refsdal",
+      "center": "11:49:35.47 +22:23:43.80",
+      "center_role": "Center of the four discovery images S1–S4",
+      "center_source": "https://arxiv.org/pdf/1411.6009",
+      "fov_arcsec": 10,
+      "scene": "transient_field",
+      "epoch_source": "Discovery-era HST GO 13504, 2014-11-21. This crop targets S1–S4, not the later SX image.",
+      "required_positions": [
+        "11:49:35.574 +22:23:44.26",
+        "11:49:35.451 +22:23:44.84",
+        "11:49:35.369 +22:23:43.95",
+        "11:49:35.472 +22:23:42.62"
+      ],
+      "bands": [
+        {
+          "filter": "F105W",
+          "um": 1.056,
+          "sources": [
+            {
+              "uri": "mast:HST/product/hst_13504_a1_wfc3_ir_f105w_icdua1_drz.fits",
+              "program": 13504
+            }
+          ]
+        },
+        {
+          "filter": "F125W",
+          "um": 1.249,
+          "sources": [
+            {
+              "uri": "mast:HST/product/hst_13504_32_wfc3_ir_f125w_icdu32_drz.fits",
+              "program": 13504
+            }
+          ]
+        },
+        {
+          "filter": "F140W",
+          "um": 1.392,
+          "sources": [
+            {
+              "uri": "mast:HST/product/hst_13504_a1_wfc3_ir_f140w_icdua1_drz.fits",
+              "program": 13504
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

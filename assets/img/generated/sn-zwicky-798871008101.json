@@ -1,0 +1,140 @@
+{
+  "version": "1.0",
+  "id": "sn-zwicky",
+  "mode": "rgb",
+  "scene": "transient_field",
+  "channels": {
+    "B": "F475W",
+    "G": "F625W",
+    "R": "F814W"
+  },
+  "center_icrs_deg": [
+    263.93469999999996,
+    4.832461111111111
+  ],
+  "center_role": "TNS discovery position",
+  "center_source": "https://www.wis-tns.org/object/2022qmx",
+  "fov_arcsec": 7.0,
+  "pixels_per_band": 384,
+  "orientation": "north up, east left",
+  "projection": "ICRS TAN",
+  "display_only": true,
+  "common_valid_fraction": 1.0,
+  "bands": [
+    {
+      "filter": "F475W",
+      "um": 0.477,
+      "products": [
+        {
+          "product": "hst_16264_16_wfc3_uvis_f475w_iebc16_drc.fits",
+          "archive": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_16264_16_wfc3_uvis_f475w_iebc16_drc.fits",
+          "program": "16264",
+          "taken_mjd": 59843.52557263,
+          "latest_mjd": 59843.5405728,
+          "band_header": [
+            "F475W"
+          ],
+          "masks": [
+            "WHT"
+          ],
+          "coverage_fraction": 1.0,
+          "native_scale_arcsec": [
+            0.039619999999998004,
+            0.0396199999999998
+          ],
+          "wcs_offset_arcsec": [
+            0,
+            0
+          ],
+          "offset_source": null,
+          "wcs_roundtrip_arcsec": 4.2937488199757475e-11,
+          "center_ok": true,
+          "bunit": "ELECTRONS/S"
+        }
+      ],
+      "stretch": {
+        "black": 0.015668386823828713,
+        "white": 0.19477499768807582,
+        "curve": "asinh(8x)"
+      }
+    },
+    {
+      "filter": "F625W",
+      "um": 0.625,
+      "products": [
+        {
+          "product": "hst_16264_16_wfc3_uvis_f625w_iebc16_drc.fits",
+          "archive": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_16264_16_wfc3_uvis_f625w_iebc16_drc.fits",
+          "program": "16264",
+          "taken_mjd": 59843.52802634,
+          "latest_mjd": 59843.54269057,
+          "band_header": [
+            "F625W"
+          ],
+          "masks": [
+            "WHT"
+          ],
+          "coverage_fraction": 1.0,
+          "native_scale_arcsec": [
+            0.039619999999998004,
+            0.0396199999999998
+          ],
+          "wcs_offset_arcsec": [
+            0,
+            0
+          ],
+          "offset_source": null,
+          "wcs_roundtrip_arcsec": 4.2937488199757475e-11,
+          "center_ok": true,
+          "bunit": "ELECTRONS/S"
+        }
+      ],
+      "stretch": {
+        "black": 0.02471279885550219,
+        "white": 0.6291198932390728,
+        "curve": "asinh(8x)"
+      }
+    },
+    {
+      "filter": "F814W",
+      "um": 0.805,
+      "products": [
+        {
+          "product": "hst_16264_16_wfc3_uvis_f814w_iebc16_drc.fits",
+          "archive": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_16264_16_wfc3_uvis_f814w_iebc16_drc.fits",
+          "program": "16264",
+          "taken_mjd": 59843.53010967,
+          "latest_mjd": 59843.54485502,
+          "band_header": [
+            "F814W"
+          ],
+          "masks": [
+            "WHT"
+          ],
+          "coverage_fraction": 1.0,
+          "native_scale_arcsec": [
+            0.039619999999998004,
+            0.0396199999999998
+          ],
+          "wcs_offset_arcsec": [
+            0,
+            0
+          ],
+          "offset_source": null,
+          "wcs_roundtrip_arcsec": 4.2937488199757475e-11,
+          "center_ok": true,
+          "bunit": "ELECTRONS/S"
+        }
+      ],
+      "stretch": {
+        "black": 0.01914984980049294,
+        "white": 0.9508833246572426,
+        "curve": "asinh(8x)"
+      }
+    }
+  ],
+  "compact_anchor_checks": [],
+  "registration_scope": "Independent WCS checks. Relative offsets applied only where listed. Not a PSF-matched or photometric product.",
+  "credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+  "epoch_source": "HST GO 16264 visit 16; published four-image follow-up field."
+}

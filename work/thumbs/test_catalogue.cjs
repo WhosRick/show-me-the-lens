@@ -1,0 +1,33 @@
+const fs=require('node:fs'), vm=require('node:vm'), assert=require('node:assert/strict'),path=require('node:path');
+const root=process.argv[2]||path.resolve(__dirname,'../..');
+const read=(p)=>fs.readFileSync(path.join(root,p),'utf8');
+const table=new Map();
+const document={querySelector(s){if(!table.has(s))table.set(s,{showModal(){this.open=true}});return table.get(s)},querySelectorAll(){return []}};
+const ctx=vm.createContext({window:{},document,URL,localStorage:{getItem(){return null}}});
+vm.runInContext(read('assets/js/data.js'),ctx);
+const app=read('assets/js/app.js').split('document.querySelector("#count-all").textContent')[0];
+vm.runInContext(app,ctx);
+const cat=JSON.parse(read('data/systems.json'));
+assert.deepEqual(JSON.parse(JSON.stringify(ctx.window.LENS_SYSTEMS)),cat);
+const ids=new Set(cat.map(r=>r.id));assert.equal(ids.size,cat.length);
+const rows={};
+for(const a of cat){
+ assert(!a.catalogue_duplicate_of||ids.has(a.catalogue_duplicate_of));
+ if(a.thumbnail_meta){
+   assert(fs.existsSync(path.join(root,a.thumbnail)));assert(fs.existsSync(path.join(root,a.thumbnail_meta.provenance_file)));
+   const q=JSON.parse(read(a.thumbnail_meta.provenance_file));assert.equal(q.id,a.id);
+ }
+ const s=JSON.stringify(a.id);
+ for(const lang of ['en','zh']){
+  const all=vm.runInContext(`lang="${lang}";activeFilter="All";matchesFilter(systems.find(x=>x.id===${s}));`,ctx);assert(all);
+  vm.runInContext(`openDetails(${s});`,ctx);
+  const html=table.get('#dialogBody').innerHTML;
+  const mast=html.match(/href="([^"]+)" target="_blank" rel="noreferrer">MAST Portal/);
+  if(mast)assert.equal(new URL(mast[1]).searchParams.get('searchQuery'),a.mast_query||`${a.ra} ${a.dec}`);
+  const im=vm.runInContext(`activeFilter="has-thumbnail"; matchesFilter(systems.find(x=>x.id===${s}))`,ctx);
+  assert.equal(im,html.includes('detail-thumb'));assert(!html.includes('q0957-561.svg'));assert(!html.includes('undefined'));
+  if(a.thumbnail_meta)assert(html.includes(lang==='zh'?'裁剪与档案来源':'Crop and archive provenance'));
+  if(!im)assert(html.includes(lang==='zh'?'暂无核验观测图':'No verified observation image'));
+ }
+}
+console.log('PASS: JSON/browser parity, unique IDs, assets, bilingual detail/filter/MAST rendering for',cat.length,'records');

@@ -1,0 +1,139 @@
+{
+  "version": "1.0",
+  "id": "sn-h0pe",
+  "mode": "rgb",
+  "scene": "transient_field",
+  "channels": {
+    "B": "F150W",
+    "G": "F277W",
+    "R": "F444W"
+  },
+  "center_icrs_deg": [
+    171.81499999999997,
+    42.476055555555554
+  ],
+  "center_role": "Observed image b",
+  "center_source": "https://www.wis-tns.org/node/153184",
+  "fov_arcsec": 24.0,
+  "pixels_per_band": 384,
+  "orientation": "north up, east left",
+  "projection": "ICRS TAN",
+  "display_only": true,
+  "common_valid_fraction": 1.0,
+  "bands": [
+    {
+      "filter": "F150W",
+      "um": 1.501,
+      "products": [
+        {
+          "product": "jw04446-o002_t009_nircam_clear-f150w_i2d.fits",
+          "archive": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw04446/L3/t/o002/jw04446-o002_t009_nircam_clear-f150w_i2d.fits",
+          "program": "04446",
+          "taken_mjd": 60056.967776481484,
+          "latest_mjd": 60056.98057590278,
+          "band_header": [
+            "F150W"
+          ],
+          "masks": [
+            "WHT"
+          ],
+          "coverage_fraction": 1.0,
+          "native_scale_arcsec": [
+            0.03074401973780442,
+            0.03074401973780442
+          ],
+          "wcs_offset_arcsec": [
+            0,
+            0
+          ],
+          "offset_source": null,
+          "wcs_roundtrip_arcsec": 1.0304997167941795e-10,
+          "center_ok": true,
+          "bunit": "MJy/sr"
+        }
+      ],
+      "stretch": {
+        "black": 0.21995170577673998,
+        "white": 4.690774486956632,
+        "curve": "asinh(8x)"
+      }
+    },
+    {
+      "filter": "F277W",
+      "um": 2.762,
+      "products": [
+        {
+          "product": "jw04446-o002_t009_nircam_clear-f277w_i2d.fits",
+          "archive": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw04446/L3/t/o002/jw04446-o002_t009_nircam_clear-f277w_i2d.fits",
+          "program": "04446",
+          "taken_mjd": 60056.983185335645,
+          "latest_mjd": 60057.00654773148,
+          "band_header": [
+            "F277W"
+          ],
+          "masks": [
+            "WHT"
+          ],
+          "coverage_fraction": 1.0,
+          "native_scale_arcsec": [
+            0.06299635374903924,
+            0.06299635374903924
+          ],
+          "wcs_offset_arcsec": [
+            0,
+            0
+          ],
+          "offset_source": null,
+          "wcs_roundtrip_arcsec": 4.579998741307464e-11,
+          "center_ok": true,
+          "bunit": "MJy/sr"
+        }
+      ],
+      "stretch": {
+        "black": 0.11466302884277517,
+        "white": 5.456142868349454,
+        "curve": "asinh(8x)"
+      }
+    },
+    {
+      "filter": "F444W",
+      "um": 4.408,
+      "products": [
+        {
+          "product": "jw04446-o002_t009_nircam_clear-f444w_i2d.fits",
+          "archive": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw04446/L3/t/o002/jw04446-o002_t009_nircam_clear-f444w_i2d.fits",
+          "program": "04446",
+          "taken_mjd": 60056.94801733796,
+          "latest_mjd": 60056.96529072917,
+          "band_header": [
+            "F444W"
+          ],
+          "masks": [
+            "WHT"
+          ],
+          "coverage_fraction": 1.0,
+          "native_scale_arcsec": [
+            0.06300141158070216,
+            0.06300141158070216
+          ],
+          "wcs_offset_arcsec": [
+            0,
+            0
+          ],
+          "offset_source": null,
+          "wcs_roundtrip_arcsec": 6.869998111961196e-11,
+          "center_ok": true,
+          "bunit": "MJy/sr"
+        }
+      ],
+      "stretch": {
+        "black": 0.2591881161576667,
+        "white": 3.8185824423910346,
+        "curve": "asinh(8x)"
+      }
+    }
+  ],
+  "registration_scope": "Independent WCS checks. Relative offsets applied only where listed. Not a PSF-matched or photometric product.",
+  "credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+  "epoch_source": "JWST GO 4446 observation 002 targeting SN image b; field at a single observing epoch."
+}

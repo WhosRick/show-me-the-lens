@@ -1,0 +1,139 @@
+{
+  "version": "1.0",
+  "id": "sn-eos",
+  "mode": "rgb",
+  "scene": "transient_field",
+  "channels": {
+    "B": "F277W",
+    "G": "F356W",
+    "R": "F444W"
+  },
+  "center_icrs_deg": [
+    292.95504166666666,
+    -26.574749999999998
+  ],
+  "center_role": "Between the two detected SN positions",
+  "center_source": "https://arxiv.org/abs/2601.04156",
+  "fov_arcsec": 8.0,
+  "pixels_per_band": 384,
+  "orientation": "north up, east left",
+  "projection": "ICRS TAN",
+  "display_only": true,
+  "common_valid_fraction": 1.0,
+  "bands": [
+    {
+      "filter": "F277W",
+      "um": 2.762,
+      "products": [
+        {
+          "product": "jw12299-o001_t001_nircam_clear-f277w_i2d.fits",
+          "archive": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw12299/L3/t/o001/jw12299-o001_t001_nircam_clear-f277w_i2d.fits",
+          "program": "12299",
+          "taken_mjd": 61311.65093820602,
+          "latest_mjd": 61311.67827769676,
+          "band_header": [
+            "F277W"
+          ],
+          "masks": [
+            "WHT"
+          ],
+          "coverage_fraction": 1.0,
+          "native_scale_arcsec": [
+            0.06299460716340924,
+            0.06299460716340924
+          ],
+          "wcs_offset_arcsec": [
+            0,
+            0
+          ],
+          "offset_source": null,
+          "wcs_roundtrip_arcsec": 5.7249984266343304e-11,
+          "center_ok": true,
+          "bunit": "MJy/sr"
+        }
+      ],
+      "stretch": {
+        "black": 0.2343706992619582,
+        "white": 0.9421630103079663,
+        "curve": "asinh(8x)"
+      }
+    },
+    {
+      "filter": "F356W",
+      "um": 3.568,
+      "products": [
+        {
+          "product": "jw12299-o001_t001_nircam_clear-f356w_i2d.fits",
+          "archive": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw12299/L3/t/o001/jw12299-o001_t001_nircam_clear-f356w_i2d.fits",
+          "program": "12299",
+          "taken_mjd": 61311.68076311343,
+          "latest_mjd": 61311.69070435185,
+          "band_header": [
+            "F356W"
+          ],
+          "masks": [
+            "WHT"
+          ],
+          "coverage_fraction": 1.0,
+          "native_scale_arcsec": [
+            0.06299566010469108,
+            0.06299566010469108
+          ],
+          "wcs_offset_arcsec": [
+            0,
+            0
+          ],
+          "offset_source": null,
+          "wcs_roundtrip_arcsec": 3.434999055980598e-11,
+          "center_ok": true,
+          "bunit": "MJy/sr"
+        }
+      ],
+      "stretch": {
+        "black": 0.21262889708087082,
+        "white": 0.7271614256320018,
+        "curve": "asinh(8x)"
+      }
+    },
+    {
+      "filter": "F444W",
+      "um": 4.408,
+      "products": [
+        {
+          "product": "jw12299-o001_t001_nircam_clear-f444w_i2d.fits",
+          "archive": "https://stpubdata.s3.us-east-1.amazonaws.com/jwst/public/jw12299/L3/t/o001/jw12299-o001_t001_nircam_clear-f444w_i2d.fits",
+          "program": "12299",
+          "taken_mjd": 61311.693314606484,
+          "latest_mjd": 61311.70226211806,
+          "band_header": [
+            "F444W"
+          ],
+          "masks": [
+            "WHT"
+          ],
+          "coverage_fraction": 1.0,
+          "native_scale_arcsec": [
+            0.0629996622096114,
+            0.0629996622096114
+          ],
+          "wcs_offset_arcsec": [
+            0,
+            0
+          ],
+          "offset_source": null,
+          "wcs_roundtrip_arcsec": 5.7249984266343304e-11,
+          "center_ok": true,
+          "bunit": "MJy/sr"
+        }
+      ],
+      "stretch": {
+        "black": 0.42975325892142796,
+        "white": 0.9517682178401407,
+        "curve": "asinh(8x)"
+      }
+    }
+  ],
+  "registration_scope": "Independent WCS checks. Relative offsets applied only where listed. Not a PSF-matched or photometric product.",
+  "credit": "NASA/ESA/CSA/STScI, public MAST imaging",
+  "epoch_source": "JWST GO 12299 observation 001; colors from a single NIRCam visit."
+}

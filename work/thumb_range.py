@@ -6,7 +6,7 @@ from urllib.request import Request, urlopen
 from urllib.parse import urlparse
 import numpy as np
 from astropy.io import fits
-ALLOWED={'mast.stsci.edu','archive.stsci.edu','stpubdata.s3.us-east-1.amazonaws.com','ps1images.stsci.edu'}
+ALLOWED={'mast.stsci.edu','archive.stsci.edu','stpubdata.s3.us-east-1.amazonaws.com','ps1images.stsci.edu','lweb.cfa.harvard.edu','nasa-irsa-euclid-dr1.s3.amazonaws.com','www.legacysurvey.org'}
 DT={8:'u1',16:'>i2',32:'>i4',64:'>i8',-32:'>f4',-64:'>f8'}
 def check_url(url):
     p=urlparse(url)

@@ -46,13 +46,27 @@ def main():
     page.locator('.dialog-close').click()
     page.locator('#search').fill('APM 08279')
     page.locator('button[data-id="apm08279-5255"]').click()
-    assert page.locator('dialog[open] .thumb-unavailable').count()==1
-    assert page.locator('dialog[open] .detail-thumb').count()==0
+    if any(r.get('thumbnail_meta',{}).get('source')=='CASTLES' for r in json.loads((root/'data/systems.json').read_text())):
+     assert page.locator('dialog[open] .detail-thumb').count()==1
+     assert 'CASTLES' in page.locator('dialog[open]').inner_text()
+    else:
+     assert page.locator('dialog[open] .thumb-unavailable').count()==1
+     assert page.locator('dialog[open] .detail-thumb').count()==0
     page.locator('.dialog-close').click()
     page.locator('.chip[data-filter="has-thumbnail"]').click()
-    assert page.locator('button[data-id="apm08279-5255"]').count()==0
+    record=next(r for r in json.loads((root/'data/systems.json').read_text()) if r['id']=='apm08279-5255')
+    assert page.locator('button[data-id="apm08279-5255"]').count()==int(bool(record.get('thumbnail_meta')))
     page.locator('#search').fill('')
     assert page.locator('.table-thumb').count()>0
+    if page.locator('.chip[data-filter="euclid-dr1"]').count():
+     page.locator('.chip[data-filter="euclid-dr1"]').click()
+     assert page.locator('.table-thumb').count()==5
+     page.locator('button[data-id="qj0158-4325"]').click()
+     assert 'Euclid DR1-Foundation' in page.locator('dialog[open]').inner_text()
+     page.locator('.dialog-close').click()
+     page.locator('.chip[data-filter="context-image"]').click()
+     assert page.locator('.context-thumb').count()>0
+     assert page.locator('button[data-id="qj0158-4325"]').count()==0
    assert not errors,errors
    print(f'PASS Chromium {width}px: visible bilingual all/filter, verified RGB + original positive declination, no fake thumbnail.')
   b.close()

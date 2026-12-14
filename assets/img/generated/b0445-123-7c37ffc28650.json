@@ -1,0 +1,54 @@
+{
+  "id": "b0445-123",
+  "mode": "gray",
+  "channels": {
+    "gray": "F160W"
+  },
+  "scene": "archive_field",
+  "source": "CASTLES",
+  "center_icrs_deg": [
+    72.091625,
+    12.465391666666665
+  ],
+  "center_role": "CASTLES catalogue reference image",
+  "center_source": "https://lweb.cfa.harvard.edu/castles/Individual/B0445.html",
+  "orientation": "north up, east left",
+  "projection": "ICRS TAN",
+  "display_only": true,
+  "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+  "epoch_source": "Archival visits may differ in time; display only.",
+  "fov_arcsec": 4.5,
+  "pixels_per_band": 160,
+  "common_valid_fraction": 1.0,
+  "bands": [
+    {
+      "filter": "F160W",
+      "um": 1.6,
+      "products": [
+        {
+          "product": "Castles/B0445/FIT/NIC2H/q256.fits",
+          "archive": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz",
+          "filter": "F160W",
+          "date": "2004-03-17",
+          "object_header": "B0445+128",
+          "native_scale_arcsec": [
+            0.03797394590933104,
+            0.037677518762572464
+          ],
+          "masks": [
+            "finite pixels; no survey weight mask in this stamp"
+          ],
+          "coverage_fraction": 1.0
+        }
+      ],
+      "stretch": {
+        "black": 0.000738841351088851,
+        "white": 0.09911657341898435,
+        "curve": "asinh(8x)"
+      },
+      "compact_peak_prominence_proxy": 190.80315659559574
+    }
+  ],
+  "compact_peak_max_relative_arcsec": null,
+  "registration_scope": "Original FITS WCS, a local compact-peak agreement check for color, no new astrometric fit or PSF matching."
+}

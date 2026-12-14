@@ -1,0 +1,81 @@
+{
+  "id": "q0957-561",
+  "mode": "rgb",
+  "channels": {
+    "B": "g",
+    "G": "r",
+    "R": "z"
+  },
+  "scene": "context_field",
+  "source": "DR9",
+  "credit": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+  "display_only": true,
+  "center_role": "Catalogue position; field context only",
+  "center_source": "https://lweb.cfa.harvard.edu/castles/Individual/Q0957.html",
+  "center_icrs_deg": [
+    150.33666666666667,
+    55.89888888888889
+  ],
+  "fov_arcsec": 19.772,
+  "pixels_per_band": 136,
+  "orientation": "north up, east left",
+  "projection": "ICRS TAN",
+  "common_valid_fraction": 1.0,
+  "bands": [
+    {
+      "filter": "g",
+      "products": [
+        {
+          "product": "DR9 online FITS cutout",
+          "archive": "https://www.legacysurvey.org/viewer/fits-cutout?ra=150.33666666666667&dec=55.89888888888889&layer=ls-dr9&pixscale=0.262&size=90&bands=grz",
+          "masks": [
+            "finite pixels / footprint"
+          ],
+          "coverage_fraction": 1.0
+        }
+      ],
+      "stretch": {
+        "black": 0.0009273799805669114,
+        "white": 2.110513597726844,
+        "curve": "asinh(8x)"
+      }
+    },
+    {
+      "filter": "r",
+      "products": [
+        {
+          "product": "DR9 online FITS cutout",
+          "archive": "https://www.legacysurvey.org/viewer/fits-cutout?ra=150.33666666666667&dec=55.89888888888889&layer=ls-dr9&pixscale=0.262&size=90&bands=grz",
+          "masks": [
+            "finite pixels / footprint"
+          ],
+          "coverage_fraction": 1.0
+        }
+      ],
+      "stretch": {
+        "black": 0.0020836577168665826,
+        "white": 3.7597469151020264,
+        "curve": "asinh(8x)"
+      }
+    },
+    {
+      "filter": "z",
+      "products": [
+        {
+          "product": "DR9 online FITS cutout",
+          "archive": "https://www.legacysurvey.org/viewer/fits-cutout?ra=150.33666666666667&dec=55.89888888888889&layer=ls-dr9&pixscale=0.262&size=90&bands=grz",
+          "masks": [
+            "finite pixels / footprint"
+          ],
+          "coverage_fraction": 1.0
+        }
+      ],
+      "stretch": {
+        "black": 7.395878128590994e-05,
+        "white": 5.0024512112140656,
+        "curve": "asinh(8x)"
+      }
+    }
+  ],
+  "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied."
+}

@@ -1,0 +1,81 @@
+{
+  "id": "b2108-213",
+  "mode": "rgb",
+  "channels": {
+    "B": "g",
+    "G": "r",
+    "R": "i"
+  },
+  "scene": "context_field",
+  "source": "PS1",
+  "credit": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
+  "display_only": true,
+  "center_role": "Catalogue position; field context only",
+  "center_source": "https://lweb.cfa.harvard.edu/castles/Individual/B2108.html",
+  "center_icrs_deg": [
+    317.7250833333333,
+    21.516861111111112
+  ],
+  "fov_arcsec": 17,
+  "pixels_per_band": 136,
+  "orientation": "north up, east left",
+  "projection": "ICRS TAN",
+  "common_valid_fraction": 1.0,
+  "bands": [
+    {
+      "filter": "g",
+      "products": [
+        {
+          "product": "PS1 online FITS cutout",
+          "archive": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=317.7250833333333&dec=21.516861111111112&red=%2Frings.v3.skycell%2F1838%2F033%2Frings.v3.skycell.1838.033.stk.g.unconv.fits&size=84&format=fits",
+          "masks": [
+            "finite pixels / footprint"
+          ],
+          "coverage_fraction": 1.0
+        }
+      ],
+      "stretch": {
+        "black": -29.160170078277588,
+        "white": 457.8568107604984,
+        "curve": "asinh(8x)"
+      }
+    },
+    {
+      "filter": "r",
+      "products": [
+        {
+          "product": "PS1 online FITS cutout",
+          "archive": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=317.7250833333333&dec=21.516861111111112&red=%2Frings.v3.skycell%2F1838%2F033%2Frings.v3.skycell.1838.033.stk.r.unconv.fits&size=84&format=fits",
+          "masks": [
+            "finite pixels / footprint"
+          ],
+          "coverage_fraction": 1.0
+        }
+      ],
+      "stretch": {
+        "black": -12.946623802185059,
+        "white": 2095.859524536143,
+        "curve": "asinh(8x)"
+      }
+    },
+    {
+      "filter": "i",
+      "products": [
+        {
+          "product": "PS1 online FITS cutout",
+          "archive": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=317.7250833333333&dec=21.516861111111112&red=%2Frings.v3.skycell%2F1838%2F033%2Frings.v3.skycell.1838.033.stk.i.unconv.fits&size=84&format=fits",
+          "masks": [
+            "finite pixels / footprint"
+          ],
+          "coverage_fraction": 1.0
+        }
+      ],
+      "stretch": {
+        "black": 7.155721306800842,
+        "white": 6002.872961425851,
+        "curve": "asinh(8x)"
+      }
+    }
+  ],
+  "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied."
+}

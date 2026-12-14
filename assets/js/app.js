@@ -30,7 +30,7 @@ const i18n = {
     catalogue_eyebrow: "Catalogue", catalogue_title: "透镜源目录",
     catalogue_desc: "",
     search_label: "搜索", search_placeholder: "输入源名、类型、标签或红移",
-    filter_thumbnail: "有观测图", filter_all: "全部", filter_qso: "透镜类星体", filter_sn: "透镜超新星", filter_quad: "四重像", filter_cluster: "星系团尺度", filter_timedelay: "时间延迟", filter_h0: "H0 测量样本",
+    filter_thumbnail: "有观测图", filter_context: "天空定位图", filter_euclid: "Euclid DR1", filter_all: "全部", filter_qso: "透镜类星体", filter_sn: "透镜超新星", filter_quad: "四重像", filter_cluster: "星系团尺度", filter_timedelay: "时间延迟", filter_h0: "H0 测量样本",
     per_page: "每页", prev: "上一页", next: "下一页", page_of: "第 {page} / {pages} 页", no_results: "没有匹配结果。",
     sources_eyebrow: "Data Source", sources_title: "数据源先限定为 MAST",
     sources_desc: "每个源的 Data 按钮指向 MAST Portal，并在链接参数中写入该源的 RA/Dec。",
@@ -51,7 +51,7 @@ const i18n = {
     catalogue_eyebrow: "Catalogue", catalogue_title: "Lens-source catalogue",
     catalogue_desc: "",
     search_label: "Search", search_placeholder: "Search by name, type, tag, or redshift",
-    filter_thumbnail: "With observation images", filter_all: "All", filter_qso: "Lensed QSOs", filter_sn: "Lensed SNe", filter_quad: "Quad", filter_cluster: "Cluster-scale", filter_timedelay: "Time-delay", filter_h0: "H0 samples",
+    filter_thumbnail: "With observation images", filter_context: "Sky-context images", filter_euclid: "Euclid DR1", filter_all: "All", filter_qso: "Lensed QSOs", filter_sn: "Lensed SNe", filter_quad: "Quad", filter_cluster: "Cluster-scale", filter_timedelay: "Time-delay", filter_h0: "H0 samples",
     per_page: "Per page", prev: "Previous", next: "Next", page_of: "Page {page} / {pages}", no_results: "No matching systems.",
     sources_eyebrow: "Data Source", sources_title: "MAST-first data links",
     sources_desc: "Each Data button opens MAST Portal with the source RA/Dec in the query.",
@@ -64,7 +64,7 @@ const i18n = {
     thumbnail_legacy: "Existing observation panel · crop and filters not yet rechecked",
     thumbnail_rgb: "Three-band false color", thumbnail_two_band: "Two bands side by side", thumbnail_gray: "Single-band grayscale",
     thumbnail_display: "Display only, not for photometry. North up, east left.", thumbnail_provenance: "Crop and archive provenance",
-    thumbnail_host: "Host or sky field, not a detection of a supernova image.", thumbnail_epoch: "Field at the listed observation epoch, not a difference image.", scale: "scale", lens_redshift: "lens redshift", source_redshift: "source redshift",
+    thumbnail_context: "Sky context only. Does not establish resolved multiple images.", thumbnail_context_short: "Sky context", thumbnail_archive: "Archival HST stamp; not necessarily all lensed images.", thumbnail_host: "Host or sky field, not a detection of a supernova image.", thumbnail_epoch: "Field at the listed observation epoch, not a difference image.", scale: "scale", lens_redshift: "lens redshift", source_redshift: "source redshift",
     detail: "details", data: "MAST", references: "References", subtype: "Source type", discovery: "Discovery year", coordinates: "Coordinates", image_credit: "Image credit",
     first: "discovery", observation: "observation", modelling: "modelling", followup: "follow-up", review: "review", catalog: "catalogue", candidate: "candidate",
     ref_source: "Source", ref_title: "Article / record", ref_roles: "Roles",
@@ -80,7 +80,7 @@ Object.assign(i18n.zh, {
   thumbnail_legacy: "既有观测图 · 波段与裁剪暂未复核",
   thumbnail_rgb: "三波段伪彩色", thumbnail_two_band: "双波段并排", thumbnail_gray: "单波段灰度",
   thumbnail_display: "仅供展示，不用于测光；北上东左。", thumbnail_provenance: "裁剪与档案来源",
-  thumbnail_host: "宿主／星场图，不代表检出超新星像。", thumbnail_epoch: "所列观测历元的星场，非差分图。",
+  thumbnail_context: "天空定位图，不代表已分辨多重像。", thumbnail_context_short: "定位图", thumbnail_archive: "HST 档案裁图，不代表画面分辨出全部透镜像。", thumbnail_host: "宿主／星场图，不代表检出超新星像。", thumbnail_epoch: "所列观测历元的星场，非差分图。",
 });
 
 function t(key) { return (i18n[lang] && i18n[lang][key]) || key; }
@@ -111,6 +111,8 @@ function applyLanguage() {
 function matchesFilter(system) {
   if (activeFilter === "has-thumbnail") return hasRealThumbnail(system);
   if (activeFilter === "All") return true;
+  if (activeFilter === "context-image") return system.thumbnail_meta?.scene === "context_field";
+  if (activeFilter === "euclid-dr1") return system.thumbnail_meta?.source === "Euclid DR1-Foundation";
   if (activeFilter === "Lensed QSO" || activeFilter === "Lensed SN") return system.category === activeFilter;
   return searchableText(system).includes(normalize(activeFilter));
 }
@@ -124,7 +126,7 @@ function thumbLabel(meta) {
   const bandOrder = (meta.mode === "rgb")
     ? ["R","G","B"].map(k => k + ": " + meta.channels[k])
     : (meta.bands || []);
-  return [t("thumbnail_" + meta.mode), bandOrder.join(" / "), meta.fov_arcsec + "″ × " + meta.fov_arcsec + "″"].filter(Boolean).join(" · ");
+  return [meta.source, t("thumbnail_" + meta.mode), bandOrder.join(" / "), meta.fov_arcsec + "″ × " + meta.fov_arcsec + "″"].filter(Boolean).join(" · ");
 }
 function thumbnailMarkup(system,detail = false) {
   if (!hasRealThumbnail(system)) return detail
@@ -132,16 +134,17 @@ function thumbnailMarkup(system,detail = false) {
     : `<span class="thumb-unavailable compact">${t("thumbnail_missing")}</span>`;
   const meta = system.thumbnail_meta;
   const im = `<img class="${detail ? "detail-thumb" : "table-thumb"}" src="${escapeAttr(system.thumbnail)}" alt="${escapeAttr(system.name + " · " + thumbLabel(meta))}" loading="${detail ? "eager" : "lazy"}">`;
-  if (!detail) return im;
+  if (!detail) return ["context_field"].includes(meta?.scene)
+    ? `<span class="context-thumb">${im}<small>${t("thumbnail_context_short")}</small></span>` : im;
   const q = meta?.provenance_file || "";
   const provenance = /^assets\/img\/generated\/[a-z0-9_.+\-]+\.json$/i.test(q)
     ? `<a class="thumb-provenance" href="${escapeAttr(q)}" target="_blank" rel="noreferrer">${t("thumbnail_provenance")}</a>` : "";
   const urls = (meta?.products || []).filter(p => {
-    try { const url = new URL(p.url); return url.protocol === "https:" && ["mast.stsci.edu","archive.stsci.edu","stpubdata.s3.us-east-1.amazonaws.com","ps1images.stsci.edu"].includes(url.hostname); }
+    try { const url = new URL(p.url); return url.protocol === "https:" && ["mast.stsci.edu","archive.stsci.edu","stpubdata.s3.us-east-1.amazonaws.com","ps1images.stsci.edu","lweb.cfa.harvard.edu","nasa-irsa-euclid-dr1.s3.amazonaws.com","www.legacysurvey.org"].includes(url.hostname); }
     catch { return false; }
   });
   const sourceLinks = urls.length ? `<ul class="thumb-source-links">${urls.map(p => `<li><a href="${escapeAttr(p.url)}" target="_blank" rel="noreferrer">${escapeHtml(p.label)}</a></li>`).join("")}</ul>` : "";
-  const scene = meta?.scene === "host_field" ? t("thumbnail_host") : meta?.scene === "transient_field" ? t("thumbnail_epoch") : "";
+  const scene = meta?.scene === "context_field" ? t("thumbnail_context") : meta?.scene === "archive_field" ? t("thumbnail_archive") : meta?.scene === "host_field" ? t("thumbnail_host") : meta?.scene === "transient_field" ? t("thumbnail_epoch") : "";
   return `<figure class="image-preview">${im}<figcaption><strong>${escapeHtml(thumbLabel(meta))}</strong>${meta ? `<small>${t("thumbnail_display")} ${scene}</small>` : ""}${meta?.epoch_source ? `<small>${escapeHtml(meta.epoch_source)}</small>` : ""}${provenance}${sourceLinks}</figcaption></figure>`;
 }
 

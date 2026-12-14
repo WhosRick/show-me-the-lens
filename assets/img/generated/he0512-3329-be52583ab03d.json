@@ -1,0 +1,171 @@
+{
+  "id": "he0512-3329",
+  "mode": "rgb",
+  "channels": {
+    "B": "VIS",
+    "G": "NIR-J",
+    "R": "NIR-H"
+  },
+  "scene": "lens",
+  "source": "Euclid DR1-Foundation",
+  "tile": "102037397",
+  "observation_group": "102037397_025279205",
+  "center_icrs_deg": [
+    78.54491666666665,
+    -33.43958333333333
+  ],
+  "center_role": "Known catalogue lens",
+  "center_source": "https://lweb.cfa.harvard.edu/castles/Individual/HE0512.html",
+  "fov_arcsec": 6,
+  "pixels_per_band": 160,
+  "orientation": "north up, east left",
+  "projection": "ICRS TAN",
+  "credit": "ESA/Euclid/Euclid Consortium/NASA; DR1-Foundation via NASA/IPAC IRSA.",
+  "archive_description": "https://euclid.esac.esa.int/dr/dr1/dpdd/merdpd/dpcards/mer_bksmosaic.html",
+  "display_only": true,
+  "common_valid_fraction": 1.0,
+  "bands": [
+    {
+      "filter": "VIS",
+      "um": 0.73,
+      "products": [
+        {
+          "product": "EUC_MER_BGSUB-MOSAIC-VIS_TILE102037397-104E46_20250726T143613.093278Z_00.00.fits",
+          "archive": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/MER/102037397/VIS/EUC_MER_BGSUB-MOSAIC-VIS_TILE102037397-104E46_20250726T143613.093278Z_00.00.fits",
+          "mask_archive": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/MER/102037397/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102037397-537024_20250726T023728.651638Z_00.00.fits",
+          "rms_archive": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/MER/102037397/VIS/EUC_MER_MOSAIC-VIS-RMS_TILE102037397-9E6FAF_20250726T023728.651622Z_00.00.fits",
+          "masks": [
+            "RMS>0",
+            "finite; OR-propagated FLAG retained as a diagnostic, not all-zero gate"
+          ],
+          "flag_values": [
+            0,
+            2,
+            16,
+            64,
+            68,
+            80,
+            256,
+            320,
+            324,
+            262144,
+            262160,
+            262208,
+            262224,
+            8388608,
+            8388624,
+            8388672,
+            8388688,
+            8650752,
+            8650768,
+            8650816,
+            8650832,
+            16777216,
+            16777232,
+            16777234,
+            16777280,
+            16777296,
+            17039360,
+            17039362,
+            17039376,
+            17039378,
+            17039424,
+            17039426,
+            17039440,
+            17039442,
+            25165824,
+            25165840,
+            25165904,
+            25427968,
+            25427984,
+            25428032,
+            25428048
+          ],
+          "magzero": 24.5,
+          "bunit": "ADU/s",
+          "coverage_fraction": 1.0
+        }
+      ],
+      "stretch": {
+        "black": 0.002487546247212412,
+        "white": 21.34803708760375,
+        "curve": "asinh(8x)"
+      }
+    },
+    {
+      "filter": "NIR-J",
+      "um": 1.37,
+      "products": [
+        {
+          "product": "EUC_MER_BGSUB-MOSAIC-NIR-J_TILE102037397-3F6F94_20250726T022300.883544Z_00.00.fits",
+          "archive": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/MER/102037397/NISP/EUC_MER_BGSUB-MOSAIC-NIR-J_TILE102037397-3F6F94_20250726T022300.883544Z_00.00.fits",
+          "mask_archive": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/MER/102037397/NISP/EUC_MER_MOSAIC-NIR-J-FLAG_TILE102037397-F02280_20250726T003844.717869Z_00.00.fits",
+          "rms_archive": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/MER/102037397/NISP/EUC_MER_MOSAIC-NIR-J-RMS_TILE102037397-547621_20250726T003844.717852Z_00.00.fits",
+          "masks": [
+            "RMS>0",
+            "finite; OR-propagated FLAG retained as a diagnostic, not all-zero gate"
+          ],
+          "flag_values": [
+            2048,
+            32770,
+            34816,
+            34818,
+            43008,
+            43010,
+            98306,
+            100352,
+            100354
+          ],
+          "magzero": 30.1,
+          "bunit": "ELECTRON/s",
+          "coverage_fraction": 1.0
+        }
+      ],
+      "stretch": {
+        "black": 0.7755300682070889,
+        "white": 2139.089051503333,
+        "curve": "asinh(8x)"
+      }
+    },
+    {
+      "filter": "NIR-H",
+      "um": 1.76,
+      "products": [
+        {
+          "product": "EUC_MER_BGSUB-MOSAIC-NIR-H_TILE102037397-657932_20250726T022351.697026Z_00.00.fits",
+          "archive": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/MER/102037397/NISP/EUC_MER_BGSUB-MOSAIC-NIR-H_TILE102037397-657932_20250726T022351.697026Z_00.00.fits",
+          "mask_archive": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/MER/102037397/NISP/EUC_MER_MOSAIC-NIR-H-FLAG_TILE102037397-BE387E_20250726T004049.216132Z_00.00.fits",
+          "rms_archive": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/MER/102037397/NISP/EUC_MER_MOSAIC-NIR-H-RMS_TILE102037397-F03C66_20250726T004049.216115Z_00.00.fits",
+          "masks": [
+            "RMS>0",
+            "finite; OR-propagated FLAG retained as a diagnostic, not all-zero gate"
+          ],
+          "flag_values": [
+            2048,
+            32770,
+            34816,
+            34818,
+            43008,
+            43010,
+            67586,
+            98306,
+            100352,
+            100354,
+            108544,
+            108546
+          ],
+          "magzero": 30.0,
+          "bunit": "ELECTRON/s",
+          "coverage_fraction": 1.0
+        }
+      ],
+      "stretch": {
+        "black": 0.8628746670636885,
+        "white": 2206.5987005028087,
+        "curve": "asinh(8x)"
+      }
+    }
+  ],
+  "epoch_source": "Euclid DR1-Foundation MER mosaics; VIS and NISP angular resolutions differ. Display stretch only.",
+  "band_errors": {}
+}

@@ -1,0 +1,81 @@
+{
+  "id": "sdss-j1004-4112",
+  "mode": "rgb",
+  "channels": {
+    "B": "g",
+    "G": "r",
+    "R": "z"
+  },
+  "scene": "context_field",
+  "source": "DR9",
+  "credit": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+  "display_only": true,
+  "center_role": "Catalogue position; field context only",
+  "center_source": "https://github.com/WhosRick/show-me-the-lens/blob/main/data/systems.json",
+  "center_icrs_deg": [
+    151.14541666666662,
+    41.211666666666666
+  ],
+  "fov_arcsec": 38.38400000000001,
+  "pixels_per_band": 136,
+  "orientation": "north up, east left",
+  "projection": "ICRS TAN",
+  "common_valid_fraction": 1.0,
+  "bands": [
+    {
+      "filter": "g",
+      "products": [
+        {
+          "product": "DR9 online FITS cutout",
+          "archive": "https://www.legacysurvey.org/viewer/fits-cutout?ra=151.14541666666662&dec=41.211666666666666&layer=ls-dr9&pixscale=0.262&size=161&bands=grz",
+          "masks": [
+            "finite pixels / footprint"
+          ],
+          "coverage_fraction": 1.0
+        }
+      ],
+      "stretch": {
+        "black": -0.0006839257839601487,
+        "white": 0.17330048475414575,
+        "curve": "asinh(8x)"
+      }
+    },
+    {
+      "filter": "r",
+      "products": [
+        {
+          "product": "DR9 online FITS cutout",
+          "archive": "https://www.legacysurvey.org/viewer/fits-cutout?ra=151.14541666666662&dec=41.211666666666666&layer=ls-dr9&pixscale=0.262&size=161&bands=grz",
+          "masks": [
+            "finite pixels / footprint"
+          ],
+          "coverage_fraction": 1.0
+        }
+      ],
+      "stretch": {
+        "black": -0.0009846586326602846,
+        "white": 0.14358005989343003,
+        "curve": "asinh(8x)"
+      }
+    },
+    {
+      "filter": "z",
+      "products": [
+        {
+          "product": "DR9 online FITS cutout",
+          "archive": "https://www.legacysurvey.org/viewer/fits-cutout?ra=151.14541666666662&dec=41.211666666666666&layer=ls-dr9&pixscale=0.262&size=161&bands=grz",
+          "masks": [
+            "finite pixels / footprint"
+          ],
+          "coverage_fraction": 1.0
+        }
+      ],
+      "stretch": {
+        "black": -0.004044478526338935,
+        "white": 0.3056313578039446,
+        "curve": "asinh(8x)"
+      }
+    }
+  ],
+  "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied."
+}

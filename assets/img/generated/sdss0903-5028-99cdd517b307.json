@@ -1,0 +1,82 @@
+{
+  "id": "sdss0903-5028",
+  "mode": "two_band",
+  "channels": {
+    "left": "F555W",
+    "right": "F814W"
+  },
+  "scene": "archive_field",
+  "source": "CASTLES",
+  "center_icrs_deg": [
+    135.8955,
+    50.472
+  ],
+  "center_role": "CASTLES catalogue reference image",
+  "center_source": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS0903.html",
+  "orientation": "north up, east left",
+  "projection": "ICRS TAN",
+  "display_only": true,
+  "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+  "epoch_source": "Archival visits may differ in time; display only.",
+  "fov_arcsec": 7.78,
+  "pixels_per_band": 160,
+  "common_valid_fraction": 1.0,
+  "bands": [
+    {
+      "filter": "F555W",
+      "um": 0.544,
+      "products": [
+        {
+          "product": "Castles/SDSS0903/FIT/AWFCV/q256.fits",
+          "archive": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz",
+          "filter": "F555W",
+          "date": "2003-11-09",
+          "object_header": "",
+          "native_scale_arcsec": [
+            0.04999651564942511,
+            0.04999083926821016
+          ],
+          "masks": [
+            "finite pixels; no survey weight mask in this stamp"
+          ],
+          "coverage_fraction": 1.0
+        }
+      ],
+      "stretch": {
+        "black": 0.0010795025260277686,
+        "white": 0.3779938670984361,
+        "curve": "asinh(8x)"
+      },
+      "compact_peak_prominence_proxy": 1118.2803643348382
+    },
+    {
+      "filter": "F814W",
+      "um": 0.801,
+      "products": [
+        {
+          "product": "Castles/SDSS0903/FIT/AWFCI/q256.fits",
+          "archive": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz",
+          "filter": "F814W",
+          "date": "2003-11-09",
+          "object_header": "",
+          "native_scale_arcsec": [
+            0.04999611033354976,
+            0.04999084178616736
+          ],
+          "masks": [
+            "finite pixels; no survey weight mask in this stamp"
+          ],
+          "coverage_fraction": 1.0
+        }
+      ],
+      "stretch": {
+        "black": 0.00870208841362901,
+        "white": 2.474380897851178,
+        "curve": "asinh(8x)"
+      },
+      "compact_peak_prominence_proxy": 2335.086622175226
+    }
+  ],
+  "compact_peak_max_relative_arcsec": 0.0,
+  "registration_scope": "Original FITS WCS, a local compact-peak agreement check for color, no new astrometric fit or PSF matching."
+}

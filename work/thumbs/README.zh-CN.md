@@ -44,3 +44,13 @@ python work/thumb_catalogue.py export --generated review_outputs/generated_thumb
 - `work/thumbs/manifest.json` 是配置示范和本次实际选品记录，不是全库自动授权列表。添加新条目时先核查真实天区、所需像坐标、仪器、历元和波段组合。没有经过这些检查的条目保持「暂无核验观测图」；不会退回其他天体的示意 SVG。历史已有的未重做面板标为「既有观测图」。
 
 站点只读预览与程序回归已独立测试；上师本地缓存文件名、共享权限和出网速度应以那台机器实测为准。
+
+## 批量补图与 Euclid DR1-Foundation
+
+三条批处理链路分别生成报告，审阅通过后才用 export 进入网站。
+
+1. 从 CASTLES 官网下载其公开的 FITS 压缩包。运行 thumb_castles.py；用 CASTLES 条目与 J2000 坐标匹配、WCS 同网格裁剪，不能验证跨波段共同紧致源时降为单波段，不强行拼色。旧 FITS 没有现代权重图时，在来源 JSON 标明。
+2. 对 Euclid 的既有目录匹配，运行 thumb_euclid.py，清单见 euclid-dr1-foundation.json。公开 Wide 和 Deep 足迹检测到 6 个现有目录位置，DES J0408 已有 HST 图，另外 5 个补入 Euclid。按同一 tile、同一观测组取 VIS/J/H 和对应 RMS、FLAG；有效覆盖使用 RMS（排除无权重哨兵），FLAG 是多曝光 OR 汇总，只作为显示诊断，不当成必须全零的筛选。VIS/NISP 分辨率不同，色彩独立拉伸，只供展示。数据源：Euclid DR1-Foundation（ESA，NASA/IPAC IRSA 镜像）；产品说明见 https://euclid.esac.esa.int/dr/dr1/dpdd/merdpd/dpcards/mer_bksmosaic.html 。
+3. 其余条目用 thumb_context.py 从 Legacy Surveys、Pan-STARRS1 或 DSS2 取得真实坐标周围的 FITS 定位图。它不是高分辨率透镜像图，不用来确认多重像。前两步出图后，用 --exclude-report 跳过已经完成的条目；也可用 --target 试单条。
+
+Euclid ECLIPSE 是单独发布的候选表，不等于新确认的透镜类星体或透镜超新星；不自动把整张候选表并进本站，也不改现有候选的认证状态。站点「天空定位图」和「Euclid DR1」筛选可分别查看。

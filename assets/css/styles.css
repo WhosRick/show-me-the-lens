@@ -959,3 +959,5 @@ input[type="search"]:focus {
   .image-preview { border-right: 0; border-bottom: 1px solid var(--line); }
   .dialog-layout .detail-thumb { max-height: 320px; min-height: 0; }
 }
+.context-thumb { display: inline-grid; gap: .18rem; }
+.context-thumb small { color: #c4cdd8; font-size: .7rem; text-align: left; }

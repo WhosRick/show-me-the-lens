@@ -32,7 +32,7 @@ window.LENS_SYSTEMS = [
       "类星体",
       "classic"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/apm08279-5255-b605f37fb49e.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -162,8 +162,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1998A&A...339L..77L/abstract"
       }
     ],
-    "image_credit": "Thumbnail placeholder; replace with the server-generated raw_lens_panels_wcs panel when available.",
-    "image_credit_zh": "当前为占位缩略图；拿到服务器 raw_lens_panels_wcs 面板后可直接替换。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 0.38,
     "faintest_image_mag": 14.55,
@@ -263,7 +263,28 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=13.36, B=13.64, C=15.11",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/APM08279.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/APM08279.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 3.25,
+      "bands": [
+        "F160W"
+      ],
+      "channels": {
+        "gray": "F160W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/apm08279-5255-b605f37fb49e.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F160W · Castles/APM08279/FIT/NIC1H/q128.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "b0128-437",
@@ -297,7 +318,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/b0128-437-467657880d68.png",
     "references": [
       {
         "title": "Cosmic Lens All-Sky Survey - I. Source selection and observations",
@@ -345,11 +366,44 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
+    "image_credit_zh": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
     "castles_grade": "B",
     "separation_arcsec": 0.55,
-    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/B0128.html"
+    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/B0128.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "PS1",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "i"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "i"
+      },
+      "credit": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
+      "provenance_file": "assets/img/generated/b0128-437-467657880d68.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=22.805854166666663&dec=43.97031666666667&red=%2Frings.v3.skycell%2F2161%2F092%2Frings.v3.skycell.2161.092.stk.g.unconv.fits&size=84&format=fits"
+        },
+        {
+          "label": "r · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=22.805854166666663&dec=43.97031666666667&red=%2Frings.v3.skycell%2F2161%2F092%2Frings.v3.skycell.2161.092.stk.r.unconv.fits&size=84&format=fits"
+        },
+        {
+          "label": "i · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=22.805854166666663&dec=43.97031666666667&red=%2Frings.v3.skycell%2F2161%2F092%2Frings.v3.skycell.2161.092.stk.i.unconv.fits&size=84&format=fits"
+        }
+      ]
+    }
   },
   {
     "id": "b0218-357",
@@ -384,7 +438,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/b0218-357-7e0fcc183e89.png",
     "references": [
       {
         "title": "Cosmic Lens All-Sky Survey - I. Source selection and observations",
@@ -593,8 +647,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/2000ApJ...536..584L/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 0.34,
     "faintest_image_mag": 19.28,
@@ -640,7 +694,28 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=17.52, B=16.94",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/B0218.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/B0218.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 4,
+      "bands": [
+        "F160W"
+      ],
+      "channels": {
+        "gray": "F160W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/b0218-357-7e0fcc183e89.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F160W · Castles/B0218/FIT/NIC2H/q256new.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "b0445-123",
@@ -675,7 +750,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/b0445-123-7c37ffc28650.png",
     "references": [
       {
         "title": "Cosmic Lens All-Sky Survey - I. Source selection and observations",
@@ -723,8 +798,8 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "B",
     "separation_arcsec": 1.35,
     "faintest_image_mag": 22.8,
@@ -770,7 +845,28 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=20.15, B=21.59",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/B0445.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/B0445.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 4.5,
+      "bands": [
+        "F160W"
+      ],
+      "channels": {
+        "gray": "F160W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/b0445-123-7c37ffc28650.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F160W · Castles/B0445/FIT/NIC2H/q256.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "b0631-519",
@@ -804,7 +900,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/b0631-519-05023fd28640.png",
     "references": [
       {
         "title": "Cosmic Lens All-Sky Survey - I. Source selection and observations",
@@ -852,8 +948,8 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 1.16,
     "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/B0631.html",
@@ -896,7 +992,28 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: L1=18, L2=21.27",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/B0631.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/B0631.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 4.12,
+      "bands": [
+        "F160W"
+      ],
+      "channels": {
+        "gray": "F160W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/b0631-519-05023fd28640.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F160W · Castles/B0631/FIT/NIC2H/q256.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "b0712-472",
@@ -931,7 +1048,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/b0712-472-c35187c1ad63.png",
     "references": [
       {
         "title": "Cosmic Lens All-Sky Survey - I. Source selection and observations",
@@ -1005,8 +1122,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1998AJ....115..377F/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 1.46,
     "faintest_image_mag": 22.42,
@@ -1088,7 +1205,28 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=20.46, B=21.08, C=21.05, D=21.9",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/B0712.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/B0712.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 2.95,
+      "bands": [
+        "F160W"
+      ],
+      "channels": {
+        "gray": "F160W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/b0712-472-c35187c1ad63.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F160W · Castles/B0712/FIT/NIC1H/q128.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "b0739-366",
@@ -1123,7 +1261,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/b0739-366-cdd97d87c180.png",
     "references": [
       {
         "title": "Cosmic Lens All-Sky Survey - I. Source selection and observations",
@@ -1236,8 +1374,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/2001AJ....121..619M/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 0.53,
     "faintest_image_mag": 25.25,
@@ -1271,7 +1409,28 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=18.79, B=21.09",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/B0739.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/B0739.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 4,
+      "bands": [
+        "F814W"
+      ],
+      "channels": {
+        "gray": "F814W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/b0739-366-cdd97d87c180.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F814W · Castles/B0739/FIT/WFPC2I/q128.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "b0850-054",
@@ -1306,7 +1465,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/b0850-054-dbef56bfaf07.png",
     "references": [
       {
         "title": "Cosmic Lens All-Sky Survey - I. Source selection and observations",
@@ -1354,8 +1513,8 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 0.68,
     "faintest_image_mag": 23.15,
@@ -1383,7 +1542,34 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=23.71",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/B0850.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/B0850.html",
+    "thumbnail_meta": {
+      "mode": "two_band",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 4,
+      "bands": [
+        "F555W",
+        "F814W"
+      ],
+      "channels": {
+        "left": "F555W",
+        "right": "F814W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/b0850-054-dbef56bfaf07.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F555W · Castles/B0850/FIT/AWFCV/q128.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        },
+        {
+          "label": "F814W · Castles/B0850/FIT/AWFCI/q128.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "b1030-074",
@@ -1418,7 +1604,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/b1030-074-f347f8c42e19.png",
     "references": [
       {
         "title": "Cosmic Lens All-Sky Survey - I. Source selection and observations",
@@ -1532,8 +1718,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1998AJ....115..377F/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 1.65,
     "faintest_image_mag": 19.41,
@@ -1580,7 +1766,28 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=18.07, B=20.68",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/B1030.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/B1030.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 5.1,
+      "bands": [
+        "F160W"
+      ],
+      "channels": {
+        "gray": "F160W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/b1030-074-f347f8c42e19.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F160W · Castles/B1030/FIT/NIC2H/q256.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "b1127-385",
@@ -1615,7 +1822,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/b1127-385-046caee5d4c6.png",
     "references": [
       {
         "title": "Cosmic Lens All-Sky Survey - I. Source selection and observations",
@@ -1671,8 +1878,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1999MNRAS.303..727K/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 0.74,
     "faintest_image_mag": 25.62,
@@ -1718,7 +1925,28 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=21.63, B=21.63",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/B1127.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/B1127.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 4,
+      "bands": [
+        "F160W"
+      ],
+      "channels": {
+        "gray": "F160W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/b1127-385-046caee5d4c6.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F160W · Castles/B1127/FIT/NIC2H/q256.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "b1152-200",
@@ -1753,7 +1981,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/b1152-200-f0ec67b18d76.png",
     "references": [
       {
         "title": "Cosmic Lens All-Sky Survey - I. Source selection and observations",
@@ -1801,8 +2029,8 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 1.59,
     "faintest_image_mag": 16.53,
@@ -1848,7 +2076,28 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=15.63, B=17.2",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/B1152.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/B1152.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 4.98,
+      "bands": [
+        "F160W"
+      ],
+      "channels": {
+        "gray": "F160W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/b1152-200-f0ec67b18d76.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F160W · Castles/B1152/FIT/NIC2H/q256.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "b1359-154",
@@ -1883,7 +2132,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/b1359-154-1b2587fa08d4.png",
     "references": [
       {
         "title": "Cosmic Lens All-Sky Survey - I. Source selection and observations",
@@ -1931,8 +2180,8 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "A",
     "separation_arcsec": 1.71,
     "faintest_image_mag": 22.62,
@@ -2014,7 +2263,40 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F814W: A=24.01, B=24.29, C=24.01, D=25.19, E=25.12, F=26.25",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/B1359.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/B1359.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR10",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/b1359-154-1b2587fa08d4.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=210.39812499999996&dec=15.223777777777778&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=210.39812499999996&dec=15.223777777777778&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=210.39812499999996&dec=15.223777777777778&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "b1422-231",
@@ -2053,7 +2335,7 @@ window.LENS_SYSTEMS = [
       "radio",
       "classic"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/b1422-231-1ba06db5a36b.png",
     "references": [
       {
         "title": "Cosmic Lens All-Sky Survey - I. Source selection and observations",
@@ -2248,8 +2530,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1992MNRAS.259P...1P/abstract"
       }
     ],
-    "image_credit": "Thumbnail placeholder; replace with the server-generated raw_lens_panels_wcs panel when available.",
-    "image_credit_zh": "当前为占位缩略图；拿到服务器 raw_lens_panels_wcs 面板后可直接替换。",
+    "image_credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "A",
     "separation_arcsec": 1.68,
     "faintest_image_mag": 14.81,
@@ -2334,7 +2616,40 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=14.41, B=14.29, C=14.98, D=18.14",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/B1422.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/B1422.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR10",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/b1422-231-1ba06db5a36b.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=216.15874999999997&dec=22.933333333333334&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=216.15874999999997&dec=22.933333333333334&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=216.15874999999997&dec=22.933333333333334&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "b1555-375",
@@ -2369,7 +2684,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/b1555-375-0b18a8f5daea.png",
     "references": [
       {
         "title": "Cosmic Lens All-Sky Survey - I. Source selection and observations",
@@ -2417,8 +2732,8 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 0.42,
     "faintest_image_mag": 20.65,
@@ -2434,7 +2749,28 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: C=21.15",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/B1555.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/B1555.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 3.25,
+      "bands": [
+        "F160W"
+      ],
+      "channels": {
+        "gray": "F160W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/b1555-375-0b18a8f5daea.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F160W · Castles/B1555/FIT/NIC2H/q128.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "b1600-434",
@@ -2469,7 +2805,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/b1600-434-d4d7008d2d95.png",
     "references": [
       {
         "title": "Cosmic Lens All-Sky Survey - I. Source selection and observations",
@@ -2568,8 +2904,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1995MNRAS.274L..25J/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 1.4,
     "faintest_image_mag": 20.87,
@@ -2615,7 +2951,28 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=20.66, B=20.47",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/B1600.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/B1600.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 4.6,
+      "bands": [
+        "F160W"
+      ],
+      "channels": {
+        "gray": "F160W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/b1600-434-d4d7008d2d95.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F160W · Castles/B1600/FIT/NIC2H/q256.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "b1608-656",
@@ -2852,7 +3209,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/b1933-503-c0c0d9dcd0ed.png",
     "references": [
       {
         "title": "Cosmic Lens All-Sky Survey - I. Source selection and observations",
@@ -2932,11 +3289,32 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1998MNRAS.301..310S/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 1.0,
-    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/B1933.html"
+    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/B1933.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 2.7,
+      "bands": [
+        "F160W"
+      ],
+      "channels": {
+        "gray": "F160W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/b1933-503-c0c0d9dcd0ed.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F160W · Castles/B1933/FIT/NIC1H/q128.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "b1938-666",
@@ -2970,7 +3348,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/b1938-666-06c5dd5ae908.png",
     "references": [
       {
         "title": "Cosmic Lens All-Sky Survey - I. Source selection and observations",
@@ -3050,11 +3428,44 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1996AJ....111..642R/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "A",
     "separation_arcsec": 1.0,
-    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/B1938.html"
+    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/B1938.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR9",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/b1938-666-06c5dd5ae908.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=294.6049583333333&dec=66.8145&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=294.6049583333333&dec=66.8145&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=294.6049583333333&dec=66.8145&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "b2045-265",
@@ -3089,7 +3500,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/b2045-265-c45f24238377.png",
     "references": [
       {
         "title": "Cosmic Lens All-Sky Survey - I. Source selection and observations",
@@ -3145,8 +3556,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1999AJ....117..658F/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
+    "image_credit_zh": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
     "castles_grade": "A",
     "separation_arcsec": 2.74,
     "faintest_image_mag": 22.02,
@@ -3210,7 +3621,40 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=19.77, B=20.27, C=19.92",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/B2045.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/B2045.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "PS1",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "i"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "i"
+      },
+      "credit": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
+      "provenance_file": "assets/img/generated/b2045-265-c45f24238377.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=311.83479166666666&dec=26.733666666666668&red=%2Frings.v3.skycell%2F1919%2F064%2Frings.v3.skycell.1919.064.stk.g.unconv.fits&size=84&format=fits"
+        },
+        {
+          "label": "r · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=311.83479166666666&dec=26.733666666666668&red=%2Frings.v3.skycell%2F1919%2F064%2Frings.v3.skycell.1919.064.stk.r.unconv.fits&size=84&format=fits"
+        },
+        {
+          "label": "i · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=311.83479166666666&dec=26.733666666666668&red=%2Frings.v3.skycell%2F1919%2F064%2Frings.v3.skycell.1919.064.stk.i.unconv.fits&size=84&format=fits"
+        }
+      ]
+    }
   },
   {
     "id": "b2108-213",
@@ -3245,7 +3689,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/b2108-213-8bf5b330ca78.png",
     "references": [
       {
         "title": "Cosmic Lens All-Sky Survey - I. Source selection and observations",
@@ -3293,8 +3737,8 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
+    "image_credit_zh": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
     "castles_grade": "A",
     "separation_arcsec": 4.57,
     "faintest_image_mag": 20.92,
@@ -3341,7 +3785,40 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=19.28, B=20.76",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/B2108.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/B2108.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "PS1",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "i"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "i"
+      },
+      "credit": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
+      "provenance_file": "assets/img/generated/b2108-213-8bf5b330ca78.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=317.7250833333333&dec=21.516861111111112&red=%2Frings.v3.skycell%2F1838%2F033%2Frings.v3.skycell.1838.033.stk.g.unconv.fits&size=84&format=fits"
+        },
+        {
+          "label": "r · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=317.7250833333333&dec=21.516861111111112&red=%2Frings.v3.skycell%2F1838%2F033%2Frings.v3.skycell.1838.033.stk.r.unconv.fits&size=84&format=fits"
+        },
+        {
+          "label": "i · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=317.7250833333333&dec=21.516861111111112&red=%2Frings.v3.skycell%2F1838%2F033%2Frings.v3.skycell.1838.033.stk.i.unconv.fits&size=84&format=fits"
+        }
+      ]
+    }
   },
   {
     "id": "b2114-022",
@@ -3375,7 +3852,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/b2114-022-80269ae6b464.png",
     "references": [
       {
         "title": "Cosmic Lens All-Sky Survey - I. Source selection and observations",
@@ -3423,11 +3900,44 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "B",
     "separation_arcsec": 1.31,
-    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/B2114.html"
+    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/B2114.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR9",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/b2114-022-80269ae6b464.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=319.21145833333327&dec=2.4296944444444444&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=319.21145833333327&dec=2.4296944444444444&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=319.21145833333327&dec=2.4296944444444444&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "b2319-052",
@@ -3461,7 +3971,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/b2319-052-a7574f7b484f.png",
     "references": [
       {
         "title": "Cosmic Lens All-Sky Survey - I. Source selection and observations",
@@ -3509,11 +4019,32 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 1.36,
-    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/B2319.html"
+    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/B2319.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 4.52,
+      "bands": [
+        "F160W"
+      ],
+      "channels": {
+        "gray": "F160W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/b2319-052-a7574f7b484f.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F160W · Castles/B2319/FIT/NIC2H/q256.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "bri0952-0115",
@@ -3548,7 +4079,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/bri0952-0115-6e5b8ad82dfa.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -3658,8 +4189,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1992Gemin..36....1M/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "A",
     "separation_arcsec": 1.0,
     "faintest_image_mag": 18.27,
@@ -3717,7 +4248,40 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=17.07, B=18.44",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/BRI0952.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/BRI0952.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR10",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/bri0952-0115-6e5b8ad82dfa.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=148.75004166666665&dec=-1.5013888888888889&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=148.75004166666665&dec=-1.5013888888888889&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=148.75004166666665&dec=-1.5013888888888889&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "cfrs03-1077",
@@ -3751,7 +4315,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/cfrs03-1077-5f9a17884c7c.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -3797,11 +4361,44 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/2002ApJ...570...86C/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
+    "image_credit_zh": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
     "castles_grade": "B",
     "separation_arcsec": 2.1,
-    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/CFRS03.html"
+    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/CFRS03.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "PS1",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "i"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "i"
+      },
+      "credit": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
+      "provenance_file": "assets/img/generated/cfrs03-1077-5f9a17884c7c.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=45.62874999999999&dec=0.10058333333333334&red=%2Frings.v3.skycell%2F1333%2F000%2Frings.v3.skycell.1333.000.stk.g.unconv.fits&size=84&format=fits"
+        },
+        {
+          "label": "r · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=45.62874999999999&dec=0.10058333333333334&red=%2Frings.v3.skycell%2F1333%2F000%2Frings.v3.skycell.1333.000.stk.r.unconv.fits&size=84&format=fits"
+        },
+        {
+          "label": "i · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=45.62874999999999&dec=0.10058333333333334&red=%2Frings.v3.skycell%2F1333%2F000%2Frings.v3.skycell.1333.000.stk.i.unconv.fits&size=84&format=fits"
+        }
+      ]
+    }
   },
   {
     "id": "cy2201-3201",
@@ -3835,7 +4432,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/cy2201-3201-d9687ddc69b1.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -3865,11 +4462,32 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "Digitized Sky Survey (DSS2 blue), STScI and the photographic sky survey teams.",
+    "image_credit_zh": "Digitized Sky Survey (DSS2 blue), STScI and the photographic sky survey teams.",
     "castles_grade": "A",
     "separation_arcsec": 0.83,
-    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/CY2201.html"
+    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/CY2201.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "context_field",
+      "source": "DSS2",
+      "fov_arcsec": 17,
+      "bands": [
+        "DSS2-blue"
+      ],
+      "channels": {
+        "gray": "DSS2-blue"
+      },
+      "credit": "Digitized Sky Survey (DSS2 blue), STScI and the photographic sky survey teams.",
+      "provenance_file": "assets/img/generated/cy2201-3201-d9687ddc69b1.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "DSS2-blue · DSS2 online FITS cutout",
+          "url": "https://archive.stsci.edu/cgi-bin/dss_search?v=poss2ukstu_blue&r=330.3866666666666&d=-32.028888888888886&e=J2000&h=0.6&w=0.6&f=fits&c=none"
+        }
+      ]
+    }
   },
   {
     "id": "des-j0408-5354",
@@ -4023,7 +4641,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/fbq0951-2635-e99dee1b7d77.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -4144,8 +4762,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1998AJ....115.1371S/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "A",
     "separation_arcsec": 1.11,
     "faintest_image_mag": 16.39,
@@ -4191,7 +4809,40 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=15.62, B=16.99",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/FBQ0951.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/FBQ0951.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR10",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/fbq0951-2635-e99dee1b7d77.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=147.84404166666667&dec=26.587249999999997&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=147.84404166666667&dec=26.587249999999997&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=147.84404166666667&dec=26.587249999999997&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "fbq1633-3134",
@@ -4226,7 +4877,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/fbq1633-3134-10aa25a9ef26.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -4312,8 +4963,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1998Ap&SS.263...51M/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "B",
     "separation_arcsec": 0.75,
     "faintest_image_mag": 16.59,
@@ -4359,7 +5010,40 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=15.78, B=17.23",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/FBQ1633.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/FBQ1633.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR10",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/fbq1633-3134-10aa25a9ef26.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=248.45412499999998&dec=31.569972222222223&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=248.45412499999998&dec=31.569972222222223&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=248.45412499999998&dec=31.569972222222223&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "fsc10214-4724",
@@ -4393,7 +5077,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/fsc10214-4724-733bd480d042.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -4588,11 +5272,32 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1994MNRAS.266L..41L/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 1.59,
-    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/FSC10214.html"
+    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/FSC10214.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 3.14,
+      "bands": [
+        "F814W"
+      ],
+      "channels": {
+        "gray": "F814W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/fsc10214-4724-733bd480d042.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F814W · Castles/FSC10214/FIT/WFPC2I/q128.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "gral-j0248-1913",
@@ -4709,7 +5414,7 @@ window.LENS_SYSTEMS = [
       "四重像",
       "GraL"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/graL-j0607-2152-0c9dcb3589a9.png",
     "references": [
       {
         "title": "Gaia GraL: Gaia DR2 Gravitational Lens Systems. VI. Spectroscopic Confirmation and Modeling of Quadruply-Imaged Lensed Quasars",
@@ -4721,13 +5426,46 @@ window.LENS_SYSTEMS = [
         "url": "https://arxiv.org/abs/2012.10051"
       }
     ],
-    "image_credit": "Thumbnail placeholder; replace with the server-generated raw_lens_panels_wcs panel when available.",
-    "image_credit_zh": "当前为占位缩略图；拿到服务器 raw_lens_panels_wcs 面板后可直接替换。",
+    "image_credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "separation_arcsec": 1.7,
     "faintest_image_mag": 20.9,
     "faintest_image_mag_band": "Gaia G",
     "faintest_image_mag_source": "Gaia GraL VI catalogue component photometry",
-    "separation_source": "Gaia GraL VI Table 1 lists a 1.7 arcsec maximum separation."
+    "separation_source": "Gaia GraL VI Table 1 lists a 1.7 arcsec maximum separation.",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR10",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/graL-j0607-2152-0c9dcb3589a9.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=91.79499999999999&dec=-21.87138888888889&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=91.79499999999999&dec=-21.87138888888889&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=91.79499999999999&dec=-21.87138888888889&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "graL-j0818-2613",
@@ -4917,7 +5655,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/h1413p117-1214ee25ca68.png",
     "references": [
       {
         "title": "CASTLES Survey",
@@ -5102,8 +5840,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1993A&A...280..435H/abstract"
       }
     ],
-    "image_credit": "Thumbnail placeholder styled consistently with the catalogue; scientific values are from the linked references.",
-    "image_credit_zh": "缩略图为保持目录风格的一致性占位图；科学数据来自链接文献。",
+    "image_credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "A",
     "separation_arcsec": 1.35,
     "faintest_image_mag": 16.44,
@@ -5186,7 +5924,40 @@ window.LENS_SYSTEMS = [
     ],
     "image_magnitudes_summary": "F160W: A=15.83, B=15.92, C=16.18, D=16.43",
     "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/H1413.html",
-    "catalogue_duplicate_of": "h1413-117"
+    "catalogue_duplicate_of": "h1413-117",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR10",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/h1413p117-1214ee25ca68.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=213.9433333333333&dec=11.494833333333332&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=213.9433333333333&dec=11.494833333333332&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=213.9433333333333&dec=11.494833333333332&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "h1413-117",
@@ -5218,7 +5989,7 @@ window.LENS_SYSTEMS = [
       "四重像",
       "classic"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/h1413-117-c8b86a459d6c.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -5407,8 +6178,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1993A&A...280..435H/abstract"
       }
     ],
-    "image_credit": "Thumbnail placeholder; replace with the server-generated raw_lens_panels_wcs panel when available.",
-    "image_credit_zh": "当前为占位缩略图；拿到服务器 raw_lens_panels_wcs 面板后可直接替换。",
+    "image_credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "separation_arcsec": 1.35,
     "faintest_image_mag": 16.44,
     "faintest_image_mag_band": "mag",
@@ -5490,7 +6261,40 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=15.83, B=15.92, C=16.18, D=16.43",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/H1413.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/H1413.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR10",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/h1413-117-c8b86a459d6c.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=213.94249999999997&dec=11.495555555555555&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=213.94249999999997&dec=11.495555555555555&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=213.94249999999997&dec=11.495555555555555&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "hdfs2232509-603243",
@@ -5524,7 +6328,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/hdfs2232509-603243-60379dcb7e87.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -5554,11 +6358,44 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "C",
     "separation_arcsec": 0.9,
-    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/HDFS2232509.html"
+    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/HDFS2232509.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR10",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/hdfs2232509-603243-60379dcb7e87.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=338.21208333333334&dec=-60.54527777777778&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=338.21208333333334&dec=-60.54527777777778&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=338.21208333333334&dec=-60.54527777777778&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "he0435-1223",
@@ -5780,7 +6617,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/he0047-1756-a3e8134d7e0c.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -5810,8 +6647,8 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 1.44,
     "faintest_image_mag": 16.53,
@@ -5857,7 +6694,28 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=15.33, B=16.83",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/HE0047.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/HE0047.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 4.68,
+      "bands": [
+        "F160W"
+      ],
+      "channels": {
+        "gray": "F160W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/he0047-1756-a3e8134d7e0c.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F160W · Castles/HE0047/FIT/NIC2H/q256.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "he0230-2130",
@@ -5892,7 +6750,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/he0230-2130-7a1a5696aa67.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -5939,8 +6797,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1999A&A...348L..41W/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "A",
     "separation_arcsec": 2.05,
     "faintest_image_mag": 18.0,
@@ -5998,7 +6856,40 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F814W: A=19.02, B=19.22, C=19.59, D=21.21",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/HE0230.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/HE0230.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR10",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/he0230-2130-7a1a5696aa67.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=38.137916666666655&dec=-21.290555555555557&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=38.137916666666655&dec=-21.290555555555557&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=38.137916666666655&dec=-21.290555555555557&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "he0512-3329",
@@ -6033,7 +6924,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/he0512-3329-be52583ab03d.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -6063,8 +6954,8 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "ESA/Euclid/Euclid Consortium/NASA; DR1-Foundation via NASA/IPAC IRSA.",
+    "image_credit_zh": "ESA/Euclid/Euclid Consortium/NASA; DR1-Foundation via NASA/IPAC IRSA.",
     "castles_grade": "A",
     "separation_arcsec": 0.65,
     "faintest_image_mag": 16.27,
@@ -6110,7 +7001,40 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=15.81, B=16.38",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/HE0512.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/HE0512.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "lens",
+      "source": "Euclid DR1-Foundation",
+      "fov_arcsec": 6,
+      "bands": [
+        "VIS",
+        "NIR-J",
+        "NIR-H"
+      ],
+      "channels": {
+        "B": "VIS",
+        "G": "NIR-J",
+        "R": "NIR-H"
+      },
+      "credit": "ESA/Euclid/Euclid Consortium/NASA; DR1-Foundation via NASA/IPAC IRSA.",
+      "provenance_file": "assets/img/generated/he0512-3329-be52583ab03d.json",
+      "epoch_source": "Euclid DR1-Foundation MER mosaics; VIS and NISP angular resolutions differ. Display stretch only.",
+      "products": [
+        {
+          "label": "VIS · EUC_MER_BGSUB-MOSAIC-VIS_TILE102037397-104E46_20250726T143613.093278Z_00.00.fits",
+          "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/MER/102037397/VIS/EUC_MER_BGSUB-MOSAIC-VIS_TILE102037397-104E46_20250726T143613.093278Z_00.00.fits"
+        },
+        {
+          "label": "NIR-J · EUC_MER_BGSUB-MOSAIC-NIR-J_TILE102037397-3F6F94_20250726T022300.883544Z_00.00.fits",
+          "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/MER/102037397/NISP/EUC_MER_BGSUB-MOSAIC-NIR-J_TILE102037397-3F6F94_20250726T022300.883544Z_00.00.fits"
+        },
+        {
+          "label": "NIR-H · EUC_MER_BGSUB-MOSAIC-NIR-H_TILE102037397-657932_20250726T022351.697026Z_00.00.fits",
+          "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/MER/102037397/NISP/EUC_MER_BGSUB-MOSAIC-NIR-H_TILE102037397-657932_20250726T022351.697026Z_00.00.fits"
+        }
+      ]
+    }
   },
   {
     "id": "he1104-1805",
@@ -6145,7 +7069,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/he1104-1805-931e54280e41.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -6338,8 +7262,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1995A&AS..113..199S/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
+    "image_credit_zh": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
     "castles_grade": "A",
     "separation_arcsec": 3.19,
     "faintest_image_mag": 16.17,
@@ -6385,7 +7309,40 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=15.91, B=17.35",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/HE1104.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/HE1104.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "PS1",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "i"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "i"
+      },
+      "credit": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
+      "provenance_file": "assets/img/generated/he1104-1805-931e54280e41.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=166.63937499999997&dec=-18.356722222222224&red=%2Frings.v3.skycell%2F0920%2F046%2Frings.v3.skycell.0920.046.stk.g.unconv.fits&size=84&format=fits"
+        },
+        {
+          "label": "r · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=166.63937499999997&dec=-18.356722222222224&red=%2Frings.v3.skycell%2F0920%2F046%2Frings.v3.skycell.0920.046.stk.r.unconv.fits&size=84&format=fits"
+        },
+        {
+          "label": "i · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=166.63937499999997&dec=-18.356722222222224&red=%2Frings.v3.skycell%2F0920%2F046%2Frings.v3.skycell.0920.046.stk.i.unconv.fits&size=84&format=fits"
+        }
+      ]
+    }
   },
   {
     "id": "he2149-2745",
@@ -6420,7 +7377,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/he2149-2745-eebdc685972e.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -6466,8 +7423,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1996A&A...315L.405W/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
+    "image_credit_zh": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
     "castles_grade": "A",
     "separation_arcsec": 1.7,
     "faintest_image_mag": 16.29,
@@ -6513,7 +7470,40 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=15.67, B=17.23",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/HE2149.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/HE2149.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "PS1",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "i"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "i"
+      },
+      "credit": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
+      "provenance_file": "assets/img/generated/he2149-2745-eebdc685972e.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=328.031&dec=-27.53061111111111&red=%2Frings.v3.skycell%2F0789%2F017%2Frings.v3.skycell.0789.017.stk.g.unconv.fits&size=84&format=fits"
+        },
+        {
+          "label": "r · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=328.031&dec=-27.53061111111111&red=%2Frings.v3.skycell%2F0789%2F017%2Frings.v3.skycell.0789.017.stk.r.unconv.fits&size=84&format=fits"
+        },
+        {
+          "label": "i · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=328.031&dec=-27.53061111111111&red=%2Frings.v3.skycell%2F0789%2F017%2Frings.v3.skycell.0789.017.stk.i.unconv.fits&size=84&format=fits"
+        }
+      ]
+    }
   },
   {
     "id": "hs0810-2554",
@@ -6548,7 +7538,7 @@ window.LENS_SYSTEMS = [
       "类星体",
       "四重像"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/hs0810-2554-aa5510c862ec.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -6578,8 +7568,8 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Thumbnail placeholder; replace with the server-generated raw_lens_panels_wcs panel when available.",
-    "image_credit_zh": "当前为占位缩略图；拿到服务器 raw_lens_panels_wcs 面板后可直接替换。",
+    "image_credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "A",
     "separation_arcsec": 0.96,
     "faintest_image_mag": 15.03,
@@ -6661,7 +7651,40 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=14.2, B=14.81, C=15.64, D=16.96",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/HS0810.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/HS0810.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR10",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/hs0810-2554-aa5510c862ec.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=123.15416666666665&dec=25.755&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=123.15416666666665&dec=25.755&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=123.15416666666665&dec=25.755&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "hs0818-1227",
@@ -6696,7 +7719,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/hs0818-1227-9523e84475bc.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -6726,8 +7749,8 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "A",
     "separation_arcsec": 2.83,
     "faintest_image_mag": 18.54,
@@ -6774,7 +7797,40 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=16.99, B=19.16",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/HS0818.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/HS0818.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR10",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/hs0818-1227-9523e84475bc.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=125.41291666666666&dec=12.29138888888889&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=125.41291666666666&dec=12.29138888888889&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=125.41291666666666&dec=12.29138888888889&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "hst01247-0352",
@@ -6809,7 +7865,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/hst01247-0352-a91a8a877ab1.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -6855,8 +7911,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1999AJ....117.2010R/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "C",
     "separation_arcsec": 2.2,
     "faintest_image_mag": 24.13,
@@ -6902,7 +7958,40 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=23.45, B=24.29",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/HST01247.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/HST01247.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR10",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/hst01247-0352-a91a8a877ab1.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=21.184999999999995&dec=3.8666666666666667&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=21.184999999999995&dec=3.8666666666666667&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=21.184999999999995&dec=3.8666666666666667&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "hst01248-0351",
@@ -6936,7 +8025,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/hst01248-0351-72028be63700.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -6974,11 +8063,44 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1999AJ....117.2010R/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "C",
     "separation_arcsec": 0.74,
-    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/HST01248.html"
+    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/HST01248.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR10",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/hst01248-0351-72028be63700.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=21.189999999999994&dec=3.8516666666666666&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=21.189999999999994&dec=3.8516666666666666&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=21.189999999999994&dec=3.8516666666666666&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "hst12368-6212",
@@ -7012,7 +8134,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/hst12368-6212-6ce689e64251.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -7042,11 +8164,44 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
+    "image_credit_zh": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
     "castles_grade": "C",
     "separation_arcsec": 1.17,
-    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/HST12368.html"
+    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/HST12368.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "PS1",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "i"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "i"
+      },
+      "credit": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
+      "provenance_file": "assets/img/generated/hst12368-6212-6ce689e64251.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=189.20416666666662&dec=62.20611111111111&red=%2Frings.v3.skycell%2F2478%2F058%2Frings.v3.skycell.2478.058.stk.g.unconv.fits&size=84&format=fits"
+        },
+        {
+          "label": "r · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=189.20416666666662&dec=62.20611111111111&red=%2Frings.v3.skycell%2F2478%2F058%2Frings.v3.skycell.2478.058.stk.r.unconv.fits&size=84&format=fits"
+        },
+        {
+          "label": "i · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=189.20416666666662&dec=62.20611111111111&red=%2Frings.v3.skycell%2F2478%2F058%2Frings.v3.skycell.2478.058.stk.i.unconv.fits&size=84&format=fits"
+        }
+      ]
+    }
   },
   {
     "id": "hst12531-2914",
@@ -7081,7 +8236,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/hst12531-2914-68f593cbcc39.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -7128,8 +8283,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1995ApJ...453L...5R/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 1.23,
     "faintest_image_mag": 24.7,
@@ -7187,7 +8342,28 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F814W: A=26.49, B=26.23, C=26.04, D=26.13",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/HST12531.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/HST12531.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 4.26,
+      "bands": [
+        "F606W"
+      ],
+      "channels": {
+        "gray": "F606W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/hst12531-2914-68f593cbcc39.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F606W · Castles/HST12531/FIT/WFPC2V/q128.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "hst14113-5211",
@@ -7222,7 +8398,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/hst14113-5211-ca3c5d362e48.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -7270,8 +8446,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1998ApJ...503L.127F/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 1.8,
     "faintest_image_mag": 24.14,
@@ -7353,7 +8529,28 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F814W: A=25.59, B=26.19, C=25.37, D=25.6",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/HST14113.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/HST14113.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 3.44,
+      "bands": [
+        "F702W"
+      ],
+      "channels": {
+        "gray": "F702W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/hst14113-5211-ca3c5d362e48.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F702W · Castles/HST14113/FIT/WFPC2R/q64.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "hst14164-5215",
@@ -7388,7 +8585,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/hst14164-5215-4616d55b4cf6.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -7418,8 +8615,8 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "ESA/Euclid/Euclid Consortium/NASA; DR1-Foundation via NASA/IPAC IRSA.",
+    "image_credit_zh": "ESA/Euclid/Euclid Consortium/NASA; DR1-Foundation via NASA/IPAC IRSA.",
     "castles_grade": "C",
     "separation_arcsec": 2.24,
     "faintest_image_mag": 22.75,
@@ -7465,7 +8662,40 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=22.02, B=22.93",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/HST14164.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/HST14164.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "lens",
+      "source": "Euclid DR1-Foundation",
+      "fov_arcsec": 7.48,
+      "bands": [
+        "VIS",
+        "NIR-J",
+        "NIR-H"
+      ],
+      "channels": {
+        "B": "VIS",
+        "G": "NIR-J",
+        "R": "NIR-H"
+      },
+      "credit": "ESA/Euclid/Euclid Consortium/NASA; DR1-Foundation via NASA/IPAC IRSA.",
+      "provenance_file": "assets/img/generated/hst14164-5215-4616d55b4cf6.json",
+      "epoch_source": "Euclid DR1-Foundation MER mosaics; VIS and NISP angular resolutions differ. Display stretch only.",
+      "products": [
+        {
+          "label": "VIS · EUC_MER_BGSUB-MOSAIC-VIS_TILE101793110-F69AD9_20250501T054127.191176Z_00.00.fits",
+          "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/MER/101793110/VIS/EUC_MER_BGSUB-MOSAIC-VIS_TILE101793110-F69AD9_20250501T054127.191176Z_00.00.fits"
+        },
+        {
+          "label": "NIR-J · EUC_MER_BGSUB-MOSAIC-NIR-J_TILE101793110-A5BFC2_20250430T221743.697330Z_00.00.fits",
+          "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/MER/101793110/NISP/EUC_MER_BGSUB-MOSAIC-NIR-J_TILE101793110-A5BFC2_20250430T221743.697330Z_00.00.fits"
+        },
+        {
+          "label": "NIR-H · EUC_MER_BGSUB-MOSAIC-NIR-H_TILE101793110-F86436_20250430T215721.719682Z_00.00.fits",
+          "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/MER/101793110/NISP/EUC_MER_BGSUB-MOSAIC-NIR-H_TILE101793110-F86436_20250430T215721.719682Z_00.00.fits"
+        }
+      ]
+    }
   },
   {
     "id": "hst14176-5226",
@@ -7500,7 +8730,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/hst14176-5226-c2cc014f417a.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -7555,8 +8785,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1995ApJ...453L...5R/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "ESA/Euclid/Euclid Consortium/NASA; DR1-Foundation via NASA/IPAC IRSA.",
+    "image_credit_zh": "ESA/Euclid/Euclid Consortium/NASA; DR1-Foundation via NASA/IPAC IRSA.",
     "castles_grade": "A",
     "separation_arcsec": 2.83,
     "faintest_image_mag": 23.41,
@@ -7614,7 +8844,40 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F814W: A=24.85, B=25.08, C=24.62, D=25.23",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/HST14176.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/HST14176.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "lens",
+      "source": "Euclid DR1-Foundation",
+      "fov_arcsec": 8.66,
+      "bands": [
+        "VIS",
+        "NIR-J",
+        "NIR-H"
+      ],
+      "channels": {
+        "B": "VIS",
+        "G": "NIR-J",
+        "R": "NIR-H"
+      },
+      "credit": "ESA/Euclid/Euclid Consortium/NASA; DR1-Foundation via NASA/IPAC IRSA.",
+      "provenance_file": "assets/img/generated/hst14176-5226-c2cc014f417a.json",
+      "epoch_source": "Euclid DR1-Foundation MER mosaics; VIS and NISP angular resolutions differ. Display stretch only.",
+      "products": [
+        {
+          "label": "VIS · EUC_MER_BGSUB-MOSAIC-VIS_TILE101793995-F1738_20250501T081724.312735Z_00.00.fits",
+          "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/MER/101793995/VIS/EUC_MER_BGSUB-MOSAIC-VIS_TILE101793995-F1738_20250501T081724.312735Z_00.00.fits"
+        },
+        {
+          "label": "NIR-J · EUC_MER_BGSUB-MOSAIC-NIR-J_TILE101793995-9F3F16_20250430T225113.988564Z_00.00.fits",
+          "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/MER/101793995/NISP/EUC_MER_BGSUB-MOSAIC-NIR-J_TILE101793995-9F3F16_20250430T225113.988564Z_00.00.fits"
+        },
+        {
+          "label": "NIR-H · EUC_MER_BGSUB-MOSAIC-NIR-H_TILE101793995-4E851F_20250430T233346.100542Z_00.00.fits",
+          "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/MER/101793995/NISP/EUC_MER_BGSUB-MOSAIC-NIR-H_TILE101793995-4E851F_20250430T233346.100542Z_00.00.fits"
+        }
+      ]
+    }
   },
   {
     "id": "hst15433-5352",
@@ -7648,7 +8911,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/hst15433-5352-44c97eaddc65.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -7678,11 +8941,44 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "A",
     "separation_arcsec": 1.18,
-    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/HST15433.html"
+    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/HST15433.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR9",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/hst15433-5352-44c97eaddc65.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=235.8370833333333&dec=53.864444444444445&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=235.8370833333333&dec=53.864444444444445&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=235.8370833333333&dec=53.864444444444445&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "hst16302-8230",
@@ -7716,7 +9012,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/hst16302-8230-3a361f295329.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -7746,11 +9042,44 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
+    "image_credit_zh": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
     "castles_grade": "C",
     "separation_arcsec": 1.47,
-    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/HST16302.html"
+    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/HST16302.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "PS1",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "i"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "i"
+      },
+      "credit": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
+      "provenance_file": "assets/img/generated/hst16302-8230-3a361f295329.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=247.55375&dec=82.49972222222222&red=%2Frings.v3.skycell%2F2629%2F062%2Frings.v3.skycell.2629.062.stk.g.unconv.fits&size=84&format=fits"
+        },
+        {
+          "label": "r · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=247.55375&dec=82.49972222222222&red=%2Frings.v3.skycell%2F2629%2F062%2Frings.v3.skycell.2629.062.stk.r.unconv.fits&size=84&format=fits"
+        },
+        {
+          "label": "i · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=247.55375&dec=82.49972222222222&red=%2Frings.v3.skycell%2F2629%2F062%2Frings.v3.skycell.2629.062.stk.i.unconv.fits&size=84&format=fits"
+        }
+      ]
+    }
   },
   {
     "id": "hst16309-8230",
@@ -7784,7 +9113,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/hst16309-8230-c5e1379c8ff4.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -7814,11 +9143,44 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
+    "image_credit_zh": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
     "castles_grade": "C",
     "separation_arcsec": 0.76,
-    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/HST16309.html"
+    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/HST16309.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "PS1",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "i"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "i"
+      },
+      "credit": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
+      "provenance_file": "assets/img/generated/hst16309-8230-c5e1379c8ff4.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=247.7195833333333&dec=82.50333333333333&red=%2Frings.v3.skycell%2F2629%2F062%2Frings.v3.skycell.2629.062.stk.g.unconv.fits&size=84&format=fits"
+        },
+        {
+          "label": "r · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=247.7195833333333&dec=82.50333333333333&red=%2Frings.v3.skycell%2F2629%2F062%2Frings.v3.skycell.2629.062.stk.r.unconv.fits&size=84&format=fits"
+        },
+        {
+          "label": "i · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=247.7195833333333&dec=82.50333333333333&red=%2Frings.v3.skycell%2F2629%2F062%2Frings.v3.skycell.2629.062.stk.i.unconv.fits&size=84&format=fits"
+        }
+      ]
+    }
   },
   {
     "id": "hst18078-4600",
@@ -7852,7 +9214,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/hst18078-4600-c6a4e223d469.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -7882,11 +9244,44 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "C",
     "separation_arcsec": 0.91,
-    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/HST18078.html"
+    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/HST18078.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR9",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/hst18078-4600-c6a4e223d469.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=271.9445833333333&dec=45.99888888888889&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=271.9445833333333&dec=45.99888888888889&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=271.9445833333333&dec=45.99888888888889&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "j0332-2756",
@@ -7921,7 +9316,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/j0332-2756-09685f24d1b4.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -7951,14 +9346,47 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "ESA/Euclid/Euclid Consortium/NASA; DR1-Foundation via NASA/IPAC IRSA.",
+    "image_credit_zh": "ESA/Euclid/Euclid Consortium/NASA; DR1-Foundation via NASA/IPAC IRSA.",
     "castles_grade": "A",
     "separation_arcsec": 3.64,
     "faintest_image_mag": -1.95,
     "faintest_image_mag_band": "V",
     "faintest_image_mag_source": "CASTLES summary m_s screening magnitude",
-    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/J0332.html"
+    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/J0332.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "lens",
+      "source": "Euclid DR1-Foundation",
+      "fov_arcsec": 10.280000000000001,
+      "bands": [
+        "VIS",
+        "NIR-J",
+        "NIR-H"
+      ],
+      "channels": {
+        "B": "VIS",
+        "G": "NIR-J",
+        "R": "NIR-H"
+      },
+      "credit": "ESA/Euclid/Euclid Consortium/NASA; DR1-Foundation via NASA/IPAC IRSA.",
+      "provenance_file": "assets/img/generated/j0332-2756-09685f24d1b4.json",
+      "epoch_source": "Euclid DR1-Foundation MER mosaics; VIS and NISP angular resolutions differ. Display stretch only.",
+      "products": [
+        {
+          "label": "VIS · EUC_MER_BGSUB-MOSAIC-VIS_TILE101375806-EB03A2_20250801T112758.518482Z_00.00.fits",
+          "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/MER/101375806/VIS/EUC_MER_BGSUB-MOSAIC-VIS_TILE101375806-EB03A2_20250801T112758.518482Z_00.00.fits"
+        },
+        {
+          "label": "NIR-J · EUC_MER_BGSUB-MOSAIC-NIR-J_TILE101375806-2E0E61_20250801T105423.542532Z_00.00.fits",
+          "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/MER/101375806/NISP/EUC_MER_BGSUB-MOSAIC-NIR-J_TILE101375806-2E0E61_20250801T105423.542532Z_00.00.fits"
+        },
+        {
+          "label": "NIR-H · EUC_MER_BGSUB-MOSAIC-NIR-H_TILE101375806-11AE48_20250801T105510.106522Z_00.00.fits",
+          "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/MER/101375806/NISP/EUC_MER_BGSUB-MOSAIC-NIR-H_TILE101375806-11AE48_20250801T105510.106522Z_00.00.fits"
+        }
+      ]
+    }
   },
   {
     "id": "j1004-1229",
@@ -7993,7 +9421,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/j1004-1229-e262d4cd1412.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -8023,8 +9451,8 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 1.54,
     "faintest_image_mag": 19.65,
@@ -8070,7 +9498,28 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=15.88, B=18.28",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/J1004.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/J1004.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 4.88,
+      "bands": [
+        "F160W"
+      ],
+      "channels": {
+        "gray": "F160W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/j1004-1229-e262d4cd1412.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F160W · Castles/J1004/FIT/NIC2H/q256.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "lbqs1009-0252",
@@ -8105,7 +9554,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/lbqs1009-0252-7e7a720c8e63.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -8143,8 +9592,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1994AJ....108.1534H/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "A",
     "separation_arcsec": 1.54,
     "faintest_image_mag": 17.8,
@@ -8190,7 +9639,40 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=16.63, B=18.2",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/Q1009.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/Q1009.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR10",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/lbqs1009-0252-7e7a720c8e63.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=153.0654583333333&dec=-3.1172222222222223&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=153.0654583333333&dec=-3.1172222222222223&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=153.0654583333333&dec=-3.1172222222222223&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "lbqs1333-0113",
@@ -8225,7 +9707,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/lbqs1333-0113-cd8c03c37766.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -8255,8 +9737,8 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 1.63,
     "faintest_image_mag": 17.26,
@@ -8278,7 +9760,28 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=16.18, B=17.49",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/LBQS1333.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/LBQS1333.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 5.06,
+      "bands": [
+        "F160W"
+      ],
+      "channels": {
+        "gray": "F160W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/lbqs1333-0113-cd8c03c37766.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F160W · Castles/LBQS1333/FIT/NIC2H/q256.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "mg0414-0534",
@@ -8317,7 +9820,7 @@ window.LENS_SYSTEMS = [
       "radio",
       "classic"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/mg0414-0534-59199a7175fc.png",
     "references": [
       {
         "title": "Cosmic Lens All-Sky Survey - I. Source selection and observations",
@@ -8502,8 +10005,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1992AJ....104..968H/abstract"
       }
     ],
-    "image_credit": "Thumbnail placeholder; replace with the server-generated raw_lens_panels_wcs panel when available.",
-    "image_credit_zh": "当前为占位缩略图；拿到服务器 raw_lens_panels_wcs 面板后可直接替换。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 2.4,
     "faintest_image_mag": 19.62,
@@ -8660,7 +10163,28 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A1=15.54, A2=15.87, B=16.56, C=17.41",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/MG0414.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/MG0414.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 6.6,
+      "bands": [
+        "F160W"
+      ],
+      "channels": {
+        "gray": "F160W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/mg0414-0534-59199a7175fc.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F160W · Castles/MG0414/FIT/NIC2H/q256.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "mg0751-2716",
@@ -8694,7 +10218,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/mg0751-2716-c69aaa93d265.png",
     "references": [
       {
         "title": "Cosmic Lens All-Sky Survey - I. Source selection and observations",
@@ -8766,11 +10290,44 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1993AAS...183.3307L/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "A",
     "separation_arcsec": 0.7,
-    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/MG0751.html"
+    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/MG0751.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR10",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/mg0751-2716-c69aaa93d265.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=117.92275&dec=27.275375&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=117.92275&dec=27.275375&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=117.92275&dec=27.275375&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "mg1131-0456",
@@ -8804,7 +10361,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/mg1131-0456-69434716ac19.png",
     "references": [
       {
         "title": "Cosmic Lens All-Sky Survey - I. Source selection and observations",
@@ -8940,11 +10497,32 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1988Natur.333..537H/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 2.1,
-    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/MG1131.html"
+    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/MG1131.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 6.0,
+      "bands": [
+        "F160W"
+      ],
+      "channels": {
+        "gray": "F160W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/mg1131-0456-69434716ac19.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F160W · Castles/MG1131/FIT/NIC2H/q256.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "mg1549-3047",
@@ -8979,7 +10557,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/mg1549-3047-61d528f03d6f.png",
     "references": [
       {
         "title": "Cosmic Lens All-Sky Survey - I. Source selection and observations",
@@ -9043,8 +10621,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1993AJ....105..847L/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 1.7,
     "faintest_image_mag": 20.52,
@@ -9061,7 +10639,28 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=20.52",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/MG1549.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/MG1549.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 5.2,
+      "bands": [
+        "F160W"
+      ],
+      "channels": {
+        "gray": "F160W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/mg1549-3047-61d528f03d6f.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F160W · Castles/MG1549/FIT/NIC2H/q512.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "mg1654-1346",
@@ -9096,7 +10695,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/mg1654-1346-b870cd2b509e.png",
     "references": [
       {
         "title": "Cosmic Lens All-Sky Survey - I. Source selection and observations",
@@ -9168,8 +10767,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1989AJ.....97.1283L/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "A",
     "separation_arcsec": 2.1,
     "faintest_image_mag": 20.18,
@@ -9204,7 +10803,40 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=19.12",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/MG1654.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/MG1654.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR10",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/mg1654-1346-b870cd2b509e.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=253.67429166666662&dec=13.772777777777778&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=253.67429166666662&dec=13.772777777777778&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=253.67429166666662&dec=13.772777777777778&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "mg2016-112",
@@ -9239,7 +10871,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/mg2016-112-74de55933059.png",
     "references": [
       {
         "title": "Cosmic Lens All-Sky Survey - I. Source selection and observations",
@@ -9408,8 +11040,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1984ApJ...283..512N/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 3.52,
     "faintest_image_mag": 21.51,
@@ -9473,7 +11105,28 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=20.48, B=20.5, C=20.21",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/MG2016.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/MG2016.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 8.84,
+      "bands": [
+        "F160W"
+      ],
+      "channels": {
+        "gray": "F160W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/mg2016-112-74de55933059.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F160W · Castles/MG2016/FIT/NIC2H/q512.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "pg1115-080",
@@ -9832,7 +11485,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/pks1830-211-8f18354f8836.png",
     "references": [
       {
         "title": "Cosmic Lens All-Sky Survey - I. Source selection and observations",
@@ -10040,8 +11693,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1992MNRAS.257..240D/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 0.99,
     "faintest_image_mag": 22.27,
@@ -10087,7 +11740,28 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=16.94, B=22.43",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/PKS1830.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/PKS1830.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 3.25,
+      "bands": [
+        "F814W"
+      ],
+      "channels": {
+        "gray": "F814W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/pks1830-211-8f18354f8836.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F814W · Castles/PKS1830/FIT/WFPC2I1/q128.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "pmnj0134-0931",
@@ -10122,7 +11796,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/pmnj0134-0931-f96845276460.png",
     "references": [
       {
         "title": "Cosmic Lens All-Sky Survey - I. Source selection and observations",
@@ -10170,8 +11844,8 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "A",
     "separation_arcsec": 0.73,
     "faintest_image_mag": 18.96,
@@ -10241,7 +11915,40 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=15.25, B=16.56, C=17.26, D=19.34",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/PMN0134.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/PMN0134.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR9",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/pmnj0134-0931-f96845276460.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=23.648625&dec=-9.517472222222223&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=23.648625&dec=-9.517472222222223&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=23.648625&dec=-9.517472222222223&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "pmnj1632-0033",
@@ -10276,7 +11983,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/pmnj1632-0033-e8ced663d00c.png",
     "references": [
       {
         "title": "Cosmic Lens All-Sky Survey - I. Source selection and observations",
@@ -10324,8 +12031,8 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "B",
     "separation_arcsec": 1.47,
     "faintest_image_mag": 20.68,
@@ -10371,7 +12078,28 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=18.93, B=20.94",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/PMN1632.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/PMN1632.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 2.97,
+      "bands": [
+        "F160W"
+      ],
+      "channels": {
+        "gray": "F160W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/pmnj1632-0033-e8ced663d00c.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F160W · Castles/PMN1632/FIT/NIC2H/q256.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "pmnj1838-3427",
@@ -10406,7 +12134,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/pmnj1838-3427-14e8c6e0195d.png",
     "references": [
       {
         "title": "Cosmic Lens All-Sky Survey - I. Source selection and observations",
@@ -10454,8 +12182,8 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 0.99,
     "faintest_image_mag": 19.1,
@@ -10501,7 +12229,28 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=17.35, B=20.98",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/PMN1838.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/PMN1838.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 4,
+      "bands": [
+        "F160W"
+      ],
+      "channels": {
+        "gray": "F160W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/pmnj1838-3427-14e8c6e0195d.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F160W · Castles/PMN1838/FIT/NIC2H/q256.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "pmnj2004-1349",
@@ -10536,7 +12285,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/pmnj2004-1349-cf192b435224.png",
     "references": [
       {
         "title": "Cosmic Lens All-Sky Survey - I. Source selection and observations",
@@ -10584,8 +12333,8 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 1.18,
     "faintest_image_mag": 21.93,
@@ -10631,7 +12380,28 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=19.33, B=19.98",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/PMN2004.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/PMN2004.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 4.16,
+      "bands": [
+        "F160W"
+      ],
+      "channels": {
+        "gray": "F160W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/pmnj2004-1349-cf192b435224.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F160W · Castles/PMN2004/FIT/NIC2H/q256.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "ps-j0147-4630",
@@ -10773,7 +12543,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/pss2322-1944-b97759bbb4e4.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -10803,8 +12573,8 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "B",
     "separation_arcsec": 1.49,
     "faintest_image_mag": 17.92,
@@ -10850,7 +12620,28 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=17.1, B=18.92",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/PSS2322.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/PSS2322.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 4.78,
+      "bands": [
+        "F555W"
+      ],
+      "channels": {
+        "gray": "F555W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/pss2322-1944-b97759bbb4e4.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F555W · Castles/PSS2322/FIT/AWFCV/q128.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "q0047-2808",
@@ -10884,7 +12675,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/q0047-2808-44b3231039a9.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -10914,11 +12705,32 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 2.7,
-    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/Q0047.html"
+    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/Q0047.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 7.2,
+      "bands": [
+        "F160W"
+      ],
+      "channels": {
+        "gray": "F160W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/q0047-2808-44b3231039a9.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F160W · Castles/Q0047/FIT/NIC2H/q256.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "q0142-100",
@@ -10953,7 +12765,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/q0142-100-168c3b20320f.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -11058,8 +12870,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1982ApJ...261..412M/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "A",
     "separation_arcsec": 2.24,
     "faintest_image_mag": 16.47,
@@ -11118,7 +12930,40 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=15.28, B=17.57",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/Q0142.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/Q0142.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR10",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/q0142-100-168c3b20320f.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=26.318749999999998&dec=-9.754722222222222&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=26.318749999999998&dec=-9.754722222222222&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=26.318749999999998&dec=-9.754722222222222&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "q0957-561",
@@ -11159,7 +13004,7 @@ window.LENS_SYSTEMS = [
       "星系团环境",
       "classic"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/q0957-561-b57f8155ccde.png",
     "references": [
       {
         "title": "0957+561 A, B: Twin quasistellar objects or gravitational lens?",
@@ -11360,8 +13205,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1999Ap&SS.263...47G/abstract"
       }
     ],
-    "image_credit": "Thumbnail placeholder; replace with the server-generated raw_lens_panels_wcs panel when available.",
-    "image_credit_zh": "当前为占位缩略图；拿到服务器 raw_lens_panels_wcs 面板后可直接替换。",
+    "image_credit": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "A",
     "separation_arcsec": 6.26,
     "faintest_image_mag": 15.99,
@@ -11408,7 +13253,40 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=15.6, B=15.68",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/Q0957.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/Q0957.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR9",
+      "fov_arcsec": 19.772,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/q0957-561-b57f8155ccde.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=150.33666666666667&dec=55.89888888888889&layer=ls-dr9&pixscale=0.262&size=90&bands=grz"
+        },
+        {
+          "label": "r · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=150.33666666666667&dec=55.89888888888889&layer=ls-dr9&pixscale=0.262&size=90&bands=grz"
+        },
+        {
+          "label": "z · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=150.33666666666667&dec=55.89888888888889&layer=ls-dr9&pixscale=0.262&size=90&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "q1017-207",
@@ -11443,7 +13321,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/q1017-207-2b44422b0a5e.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -11489,8 +13367,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1996A&A...305L...9C/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "A",
     "separation_arcsec": 0.85,
     "faintest_image_mag": 16.78,
@@ -11536,7 +13414,40 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=15.66, B=17.81",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/Q1017.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/Q1017.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR10",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/q1017-207-2b44422b0a5e.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=154.35054166666663&dec=-20.783444444444445&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=154.35054166666663&dec=-20.783444444444445&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=154.35054166666663&dec=-20.783444444444445&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "q1208-101",
@@ -11571,7 +13482,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/q1208-101-a0c57c0e211a.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -11682,8 +13593,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1986Natur.322...38H/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "B",
     "separation_arcsec": 0.48,
     "faintest_image_mag": 16.96,
@@ -11729,7 +13640,40 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=15.91, B=17.55",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/Q1208.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/Q1208.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR10",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/q1208-101-a0c57c0e211a.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=182.73816666666664&dec=9.907111111111112&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=182.73816666666664&dec=9.907111111111112&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=182.73816666666664&dec=9.907111111111112&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "q1355-2257",
@@ -11764,7 +13708,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/q1355-2257-444dd88dbc4d.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -11794,8 +13738,8 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 1.23,
     "faintest_image_mag": 16.94,
@@ -11841,7 +13785,28 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=15.91, B=17.38",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/Q1355.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/Q1355.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 4.26,
+      "bands": [
+        "F160W"
+      ],
+      "channels": {
+        "gray": "F160W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/q1355-2257-444dd88dbc4d.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F160W · Castles/Q1355/FIT/NIC2H/q256.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "q2138-431",
@@ -11876,7 +13841,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/q2138-431-085668415f99.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -11914,8 +13879,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1997MNRAS.291..811H/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "A",
     "separation_arcsec": 4.42,
     "faintest_image_mag": 18.02,
@@ -11937,7 +13902,40 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "J: A=18.24, B=19.85",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/Q2138.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/Q2138.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR10",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/q2138-431-085668415f99.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=325.3178333333333&dec=-42.95266666666667&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=325.3178333333333&dec=-42.95266666666667&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=325.3178333333333&dec=-42.95266666666667&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "q2237-030",
@@ -11972,7 +13970,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/q2237-030-06f177ce3ca0.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -12167,8 +14165,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1995PASP..107..469C/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 1.78,
     "faintest_image_mag": 15.16,
@@ -12299,7 +14297,28 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=14.96, B=15.46, C=15.71, D=16",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/Q2237.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/Q2237.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 4.39,
+      "bands": [
+        "F160W"
+      ],
+      "channels": {
+        "gray": "F160W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/q2237-030-06f177ce3ca0.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F160W · Castles/Q2237/FIT/NIC2H/q256.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "qj0158-4325",
@@ -12334,7 +14353,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/qj0158-4325-da6b1f8b8b68.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -12380,8 +14399,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1995RMxAA..31..119M/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "ESA/Euclid/Euclid Consortium/NASA; DR1-Foundation via NASA/IPAC IRSA.",
+    "image_credit_zh": "ESA/Euclid/Euclid Consortium/NASA; DR1-Foundation via NASA/IPAC IRSA.",
     "castles_grade": "A",
     "separation_arcsec": 1.22,
     "faintest_image_mag": 17.39,
@@ -12427,7 +14446,40 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=16.47, B=17.27",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/CTQ414.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/CTQ414.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "lens",
+      "source": "Euclid DR1-Foundation",
+      "fov_arcsec": 6,
+      "bands": [
+        "VIS",
+        "NIR-J",
+        "NIR-H"
+      ],
+      "channels": {
+        "B": "VIS",
+        "G": "NIR-J",
+        "R": "NIR-H"
+      },
+      "credit": "ESA/Euclid/Euclid Consortium/NASA; DR1-Foundation via NASA/IPAC IRSA.",
+      "provenance_file": "assets/img/generated/qj0158-4325-da6b1f8b8b68.json",
+      "epoch_source": "Euclid DR1-Foundation MER mosaics; VIS and NISP angular resolutions differ. Display stretch only.",
+      "products": [
+        {
+          "label": "VIS · EUC_MER_BGSUB-MOSAIC-VIS_TILE102026003-15CD8C_20250814T102846.984700Z_00.00.fits",
+          "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/MER/102026003/VIS/EUC_MER_BGSUB-MOSAIC-VIS_TILE102026003-15CD8C_20250814T102846.984700Z_00.00.fits"
+        },
+        {
+          "label": "NIR-J · EUC_MER_BGSUB-MOSAIC-NIR-J_TILE102026003-B7A982_20250814T093402.698556Z_00.00.fits",
+          "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/MER/102026003/NISP/EUC_MER_BGSUB-MOSAIC-NIR-J_TILE102026003-B7A982_20250814T093402.698556Z_00.00.fits"
+        },
+        {
+          "label": "NIR-H · EUC_MER_BGSUB-MOSAIC-NIR-H_TILE102026003-2F0C78_20250814T093442.445393Z_00.00.fits",
+          "url": "https://nasa-irsa-euclid-dr1.s3.amazonaws.com/dr1/MER/102026003/NISP/EUC_MER_BGSUB-MOSAIC-NIR-H_TILE102026003-2F0C78_20250814T093442.445393Z_00.00.fits"
+        }
+      ]
+    }
   },
   {
     "id": "rxj0911-0551",
@@ -12462,7 +14514,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/rxj0911-0551-ce8ece927393.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -12508,8 +14560,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1997A&A...317L..13B/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 2.47,
     "faintest_image_mag": 17.39,
@@ -12594,7 +14646,28 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=17.59, B=17.65, C=18.34, D=18.65",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/RXJ0911.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/RXJ0911.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 5.53,
+      "bands": [
+        "F160W"
+      ],
+      "channels": {
+        "gray": "F160W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/rxj0911-0551-ce8ece927393.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F160W · Castles/RXJ0911/FIT/NIC2H1/q256.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "rxj0921-4529",
@@ -12629,7 +14702,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/rxj0921-4529-388fea81648c.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -12691,8 +14764,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/2000ApJ...545..129K/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "B",
     "separation_arcsec": 6.97,
     "faintest_image_mag": 17.74,
@@ -12739,7 +14812,40 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=16.9, B=18.29",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/RXJ0921.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/RXJ0921.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR9",
+      "fov_arcsec": 21.334000000000003,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/rxj0921-4529-388fea81648c.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=140.303375&dec=45.48455555555556&layer=ls-dr9&pixscale=0.262&size=96&bands=grz"
+        },
+        {
+          "label": "r · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=140.303375&dec=45.48455555555556&layer=ls-dr9&pixscale=0.262&size=96&bands=grz"
+        },
+        {
+          "label": "z · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=140.303375&dec=45.48455555555556&layer=ls-dr9&pixscale=0.262&size=96&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "rxj1131-1231",
@@ -12971,7 +15077,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/sbs0909-523-8de888638950.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -13026,8 +15132,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1997ApJ...479..678K/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 1.17,
     "faintest_image_mag": 15.65,
@@ -13073,7 +15179,28 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=14.6, B=14.73",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/SBS0909.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/SBS0909.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 4.14,
+      "bands": [
+        "F814W"
+      ],
+      "channels": {
+        "gray": "F814W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/sbs0909-523-8de888638950.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F814W · Castles/SBS0909/FIT/WFPC2I0/q128.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "sbs1520-530",
@@ -13108,7 +15235,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/sbs1520-530-603a3c52b42b.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -13154,8 +15281,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/1997A&A...318L..67C/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "A",
     "separation_arcsec": 1.59,
     "faintest_image_mag": 17.61,
@@ -13201,7 +15328,40 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=17.58, B=18.41",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/SBS1520.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/SBS1520.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR9",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/sbs1520-530-603a3c52b42b.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=230.43679166666664&dec=52.9135&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=230.43679166666664&dec=52.9135&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=230.43679166666664&dec=52.9135&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "sdss-j0924-0219",
@@ -13233,7 +15393,7 @@ window.LENS_SYSTEMS = [
       "四重像",
       "classic"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/sdss-j0924-0219-9c7f6ff549a5.png",
     "references": [
       {
         "title": "The Sloan Digital Sky Survey Quasar Lens Search. V. Final Catalog from the Seventh Data Release",
@@ -13381,8 +15541,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/2003A&A...412..399V/abstract"
       }
     ],
-    "image_credit": "Thumbnail placeholder; replace with the server-generated raw_lens_panels_wcs panel when available.",
-    "image_credit_zh": "当前为占位缩略图；拿到服务器 raw_lens_panels_wcs 面板后可直接替换。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "separation_arcsec": 1.75,
     "faintest_image_mag": 18.18,
     "faintest_image_mag_band": "mag",
@@ -13468,7 +15628,28 @@ window.LENS_SYSTEMS = [
     ],
     "image_magnitudes_summary": "F160W: A=17.96, B=18.87, C=19.22, D=20.64",
     "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS0924.html",
-    "catalogue_duplicate_of": "sdss0924-0219"
+    "catalogue_duplicate_of": "sdss0924-0219",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 5.3,
+      "bands": [
+        "F555W"
+      ],
+      "channels": {
+        "gray": "F555W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/sdss-j0924-0219-9c7f6ff549a5.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F555W · Castles/SDSS0924/FIT/AWFCV/q256.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "sdss-j1004-4112",
@@ -13504,7 +15685,7 @@ window.LENS_SYSTEMS = [
       "星系团环境",
       "classic"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/sdss-j1004-4112-bef0bc0b6e6b.png",
     "references": [
       {
         "title": "The Sloan Digital Sky Survey Quasar Lens Search. V. Final Catalog from the Seventh Data Release",
@@ -13533,14 +15714,47 @@ window.LENS_SYSTEMS = [
         "url": "https://arxiv.org/abs/astro-ph/0507360"
       }
     ],
-    "image_credit": "Thumbnail placeholder; replace with the server-generated raw_lens_panels_wcs panel when available.",
-    "image_credit_zh": "当前为占位缩略图；拿到服务器 raw_lens_panels_wcs 面板后可直接替换。",
+    "image_credit": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "separation_arcsec": 14.72,
     "faintest_image_mag": 18.82,
     "faintest_image_mag_band": "SDSS i",
     "faintest_image_mag_source": "SQLS final-catalog magnitude column",
     "separation_source": "SQLS final catalogue Table 5 lists theta_max = 14.72 arcsec.",
-    "most_qso_candidate": true
+    "most_qso_candidate": true,
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR9",
+      "fov_arcsec": 38.38400000000001,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/sdss-j1004-4112-bef0bc0b6e6b.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=151.14541666666662&dec=41.211666666666666&layer=ls-dr9&pixscale=0.262&size=161&bands=grz"
+        },
+        {
+          "label": "r · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=151.14541666666662&dec=41.211666666666666&layer=ls-dr9&pixscale=0.262&size=161&bands=grz"
+        },
+        {
+          "label": "z · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=151.14541666666662&dec=41.211666666666666&layer=ls-dr9&pixscale=0.262&size=161&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "sdss-j1029-2623",
@@ -13572,7 +15786,7 @@ window.LENS_SYSTEMS = [
       "星系团环境",
       "时间延迟"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/sdss-j1029-2623-06f66711e0a2.png",
     "references": [
       {
         "title": "The Sloan Digital Sky Survey Quasar Lens Search. V. Final Catalog from the Seventh Data Release",
@@ -13584,14 +15798,47 @@ window.LENS_SYSTEMS = [
         "url": "https://arxiv.org/abs/1203.1087"
       }
     ],
-    "image_credit": "Thumbnail placeholder; replace with the server-generated raw_lens_panels_wcs panel when available.",
-    "image_credit_zh": "当前为占位缩略图；拿到服务器 raw_lens_panels_wcs 面板后可直接替换。",
+    "image_credit": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
+    "image_credit_zh": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
     "separation_arcsec": 22.54,
     "faintest_image_mag": 18.55,
     "faintest_image_mag_band": "SDSS i",
     "faintest_image_mag_source": "SQLS final-catalog magnitude column",
     "separation_source": "SQLS final catalogue Table 6 lists theta_max = 22.54 arcsec.",
-    "most_qso_candidate": true
+    "most_qso_candidate": true,
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "PS1",
+      "fov_arcsec": 55.588,
+      "bands": [
+        "g",
+        "r",
+        "i"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "i"
+      },
+      "credit": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
+      "provenance_file": "assets/img/generated/sdss-j1029-2623-06f66711e0a2.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=157.30791666666664&dec=26.388055555555557&red=%2Frings.v3.skycell%2F1884%2F056%2Frings.v3.skycell.1884.056.stk.g.unconv.fits&size=239&format=fits"
+        },
+        {
+          "label": "r · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=157.30791666666664&dec=26.388055555555557&red=%2Frings.v3.skycell%2F1884%2F056%2Frings.v3.skycell.1884.056.stk.r.unconv.fits&size=239&format=fits"
+        },
+        {
+          "label": "i · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=157.30791666666664&dec=26.388055555555557&red=%2Frings.v3.skycell%2F1884%2F056%2Frings.v3.skycell.1884.056.stk.i.unconv.fits&size=239&format=fits"
+        }
+      ]
+    }
   },
   {
     "id": "sdss-j1206-4332",
@@ -13709,7 +15956,7 @@ window.LENS_SYSTEMS = [
       "星系团环境",
       "时间延迟"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/sdss-j2222-2745-304d57ac27b1.png",
     "references": [
       {
         "title": "The Sloan Digital Sky Survey Quasar Lens Search. V. Final Catalog from the Seventh Data Release",
@@ -13725,10 +15972,43 @@ window.LENS_SYSTEMS = [
         "url": "https://arxiv.org/abs/2208.13788"
       }
     ],
-    "image_credit": "Thumbnail placeholder; replace with the server-generated raw_lens_panels_wcs panel when available.",
-    "image_credit_zh": "当前为占位缩略图；拿到服务器 raw_lens_panels_wcs 面板后可直接替换。",
+    "image_credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "separation_arcsec": 15.11,
-    "separation_source": "Maximum pairwise separation computed from the six image coordinates in the MUSE/A&A analysis."
+    "separation_source": "Maximum pairwise separation computed from the six image coordinates in the MUSE/A&A analysis.",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR10",
+      "fov_arcsec": 39.242000000000004,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/sdss-j2222-2745-304d57ac27b1.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=335.5358333333333&dec=27.759722222222223&layer=ls-dr10&pixscale=0.262&size=164&bands=grz"
+        },
+        {
+          "label": "r · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=335.5358333333333&dec=27.759722222222223&layer=ls-dr10&pixscale=0.262&size=164&bands=grz"
+        },
+        {
+          "label": "z · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=335.5358333333333&dec=27.759722222222223&layer=ls-dr10&pixscale=0.262&size=164&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "sdss0246-0825",
@@ -13763,7 +16043,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/sdss0246-0825-00bd03d5f2d4.png",
     "references": [
       {
         "title": "The Sloan Digital Sky Survey Quasar Lens Search. V. Final Catalog from the Seventh Data Release",
@@ -13802,8 +16082,8 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 1.19,
     "faintest_image_mag": 16.98,
@@ -13849,7 +16129,28 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=16.74, B=18.11",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS0246.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS0246.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 4.18,
+      "bands": [
+        "F160W"
+      ],
+      "channels": {
+        "gray": "F160W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/sdss0246-0825-00bd03d5f2d4.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F160W · Castles/SDSS0246/FIT/NIC2H/q256.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "sdss0746-4403",
@@ -13884,7 +16185,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/sdss0746-4403-6b10410e6f15.png",
     "references": [
       {
         "title": "The Sloan Digital Sky Survey Quasar Lens Search. V. Final Catalog from the Seventh Data Release",
@@ -13923,8 +16224,8 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "A",
     "separation_arcsec": 1.11,
     "faintest_image_mag": 18.34,
@@ -13946,7 +16247,40 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "I: A=19.08, B=19.11",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS0746.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS0746.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR9",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/sdss0746-4403-6b10410e6f15.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=116.72095833333331&dec=44.064249999999994&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=116.72095833333331&dec=44.064249999999994&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=116.72095833333331&dec=44.064249999999994&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "sdss0806-2006",
@@ -14146,7 +16480,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/sdss0903-5028-99cdd517b307.png",
     "references": [
       {
         "title": "The Sloan Digital Sky Survey Quasar Lens Search. V. Final Catalog from the Seventh Data Release",
@@ -14185,8 +16519,8 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 2.99,
     "faintest_image_mag": 18.51,
@@ -14233,7 +16567,34 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=17.01, B=17.58",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS0903.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS0903.html",
+    "thumbnail_meta": {
+      "mode": "two_band",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 7.78,
+      "bands": [
+        "F555W",
+        "F814W"
+      ],
+      "channels": {
+        "left": "F555W",
+        "right": "F814W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/sdss0903-5028-99cdd517b307.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F555W · Castles/SDSS0903/FIT/AWFCV/q256.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        },
+        {
+          "label": "F814W · Castles/SDSS0903/FIT/AWFCI/q256.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "sdss0924-0219",
@@ -14268,7 +16629,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/sdss0924-0219-5da59588c66e.png",
     "references": [
       {
         "title": "The Sloan Digital Sky Survey Quasar Lens Search. V. Final Catalog from the Seventh Data Release",
@@ -14439,8 +16800,8 @@ window.LENS_SYSTEMS = [
         "url": "https://ui.adsabs.harvard.edu/abs/2003A&A...412..399V/abstract"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 1.75,
     "faintest_image_mag": 18.18,
@@ -14523,7 +16884,28 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=17.96, B=18.87, C=19.22, D=20.64",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS0924.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS0924.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 5.3,
+      "bands": [
+        "F555W"
+      ],
+      "channels": {
+        "gray": "F555W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/sdss0924-0219-5da59588c66e.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F555W · Castles/SDSS0924/FIT/AWFCV/q256.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "sdss1001-5027",
@@ -14730,7 +17112,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/sdss1011-0143-86da9ee56a8e.png",
     "references": [
       {
         "title": "The Sloan Digital Sky Survey Quasar Lens Search. V. Final Catalog from the Seventh Data Release",
@@ -14769,14 +17151,47 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "A",
     "separation_arcsec": 3.67,
     "faintest_image_mag": 22.43,
     "faintest_image_mag_band": "UNKNOWN",
     "faintest_image_mag_source": "CASTLES summary m_s screening magnitude",
-    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS1011.html"
+    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS1011.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR10",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/sdss1011-0143-86da9ee56a8e.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=152.872875&dec=1.723138888888889&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=152.872875&dec=1.723138888888889&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=152.872875&dec=1.723138888888889&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "sdss1021-4913",
@@ -14810,7 +17225,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/sdss1021-4913-f8f419d7d563.png",
     "references": [
       {
         "title": "The Sloan Digital Sky Survey Quasar Lens Search. V. Final Catalog from the Seventh Data Release",
@@ -14849,11 +17264,44 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
+    "image_credit_zh": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
     "castles_grade": "A",
     "separation_arcsec": 1.14,
-    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS1021.html"
+    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS1021.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "PS1",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "i"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "i"
+      },
+      "credit": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
+      "provenance_file": "assets/img/generated/sdss1021-4913-f8f419d7d563.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=155.29591666666664&dec=49.22511111111111&red=%2Frings.v3.skycell%2F2315%2F036%2Frings.v3.skycell.2315.036.stk.g.unconv.fits&size=84&format=fits"
+        },
+        {
+          "label": "r · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=155.29591666666664&dec=49.22511111111111&red=%2Frings.v3.skycell%2F2315%2F036%2Frings.v3.skycell.2315.036.stk.r.unconv.fits&size=84&format=fits"
+        },
+        {
+          "label": "i · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=155.29591666666664&dec=49.22511111111111&red=%2Frings.v3.skycell%2F2315%2F036%2Frings.v3.skycell.2315.036.stk.i.unconv.fits&size=84&format=fits"
+        }
+      ]
+    }
   },
   {
     "id": "sdss1138-0314",
@@ -14888,7 +17336,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/sdss1138-0314-20454375c537.png",
     "references": [
       {
         "title": "The Sloan Digital Sky Survey Quasar Lens Search. V. Final Catalog from the Seventh Data Release",
@@ -14927,8 +17375,8 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "A",
     "separation_arcsec": 1.34,
     "faintest_image_mag": 18.43,
@@ -15010,7 +17458,40 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=17.96, B=19.12, C=18.98, D=19.1",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS1138.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS1138.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR9",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/sdss1138-0314-20454375c537.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=174.51541666666662&dec=3.2494444444444444&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=174.51541666666662&dec=3.2494444444444444&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=174.51541666666662&dec=3.2494444444444444&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "sdss1155-6346",
@@ -15045,7 +17526,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/sdss1155-6346-9dad92cc125b.png",
     "references": [
       {
         "title": "The Sloan Digital Sky Survey Quasar Lens Search. V. Final Catalog from the Seventh Data Release",
@@ -15084,8 +17565,8 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 1.95,
     "faintest_image_mag": 17.67,
@@ -15132,7 +17613,34 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=16.94, B=17.91",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS1155.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS1155.html",
+    "thumbnail_meta": {
+      "mode": "two_band",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 5.7,
+      "bands": [
+        "F555W",
+        "F814W"
+      ],
+      "channels": {
+        "left": "F555W",
+        "right": "F814W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/sdss1155-6346-9dad92cc125b.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F555W · Castles/SDSS1155/FIT/AWFCV/q256.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        },
+        {
+          "label": "F814W · Castles/SDSS1155/FIT/AWFCI/q256.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "sdss1206-4332",
@@ -15166,7 +17674,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/sdss1206-4332-995c137dcc26.png",
     "references": [
       {
         "title": "The Sloan Digital Sky Survey Quasar Lens Search. V. Final Catalog from the Seventh Data Release",
@@ -15205,11 +17713,44 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "A",
     "separation_arcsec": 2.9,
-    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS1206.html"
+    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS1206.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR9",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/sdss1206-4332-995c137dcc26.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=181.62354166666665&dec=43.53822222222222&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=181.62354166666665&dec=43.53822222222222&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=181.62354166666665&dec=43.53822222222222&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "sdss1226-0006",
@@ -15244,7 +17785,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/sdss1226-0006-58f1271f775f.png",
     "references": [
       {
         "title": "The Sloan Digital Sky Survey Quasar Lens Search. V. Final Catalog from the Seventh Data Release",
@@ -15283,8 +17824,8 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 1.26,
     "faintest_image_mag": 18.32,
@@ -15330,7 +17871,34 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A=17.24, B=18.01",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS1226.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS1226.html",
+    "thumbnail_meta": {
+      "mode": "two_band",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 4.32,
+      "bands": [
+        "F555W",
+        "F814W"
+      ],
+      "channels": {
+        "left": "F555W",
+        "right": "F814W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/sdss1226-0006-58f1271f775f.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F555W · Castles/SDSS1226/FIT/AWFCV/q256.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        },
+        {
+          "label": "F814W · Castles/SDSS1226/FIT/AWFCI/q256.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "sdss1332-0347",
@@ -15365,7 +17933,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/sdss1332-0347-11f51ae27590.png",
     "references": [
       {
         "title": "The Sloan Digital Sky Survey Quasar Lens Search. V. Final Catalog from the Seventh Data Release",
@@ -15404,8 +17972,8 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "A",
     "separation_arcsec": 1.14,
     "faintest_image_mag": 18.7,
@@ -15427,7 +17995,40 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "i: A=19.28, B=19.66",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS1332.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS1332.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR10",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/sdss1332-0347-11f51ae27590.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=203.09425&dec=3.7944166666666663&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=203.09425&dec=3.7944166666666663&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=203.09425&dec=3.7944166666666663&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "sdss1353-1138",
@@ -15462,7 +18063,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/sdss1353-1138-39636478f75e.png",
     "references": [
       {
         "title": "The Sloan Digital Sky Survey Quasar Lens Search. V. Final Catalog from the Seventh Data Release",
@@ -15501,8 +18102,8 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "A",
     "separation_arcsec": 1.41,
     "faintest_image_mag": 16.44,
@@ -15548,7 +18149,40 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "V: A=17.08, B=18.63",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS1353.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS1353.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR9",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/sdss1353-1138-39636478f75e.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=208.2764583333333&dec=11.634638888888889&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=208.2764583333333&dec=11.634638888888889&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=208.2764583333333&dec=11.634638888888889&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "sdss1402-6321",
@@ -15582,7 +18216,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/sdss1402-6321-a58e5f356d57.png",
     "references": [
       {
         "title": "The Sloan Digital Sky Survey Quasar Lens Search. V. Final Catalog from the Seventh Data Release",
@@ -15621,11 +18255,44 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "A",
     "separation_arcsec": 1.35,
-    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS1402.html"
+    "castles_url": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS1402.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR9",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/sdss1402-6321-a58e5f356d57.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=210.6175833333333&dec=63.35925&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=210.6175833333333&dec=63.35925&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=210.6175833333333&dec=63.35925&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "sdss1406-6126",
@@ -15660,7 +18327,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/sdss1406-6126-e607b7c1aaba.png",
     "references": [
       {
         "title": "The Sloan Digital Sky Survey Quasar Lens Search. V. Final Catalog from the Seventh Data Release",
@@ -15699,8 +18366,8 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "castles_grade": "A",
     "separation_arcsec": 1.98,
     "faintest_image_mag": 18.88,
@@ -15725,7 +18392,40 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "I: A=19.38, B=19.97",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS1406.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS1406.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR9",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR9 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/sdss1406-6126-e607b7c1aaba.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=211.60341666666665&dec=61.444694444444444&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=211.60341666666665&dec=61.444694444444444&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR9 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=211.60341666666665&dec=61.444694444444444&layer=ls-dr9&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "sdss1650-4251",
@@ -15760,7 +18460,7 @@ window.LENS_SYSTEMS = [
       "CASTLES",
       "目录导入"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/sdss1650-4251-cb5ae8526a12.png",
     "references": [
       {
         "title": "The Sloan Digital Sky Survey Quasar Lens Search. V. Final Catalog from the Seventh Data Release",
@@ -15799,8 +18499,8 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Placeholder thumbnail; replace with a public MAST cutout or generated panel after verification.",
-    "image_credit_zh": "当前为占位缩略图；核查后可替换为 MAST cutout 或生成面板。",
+    "image_credit": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
+    "image_credit_zh": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
     "castles_grade": "B",
     "separation_arcsec": 1.23,
     "faintest_image_mag": 16.98,
@@ -15822,7 +18522,40 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "I: A=17.15, B=19.05",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS1650.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/SDSS1650.html",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "PS1",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "i"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "i"
+      },
+      "credit": "Pan-STARRS1 Surveys / University of Hawaiʻi and STScI MAST.",
+      "provenance_file": "assets/img/generated/sdss1650-4251-cb5ae8526a12.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=252.68099999999993&dec=42.862500000000004&red=%2Frings.v3.skycell%2F2205%2F077%2Frings.v3.skycell.2205.077.stk.g.unconv.fits&size=84&format=fits"
+        },
+        {
+          "label": "r · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=252.68099999999993&dec=42.862500000000004&red=%2Frings.v3.skycell%2F2205%2F077%2Frings.v3.skycell.2205.077.stk.r.unconv.fits&size=84&format=fits"
+        },
+        {
+          "label": "i · PS1 online FITS cutout",
+          "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi?ra=252.68099999999993&dec=42.862500000000004&red=%2Frings.v3.skycell%2F2205%2F077%2Frings.v3.skycell.2205.077.stk.i.unconv.fits&size=84&format=fits"
+        }
+      ]
+    }
   },
   {
     "id": "w2m-j1042-1251",
@@ -15853,7 +18586,7 @@ window.LENS_SYSTEMS = [
       "类星体",
       "四重像"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/w2m-j1042-1251-cead534eb86c.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -15874,9 +18607,42 @@ window.LENS_SYSTEMS = [
         "url": "https://arxiv.org/abs/astro-ph/9910025"
       }
     ],
-    "image_credit": "Thumbnail placeholder; replace with the server-generated raw_lens_panels_wcs panel when available.",
-    "image_credit_zh": "当前为占位缩略图；拿到服务器 raw_lens_panels_wcs 面板后可直接替换。",
-    "separation_source": "No reliable lens-separation value was found in the checked CASTLES/SQLS/GraL/STRIDES sources; excluded from the quantitative screening plot until its original discovery reference is verified."
+    "image_credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "separation_source": "No reliable lens-separation value was found in the checked CASTLES/SQLS/GraL/STRIDES sources; excluded from the quantitative screening plot until its original discovery reference is verified.",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR10",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/w2m-j1042-1251-cead534eb86c.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=160.5916666666666&dec=12.85611111111111&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=160.5916666666666&dec=12.85611111111111&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=160.5916666666666&dec=12.85611111111111&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   },
   {
     "id": "wfi2026-4536",
@@ -15911,7 +18677,7 @@ window.LENS_SYSTEMS = [
       "类星体",
       "四重像"
     ],
-    "thumbnail": "assets/img/thumbs/q0957-561.svg",
+    "thumbnail": "assets/img/generated/wfi2026-4536-391286a4205d.png",
     "references": [
       {
         "title": "The CASTLES project",
@@ -15941,8 +18707,8 @@ window.LENS_SYSTEMS = [
         "url": "https://lweb.cfa.harvard.edu/castles/"
       }
     ],
-    "image_credit": "Thumbnail placeholder; replace with the server-generated raw_lens_panels_wcs panel when available.",
-    "image_credit_zh": "当前为占位缩略图；拿到服务器 raw_lens_panels_wcs 面板后可直接替换。",
+    "image_credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+    "image_credit_zh": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
     "castles_grade": "A",
     "separation_arcsec": 1.34,
     "faintest_image_mag": 16.18,
@@ -15976,7 +18742,28 @@ window.LENS_SYSTEMS = [
       }
     ],
     "image_magnitudes_summary": "F160W: A1=15.64, A2=16.09, B=17.11, C=17.33",
-    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/WFI2026.html"
+    "image_magnitudes_source": "https://lweb.cfa.harvard.edu/castles/Individual/WFI2026.html",
+    "thumbnail_meta": {
+      "mode": "gray",
+      "scene": "archive_field",
+      "source": "CASTLES",
+      "fov_arcsec": 4.48,
+      "bands": [
+        "F160W"
+      ],
+      "channels": {
+        "gray": "F160W"
+      },
+      "credit": "HST / NASA / ESA; CASTLES data reduction: Kochanek, Falco, Impey, Lehár, McLeod and Rix.",
+      "provenance_file": "assets/img/generated/wfi2026-4536-391286a4205d.json",
+      "epoch_source": "Archival visits may differ in time; display only.",
+      "products": [
+        {
+          "label": "F160W · Castles/WFI2026/FIT/NIC2H/q256.fits",
+          "url": "https://lweb.cfa.harvard.edu/castles/castles-fits.tgz"
+        }
+      ]
+    }
   },
   {
     "id": "wfi2033-4723",
@@ -17308,7 +20095,7 @@ window.LENS_SYSTEMS = [
       "星系透镜",
       "四重像"
     ],
-    "thumbnail": "assets/img/thumbs/iptf16geu.svg",
+    "thumbnail": "assets/img/generated/iptf16geu-26a955684d65.png",
     "references": [
       {
         "title": "iPTF16geu: A multiply imaged, gravitationally lensed type Ia supernova",
@@ -17328,9 +20115,42 @@ window.LENS_SYSTEMS = [
         "note": "Source of the catalogue search position."
       }
     ],
-    "image_credit": "Use MAST/HST/JWST release credit lines for any real stacked image.",
-    "image_credit_zh": "真实叠加图请按 MAST/HST/JWST 数据发布页标注版权和致谢。",
+    "image_credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit_zh": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
     "coordinate_role": "TNS discovery position",
-    "coordinate_source": "https://www.wis-tns.org/object/2016geu"
+    "coordinate_source": "https://www.wis-tns.org/object/2016geu",
+    "thumbnail_meta": {
+      "mode": "rgb",
+      "scene": "context_field",
+      "source": "DR10",
+      "fov_arcsec": 17,
+      "bands": [
+        "g",
+        "r",
+        "z"
+      ],
+      "channels": {
+        "B": "g",
+        "G": "r",
+        "R": "z"
+      },
+      "credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+      "provenance_file": "assets/img/generated/iptf16geu-26a955684d65.json",
+      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "products": [
+        {
+          "label": "g · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=316.0660958333333&dec=-6.340138888888888&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "r · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=316.0660958333333&dec=-6.340138888888888&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        },
+        {
+          "label": "z · DR10 online FITS cutout",
+          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=316.0660958333333&dec=-6.340138888888888&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+        }
+      ]
+    }
   }
 ];

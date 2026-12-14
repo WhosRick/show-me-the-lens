@@ -89,7 +89,7 @@ def export(records,generated,site,ids):
             for p in b['products']:check_url(p['archive'])
         tag=hashlib.sha256(png.read_bytes()+js.read_bytes()).hexdigest()[:12]
         path=f'assets/img/generated/{i}-{tag}.png';jpath=f'assets/img/generated/{i}-{tag}.json'
-        o={'mode':m['mode'],'scene':m['scene'],'fov_arcsec':m['fov_arcsec'],'bands':[b['filter'] for b in m['bands']],
+        o={'mode':m['mode'],'scene':m['scene'],'source':m.get('source'),'fov_arcsec':m['fov_arcsec'],'bands':[b['filter'] for b in m['bands']],
            'channels':m['channels'],'credit':m.get('credit'),'provenance_file':jpath,'epoch_source':m.get('epoch_source'),
            'products':[{'label':b['filter']+' · '+p['product'],'url':p['archive']} for b in m['bands'] for p in b['products']]}
         prepared.append((i,png,js,path,jpath,o))

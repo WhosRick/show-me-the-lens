@@ -423,10 +423,10 @@
     },
     {
       "id": "iptf16geu",
-      "center": "21:04:15.863 -06:20:24.50",
-      "center_role": "TNS discovery position",
-      "center_source": "https://www.wis-tns.org/object/2016geu",
-      "fov_arcsec": 5,
+      "center": "21:04:15.9116 -06:20:25.485",
+      "center_role": "Visual crop center from the visit 02 F814W image (native WCS); not a catalogue astrometric position",
+      "center_source": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_14862_02_wfc3_uvis_f814w_idd402_drc.fits",
+      "fov_arcsec": 1.7,
       "scene": "transient_field",
       "bands": [
         {
@@ -434,7 +434,7 @@
           "um": 0.477,
           "sources": [
             {
-              "uri": "mast:HST/product/hst_14862_01_wfc3_uvis_f475w_idd401_drc.fits",
+              "uri": "mast:HST/product/hst_14862_02_wfc3_uvis_f475w_idd402_drc.fits",
               "program": 14862
             }
           ]
@@ -444,7 +444,7 @@
           "um": 0.625,
           "sources": [
             {
-              "uri": "mast:HST/product/hst_14862_01_wfc3_uvis_f625w_idd401_drc.fits",
+              "uri": "mast:HST/product/hst_14862_02_wfc3_uvis_f625w_idd402_drc.fits",
               "program": 14862
             }
           ]
@@ -454,14 +454,29 @@
           "um": 0.805,
           "sources": [
             {
-              "uri": "mast:HST/product/hst_14862_01_wfc3_uvis_f814w_idd401_drc.fits",
+              "uri": "mast:HST/product/hst_14862_02_wfc3_uvis_f814w_idd402_drc.fits",
               "program": 14862
             }
           ]
         }
       ],
-      "epoch_source": "HST GO 14862 visit 01; discovery follow-up imaging.",
-      "review_hold": "Valid WCS and coverage, but candidate HST crop is noise-dominated and the expected compact system was not visually identified. Verify astrometry/image epoch and use another calibrated visit before export."
+      "epoch_source": "2016-10-24 UTC; HST GO 14862 visit 02 (all exposures within 1.57 h). Compare Dhawan et al. (2020), Table C1.",
+      "max_epoch_span_days": 0.05,
+      "credit": "NASA, ESA, and STScI (HST GO 14862, visit 02; public MAST data)",
+      "max_relative_arcsec": 0.055,
+      "anchors": [
+        {
+          "name": "Brightest SN image, relative registration only",
+          "position": "21:04:15.8948 -06:20:25.538",
+          "radius_arcsec": 0.095
+        }
+      ],
+      "required_positions": [
+        "21:04:15.8935 -06:20:25.535",
+        "21:04:15.9197 -06:20:25.765",
+        "21:04:15.9271 -06:20:25.325",
+        "21:04:15.9022 -06:20:25.235"
+      ]
     },
     {
       "id": "ps-j0147-4630",

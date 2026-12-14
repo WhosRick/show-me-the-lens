@@ -20095,7 +20095,7 @@
       "星系透镜",
       "四重像"
     ],
-    "thumbnail": "assets/img/generated/iptf16geu-26a955684d65.png",
+    "thumbnail": "assets/img/generated/iptf16geu-93516aaccb65.png",
     "references": [
       {
         "title": "iPTF16geu: A multiply imaged, gravitationally lensed type Ia supernova",
@@ -20113,42 +20113,50 @@
           "observation"
         ],
         "note": "Source of the catalogue search position."
+      },
+      {
+        "title": "Dhawan et al. (2020): resolved HST photometry of iPTF16geu",
+        "url": "https://doi.org/10.1093/mnras/stz2965",
+        "roles": [
+          "observation"
+        ],
+        "note": "Individual supernova-image photometry in Table C1."
       }
     ],
-    "image_credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
-    "image_credit_zh": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
+    "image_credit": "NASA, ESA, and STScI (HST GO 14862, visit 02; public MAST data)",
+    "image_credit_zh": "NASA, ESA, and STScI (HST GO 14862, visit 02; public MAST data)",
     "coordinate_role": "TNS discovery position",
     "coordinate_source": "https://www.wis-tns.org/object/2016geu",
     "thumbnail_meta": {
       "mode": "rgb",
-      "scene": "context_field",
-      "source": "DR10",
-      "fov_arcsec": 17,
+      "scene": "transient_field",
+      "source": null,
+      "fov_arcsec": 1.7,
       "bands": [
-        "g",
-        "r",
-        "z"
+        "F475W",
+        "F625W",
+        "F814W"
       ],
       "channels": {
-        "B": "g",
-        "G": "r",
-        "R": "z"
+        "B": "F475W",
+        "G": "F625W",
+        "R": "F814W"
       },
-      "credit": "DESI Legacy Imaging Surveys DR10 (NOIRLab/LBNL and Legacy Surveys collaboration).",
-      "provenance_file": "assets/img/generated/iptf16geu-26a955684d65.json",
-      "epoch_source": "Ground-based survey context; multiple lens images may not be resolved. No transient detection implied.",
+      "credit": "NASA, ESA, and STScI (HST GO 14862, visit 02; public MAST data)",
+      "provenance_file": "assets/img/generated/iptf16geu-93516aaccb65.json",
+      "epoch_source": "2016-10-24 UTC; HST GO 14862 visit 02 (all exposures within 1.57 h). Compare Dhawan et al. (2020), Table C1.",
       "products": [
         {
-          "label": "g · DR10 online FITS cutout",
-          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=316.0660958333333&dec=-6.340138888888888&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+          "label": "F475W · hst_14862_02_wfc3_uvis_f475w_idd402_drc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_14862_02_wfc3_uvis_f475w_idd402_drc.fits"
         },
         {
-          "label": "r · DR10 online FITS cutout",
-          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=316.0660958333333&dec=-6.340138888888888&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+          "label": "F625W · hst_14862_02_wfc3_uvis_f625w_idd402_drc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_14862_02_wfc3_uvis_f625w_idd402_drc.fits"
         },
         {
-          "label": "z · DR10 online FITS cutout",
-          "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=316.0660958333333&dec=-6.340138888888888&layer=ls-dr10&pixscale=0.262&size=79&bands=grz"
+          "label": "F814W · hst_14862_02_wfc3_uvis_f814w_idd402_drc.fits",
+          "url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast%3AHST%2Fproduct%2Fhst_14862_02_wfc3_uvis_f814w_idd402_drc.fits"
         }
       ]
     }

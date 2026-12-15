@@ -22,6 +22,7 @@ pageSizeSelect.value = String(pageSize);
 
 const i18n = {
   zh: {
+    filter_most_history: "MOST 历史优先名单",
     nav_catalogue: "数据目录", nav_sources: "数据源", nav_submit: "投送",
     hero_eyebrow: "引力透镜数据汇", hero_subtitle: "引力透镜类星体与引力透镜超新星数据目录",
     hero_text: "汇总已确认和高可信候选的 lensed QSOs 与 lensed SNe，目前优先使用 MAST 坐标检索入口。",
@@ -43,6 +44,7 @@ const i18n = {
     ref_source: "源", ref_title: "文章/记录", ref_roles: "标记"
   },
   en: {
+    filter_most_history: "Historical MOST priorities",
     nav_catalogue: "Catalogue", nav_sources: "Data Source", nav_submit: "Submit",
     hero_eyebrow: "Gravitational-lens catalogue", hero_subtitle: "Data catalogue of gravitationally lensed quasars and supernovae",
     hero_text: "A bilingual catalogue of confirmed and high-confidence lensed QSOs and lensed SNe. MAST coordinate search links are currently prioritized.",
@@ -111,6 +113,7 @@ function applyLanguage() {
 function matchesFilter(system) {
   if (activeFilter === "has-thumbnail") return hasRealThumbnail(system);
   if (activeFilter === "All") return true;
+  if (activeFilter === "most-history") return system.most_qso_priority === true;
   if (activeFilter === "context-image") return system.thumbnail_meta?.scene === "context_field";
   if (activeFilter === "euclid-dr1") return system.thumbnail_meta?.source === "Euclid DR1-Foundation";
   if (activeFilter === "Lensed QSO" || activeFilter === "Lensed SN") return system.category === activeFilter;
@@ -281,6 +284,39 @@ function renderPager(total, pages) {
   });
 }
 
+function fmtMag(value, band, error) {
+  return `${value.toFixed(2)}${error == null ? "" : ` ± ${error.toFixed(2)}`} ${band || ""}`.trim();
+}
+
+function auditDetails(system) {
+  const zh = lang === "zh";
+  const total = system.integrated_catalog_magnitude;
+  const audit = system.pairwise_astrometry;
+  const component = system.faintest_component;
+  const history = system.most_historical_baseline;
+  const screen = system.most_partial_screen;
+  const line = (label, value) => `<div><span>${label}</span>${value}</div>`;
+  const url = (link, label) => `<a href="${escapeAttr(link)}" target="_blank" rel="noreferrer">${escapeHtml(label)}</a>`;
+  let out = "";
+  if (audit) {
+    out += line(zh ? "最远 / 最近像间距" : "Maximum / minimum image separation", `${audit.max_arcsec.toFixed(3)}″ / ${audit.min_arcsec.toFixed(3)}″ · ${url(audit.url, audit.source)}`);
+    out += line(zh ? "最暗像（原始滤镜）" : "Faintest image (native passband)", `${component.image ? escapeHtml(component.image) + " · " : ""}${escapeHtml(fmtMag(component.value, component.band, component.error))}`);
+    if (audit.note) out += line(zh ? "测量说明" : "Measurement note", escapeHtml(zh ? audit.note_zh : audit.note));
+  } else if (total) {
+    out += line(zh ? "已核实的最暗像星等" : "Verified faintest-image magnitude", zh ? "未核实" : "Unverified");
+  }
+  if (total) out += line(zh ? "CASTLES 总星等 mₛ（粗略估计，非单像）" : "CASTLES total mₛ (rough estimate, not an image magnitude)", `${escapeHtml(fmtMag(total.value, total.band))} · ${url(total.source_url, "CASTLES")}`);
+  if (history) {
+    const oldMag = escapeHtml(fmtMag(history.magnitude.value, history.magnitude.band));
+    const kind = history.magnitude_kind === "integrated_castles_ms" ? (zh ? "CASTLES 总星等" : "CASTLES total magnitude") : (zh ? "原筛选星等" : "original screening magnitude");
+    out += line(zh ? "MOST 历史优先名单（不代表当前入选）" : "Historical MOST priority list (not current eligibility)", `${history.separation_arcsec}″ · ${oldMag} (${kind}) · ${zh ? "原记录像数" : "original image count"}: ${escapeHtml(history.images)}`);
+    out += line(zh ? "MOST 部分复核（未重新排名）" : "MOST partial check (no re-ranking)", zh
+      ? `最大像间距 ${screen.maximum_separation_status === "passes" ? "达到" : "未达到"} 1.64″；中天高度 ${screen.transit_altitude_deg}°（高于 40°）；Cousins I 星等及信噪比未验证。`
+      : `Maximum separation ${screen.maximum_separation_status === "passes" ? "meets" : "falls below"} 1.64″; transit altitude ${screen.transit_altitude_deg}° (above 40°); Cousins I magnitude and S/N not verified.`);
+  }
+  return out;
+}
+
 function openDetails(id) {
   const system = systems.find(s => s.id === id);
   if (!system) return;
@@ -297,10 +333,11 @@ function openDetails(id) {
         ${system.catalogue_duplicate_of ? `<p>${t("duplicate_notice")}: ${escapeHtml(system.catalogue_duplicate_of)}</p>` : ""}
         ${pick(system, "summary") ? `<p>${escapeHtml(pick(system, "summary"))}</p>` : ""}
         <div class="meta">
-          <div><span>${t("subtype")}</span>${escapeHtml(displayType(system))}</div>
+          <div><span>${t("subtype")}</span>${escapeHtml(system.pairwise_astrometry ? pick(system, "subtype") : displayType(system))}</div>
           <div><span>${t("status")}</span>${escapeHtml(pick(system, "status"))}</div>
           <div><span>${t("images")}</span>${escapeHtml(system.images)}</div>
           <div><span>${t("image_magnitudes")}</span>${escapeHtml(imagePhotometryDetailText(system))}</div>
+          ${auditDetails(system)}
           <div><span>${t("scale")}</span>${escapeHtml(pick(system, "scale"))}</div>
           <div><span>${t("discovery")}</span>${escapeHtml(system.discovery_year)}</div>
           <div><span>${t("lens_redshift")}</span>${escapeHtml(system.lens_redshift)}</div>
@@ -390,8 +427,8 @@ function qsoPlotData() {
       system: s,
       ra: parseRa(s.ra),
       dec: parseDec(s.dec),
-      sep: Number(s.separation_arcsec),
-      mag: Number(s.faintest_image_mag)
+      sep: s.separation_arcsec == null || s.separation_arcsec === "" ? NaN : Number(s.separation_arcsec),
+      mag: s.integrated_catalog_magnitude?.value ?? NaN
     }))
     .filter(p => p.ra !== null && p.dec !== null);
 }
@@ -443,7 +480,7 @@ function renderQsoSkyMap() {
   `;
   renderQsoSepMagPlot(qso, stats);
   if (qsoRangeSummary && Number.isFinite(stats.sepMin) && Number.isFinite(stats.sepMax)) {
-    qsoRangeSummary.textContent = `${qso.length} lensed QSOs with sky positions; ${stats.nSepMag} have both separation and screening magnitude. Image separation range: ${stats.sepMin.toFixed(2)}-${stats.sepMax.toFixed(2)} arcsec.`;
+    qsoRangeSummary.textContent = lang === "zh" ? `${qso.length} 个类星体有位置；${stats.nSepMag} 个同时有像间距或目录尺度及 CASTLES 总星等。总星等不用于判定 MOST 入选。` : `${qso.length} lensed QSOs with sky positions; ${stats.nSepMag} also have a separation or catalogue size and a CASTLES total magnitude. Total magnitudes do not determine MOST eligibility.`;
   }
   bindQsoPoints();
 }
@@ -472,8 +509,8 @@ function renderQsoSepMagPlot(qso, stats) {
     <line class="qso-axis" x1="${pad.left}" y1="${pad.top + plotH}" x2="${pad.left + plotW}" y2="${pad.top + plotH}"></line>
     ${xTicks.map(v => `<g><line class="qso-tick" x1="${x(v).toFixed(1)}" y1="${pad.top + plotH}" x2="${x(v).toFixed(1)}" y2="${pad.top + plotH + 7}"></line><text class="qso-tick-label" x="${x(v).toFixed(1)}" y="${pad.top + plotH + 30}" text-anchor="middle">${v}</text></g>`).join("")}
     ${yTicks.map(v => `<g><line class="qso-tick" x1="${pad.left - 7}" y1="${y(v).toFixed(1)}" x2="${pad.left}" y2="${y(v).toFixed(1)}"></line><text class="qso-tick-label" x="${pad.left - 14}" y="${(y(v) + 6).toFixed(1)}" text-anchor="end">${v}</text></g>`).join("")}
-    <text class="qso-axis-label" x="${pad.left + plotW / 2}" y="${height - 22}" text-anchor="middle">maximum image separation (arcsec)</text>
-    <text class="qso-axis-label" transform="translate(25 ${pad.top + plotH / 2}) rotate(-90)" text-anchor="middle">screening magnitude</text>
+    <text class="qso-axis-label" x="${pad.left + plotW / 2}" y="${height - 22}" text-anchor="middle">${lang === "zh" ? "像间距或目录尺度（角秒）" : "Image separation or catalogue size (arcsec)"}</text>
+    <text class="qso-axis-label" transform="translate(25 ${pad.top + plotH / 2}) rotate(-90)" text-anchor="middle">${lang === "zh" ? "CASTLES 总星等 mₛ" : "CASTLES total magnitude mₛ"}</text>
     ${usable.map(({ system, sep, mag }) => `<circle class="qso-sep-point" tabindex="0" data-id="${escapeAttr(system.id)}" cx="${x(sep).toFixed(1)}" cy="${y(mag).toFixed(1)}" r="3.3"></circle>`).join("")}
   `;
 }
@@ -498,8 +535,9 @@ function showQsoTooltip(id, event) {
   qsoMapTooltip.innerHTML = `
     <strong>${escapeHtml(system.name)}</strong>
     <small>RA/Dec: ${escapeHtml(system.ra || "")}, ${escapeHtml(system.dec || "")}</small>
-    <small>Image sep: ${escapeHtml(system.separation_arcsec || "n/a")} arcsec</small>
-    <small>Screening mag: ${escapeHtml(system.faintest_image_mag || "n/a")} ${escapeHtml(system.faintest_image_mag_band || "")}</small>
+    <small>${lang === "zh" ? (system.pairwise_astrometry ? "最大像间距" : "像间距或目录尺度") : (system.pairwise_astrometry ? "Maximum separation" : "Separation or catalogue size")}: ${escapeHtml(system.separation_arcsec ?? "n/a")}″</small>
+    ${system.integrated_catalog_magnitude ? `<small>CASTLES ${lang === "zh" ? "总星等" : "total magnitude"}: ${escapeHtml(fmtMag(system.integrated_catalog_magnitude.value, system.integrated_catalog_magnitude.band))}</small>` : ""}
+    ${system.faintest_component ? `<small>${lang === "zh" ? "原滤镜最暗像" : "Faintest image (native band)"}: ${escapeHtml(fmtMag(system.faintest_component.value, system.faintest_component.band, system.faintest_component.error))}</small>` : ""}
   `;
   qsoMapTooltip.hidden = false;
   const host = document.querySelector(".qso-map-grid").getBoundingClientRect();
